@@ -1,0 +1,879 @@
+{
+  "match": {
+    "id": 3,
+    "round": "第6轮",
+    "date": "2026-12-01",
+    "time": "18:00",
+    "homeTeam": "浦项制铁",
+    "awayTeam": "上海海港",
+    "venue": "浦项制铁球场",
+    "city": "浦项",
+    "result": "2-1",
+    "status": "已结束",
+    "attendance": "2320",
+    "referee": "扎伊德·萨米尔·穆罕默德（Zaid Thamer Mohammed，伊拉克）",
+    "weather": "未知",
+    "competition": "亚足联冠军精英联赛",
+    "matchweek": 6,
+    "season": "2026"
+  },
+  "matchDetails": {
+    "stadiumCapacity": "17443",
+    "pitchCondition": "未知",
+    "temperature": "未知",
+    "kickoffTime": "18:00",
+    "halftimeScore": "2-0",
+    "fulltimeScore": "2-1"
+  },
+  "officials": {
+    "referee": "扎伊德·萨米尔·穆罕默德（Zaid Thamer Mohammed，伊拉克）",
+    "assistantReferee1": "海德尔·阿里·乌拜迪（Hayder Ali Ubaydee，伊拉克）",
+    "assistantReferee2": "阿米尔·达乌德·温达维（Ameer Dawood Al-Windawi，伊拉克）",
+    "fourthOfficial": "穆哈纳德·卡西姆·萨赖（Mohanad Qasim Sarray，伊拉克）",
+    "VAR": "苏丹·萨纳特·哈尔比（Sultan Sanat Al-Harbi，沙特阿拉伯）",
+    "assistantVAR": "萨米·朱赖斯（Sami Ahmed Al-Jurays，沙特阿拉伯）",
+    "refereeInspector": "上川彻（Toru Kamikawa，日本）"
+  },
+  "lineups": {
+    "home": {
+      "name": "浦项制铁",
+      "formation": "5-4-1",
+      "manager": "金成宰",
+      "captain": "全珉洸",
+      "players": [
+        {
+          "number": 21,
+          "name": "黄仁载",
+          "position": "门将",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 14,
+          "name": "李昌雨",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 77,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 5,
+          "name": "秦时宇",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 4,
+          "name": "全珉洸",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 36,
+          "name": "金某",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 77,
+          "name": "万德森",
+          "position": "未知",
+          "nationality": "巴西",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 11,
+          "name": "达·罗沙·儒尼奥尔",
+          "position": "未知",
+          "nationality": "巴西",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 40,
+          "name": "奇诚庸",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 31,
+          "name": "西屋健",
+          "position": "未知",
+          "nationality": "日本",
+          "age": "未知",
+          "minutes": 77,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 70,
+          "name": "黄瑞雄",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 57,
+          "goals": 0,
+          "assists": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 9,
+          "name": "安在俊",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "minutes": 64,
+          "goals": 2,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 16,
+          "name": "金东进",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "substitutedAt": 57,
+          "substitutedFor": "黄瑞雄"
+        },
+        {
+          "number": 18,
+          "name": "赵相赫",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "substitutedAt": 64,
+          "substitutedFor": "安在俊"
+        },
+        {
+          "number": 17,
+          "name": "申光勋",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "substitutedAt": 77,
+          "substitutedFor": "李昌雨"
+        },
+        {
+          "number": 8,
+          "name": "金胜浩",
+          "position": "未知",
+          "nationality": "韩国",
+          "age": "未知",
+          "substitutedAt": 77,
+          "substitutedFor": "西屋健"
+        },
+        {
+          "number": 22,
+          "name": "姜光元",
+          "position": "未知",
+          "nationality": "韩国"
+        },
+        {
+          "number": 29,
+          "name": "洪成民",
+          "position": "门将",
+          "nationality": "韩国"
+        },
+        {
+          "number": 25,
+          "name": "豪尔赫·特谢拉",
+          "position": "未知",
+          "nationality": "巴西"
+        },
+        {
+          "number": 33,
+          "name": "曹成旭",
+          "position": "未知",
+          "nationality": "韩国"
+        },
+        {
+          "number": 37,
+          "name": "郑翰民",
+          "position": "未知",
+          "nationality": "韩国"
+        },
+        {
+          "number": 13,
+          "name": "姜敏俊",
+          "position": "未知",
+          "nationality": "韩国"
+        },
+        {
+          "number": 30,
+          "name": "金容鹤",
+          "position": "未知",
+          "nationality": "韩国"
+        },
+        {
+          "number": 20,
+          "name": "朴灿勇",
+          "position": "未知",
+          "nationality": "韩国"
+        }
+      ]
+    },
+    "away": {
+      "name": "上海海港",
+      "formation": "3-4-3",
+      "manager": "凯文·穆斯卡特",
+      "captain": "武磊",
+      "players": [
+        {
+          "number": 1,
+          "name": "颜骏凌",
+          "position": "门将",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 8,
+          "name": "让·克洛德",
+          "position": "未知",
+          "nationality": "多哥",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 13,
+          "name": "魏震",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 40,
+          "name": "吾米提江",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 76,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 22,
+          "name": "杨希",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 21,
+          "name": "奥斯卡·梅伦多",
+          "position": "未知",
+          "nationality": "西班牙",
+          "age": "未知",
+          "minutes": 45,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 10,
+          "name": "维塔尔",
+          "position": "未知",
+          "nationality": "巴西",
+          "age": "未知",
+          "minutes": 66,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 32,
+          "name": "李帅",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 7,
+          "name": "武磊",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 45,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 45,
+          "name": "莱昂纳多",
+          "position": "未知",
+          "nationality": "巴西",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 17,
+          "name": "安佩姆",
+          "position": "未知",
+          "nationality": "加纳",
+          "age": "未知",
+          "minutes": 66,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 33,
+          "name": "刘祝润",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "substitutedAt": 46,
+          "substitutedFor": "武磊"
+        },
+        {
+          "number": 6,
+          "name": "张源",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "substitutedAt": 46,
+          "substitutedFor": "奥斯卡·梅伦多"
+        },
+        {
+          "number": 16,
+          "name": "豪梅·格劳",
+          "position": "未知",
+          "nationality": "西班牙",
+          "age": "未知",
+          "substitutedAt": 66,
+          "substitutedFor": "安佩姆"
+        },
+        {
+          "number": 49,
+          "name": "李新翔",
+          "position": "未知",
+          "nationality": "中国",
+          "age": "未知",
+          "substitutedAt": 66,
+          "substitutedFor": "维塔尔"
+        },
+        {
+          "number": 44,
+          "name": "米格尔·坎波斯",
+          "position": "未知",
+          "nationality": "葡萄牙",
+          "age": "未知",
+          "substitutedAt": 76,
+          "substitutedFor": "吾米提江"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 47,
+          "name": "蒯纪闻",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 19,
+          "name": "王振澳",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 5,
+          "name": "张琳芃",
+          "position": "未知",
+          "nationality": "中国"
+        }
+      ]
+    }
+  },
+  "matchTimeline": [
+    {
+      "minute": 4,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "金某",
+      "description": "浦项制铁金某犯规"
+    },
+    {
+      "minute": 18,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "home",
+      "player": "安在俊",
+      "player2": "全珉洸",
+      "description": "浦项制铁安在俊破门得分，全珉洸助攻"
+    },
+    {
+      "minute": 22,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "李昌雨",
+      "description": "浦项制铁李昌雨犯规"
+    },
+    {
+      "minute": 23,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "home",
+      "player": "安在俊",
+      "player2": "黄瑞雄",
+      "description": "浦项制铁安在俊梅开二度，黄瑞雄助攻"
+    },
+    {
+      "minute": 41,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "李帅",
+      "description": "上海海港李帅犯规"
+    },
+    {
+      "minute": 42,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "奥斯卡·梅伦多",
+      "description": "上海海港奥斯卡·梅伦多犯规"
+    },
+    {
+      "minute": 45,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "奇诚庸",
+      "description": "浦项制铁奇诚庸犯规"
+    },
+    {
+      "minute": 46,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "刘祝润",
+      "playerOut": "武磊",
+      "description": "上海海港刘祝润替换武磊上场"
+    },
+    {
+      "minute": 46,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "张源",
+      "playerOut": "奥斯卡·梅伦多",
+      "description": "上海海港张源替换奥斯卡·梅伦多上场"
+    },
+    {
+      "minute": 48,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "魏震",
+      "description": "上海海港魏震犯规"
+    },
+    {
+      "minute": 57,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "金东进",
+      "playerOut": "黄瑞雄",
+      "description": "浦项制铁金东进替换黄瑞雄上场"
+    },
+    {
+      "minute": 64,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "赵相赫",
+      "playerOut": "安在俊",
+      "description": "浦项制铁赵相赫替换安在俊上场"
+    },
+    {
+      "minute": 66,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "豪梅·格劳",
+      "playerOut": "安佩姆",
+      "description": "上海海港格劳替换安佩姆上场"
+    },
+    {
+      "minute": 66,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "李新翔",
+      "playerOut": "维塔尔",
+      "description": "上海海港李新翔替换维塔尔上场"
+    },
+    {
+      "minute": 76,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "米格尔·坎波斯",
+      "playerOut": "吾米提江",
+      "description": "上海海港坎波斯替换吾米提江上场"
+    },
+    {
+      "minute": 77,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "申光勋",
+      "playerOut": "李昌雨",
+      "description": "浦项制铁申光勋替换李昌雨上场"
+    },
+    {
+      "minute": 77,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "金胜浩",
+      "playerOut": "西屋健",
+      "description": "浦项制铁金胜浩替换西屋健上场"
+    },
+    {
+      "minute": 82,
+      "minute_extra": 0,
+      "type": "disallowed_goal",
+      "team": "home",
+      "player": "万德森",
+      "description": "浦项制铁万德森进球因犯规被吹无效"
+    },
+    {
+      "minute": 90,
+      "minute_extra": 1,
+      "type": "goal",
+      "team": "away",
+      "player": "豪梅·格劳",
+      "player2": "刘祝润",
+      "description": "上海海港格劳破门得分，刘祝润助攻"
+    }
+  ],
+  "statistics": [
+    {
+      "name": "期望进球数 (xG)",
+      "home": "1.86",
+      "away": "0.39"
+    },
+    {
+      "name": "控球率",
+      "home": "40%",
+      "away": "60%"
+    },
+    {
+      "name": "绝佳机会",
+      "home": 6,
+      "away": 0
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 20,
+      "away": 15
+    },
+    {
+      "name": "总射门",
+      "home": 13,
+      "away": 9
+    },
+    {
+      "name": "射正",
+      "home": 5,
+      "away": 2
+    },
+    {
+      "name": "射偏",
+      "home": 4,
+      "away": 4
+    },
+    {
+      "name": "被封堵射门",
+      "home": 4,
+      "away": 3
+    },
+    {
+      "name": "禁区内射门",
+      "home": 8,
+      "away": 4
+    },
+    {
+      "name": "禁区外射门",
+      "home": 5,
+      "away": 5
+    },
+    {
+      "name": "击中门框",
+      "home": 0,
+      "away": 0
+    },
+    {
+      "name": "头球破门",
+      "home": 1,
+      "away": 0
+    },
+    {
+      "name": "射正预期进球 (xGOT)",
+      "home": "3.16",
+      "away": "0.13"
+    },
+    {
+      "name": "把握绝佳机会",
+      "home": 2,
+      "away": 0
+    },
+    {
+      "name": "错失绝佳机会",
+      "home": 4,
+      "away": 0
+    },
+    {
+      "name": "角球",
+      "home": 7,
+      "away": 7
+    },
+    {
+      "name": "任意球",
+      "home": 11,
+      "away": 14
+    },
+    {
+      "name": "越位",
+      "home": 6,
+      "away": 1
+    },
+    {
+      "name": "传球总数",
+      "home": 329,
+      "away": 503
+    },
+    {
+      "name": "准确传球",
+      "home": "260 (79%)",
+      "away": "425 (84%)"
+    },
+    {
+      "name": "长传总数",
+      "home": 54,
+      "away": 44
+    },
+    {
+      "name": "准确长传",
+      "home": "18 (33%)",
+      "away": "24 (55%)"
+    },
+    {
+      "name": "进攻三区传球",
+      "home": 92,
+      "away": 96
+    },
+    {
+      "name": "准确进攻三区传球",
+      "home": "73 (79%)",
+      "away": "62 (65%)"
+    },
+    {
+      "name": "传中总数",
+      "home": 13,
+      "away": 11
+    },
+    {
+      "name": "准确传中",
+      "home": "7 (54%)",
+      "away": "3 (27%)"
+    },
+    {
+      "name": "期望助攻 (xA)",
+      "home": "1.84",
+      "away": "0.35"
+    },
+    {
+      "name": "关键传球",
+      "home": 10,
+      "away": 7
+    },
+    {
+      "name": "界外球",
+      "home": 19,
+      "away": 17
+    },
+    {
+      "name": "犯规",
+      "home": 13,
+      "away": 12
+    },
+    {
+      "name": "赢得对抗",
+      "home": 26,
+      "away": 42
+    },
+    {
+      "name": "抢断",
+      "home": 9,
+      "away": 14
+    },
+    {
+      "name": "成功抢断",
+      "home": "6 (67%)",
+      "away": "11 (79%)"
+    },
+    {
+      "name": "拦截",
+      "home": 10,
+      "away": 8
+    },
+    {
+      "name": "解围",
+      "home": 23,
+      "away": 15
+    },
+    {
+      "name": "导致射门失误",
+      "home": 0,
+      "away": 2
+    },
+    {
+      "name": "导致丢球失误",
+      "home": 1,
+      "away": 1
+    },
+    {
+      "name": "门将扑救",
+      "home": "1/2",
+      "away": "3/5"
+    },
+    {
+      "name": "面对射正预期进球 (xGOT faced)",
+      "home": "0.13",
+      "away": "3.16"
+    },
+    {
+      "name": "失球数",
+      "home": 1,
+      "away": 2
+    },
+    {
+      "name": "预期避免失球 (Goals prevented)",
+      "home": "-0.87",
+      "away": "1.16"
+    },
+    {
+      "name": "球门球",
+      "home": 7,
+      "away": 4
+    }
+  ],
+  "summary": "2026/27赛季亚冠精英联赛联赛阶段第6轮，浦项制铁主场2-1战胜上海海港。上半场安在俊5分钟内连入两球帮助浦项制铁取得2-0领先；下半场上海海港多次换人调整并在补时第1分钟由格劳扳回一球，但最终仍以1-2客场落败。",
+  "keyFactors": [
+    "浦项制铁在预期进球（1.86比0.39）和绝佳机会（6次比0次）上占据明显优势，上半场凭借安在俊的梅开二度确立两球领先",
+    "上海海港虽然控球率达到60%、传球总数503次占优，但进攻端绝对机会有限，直到伤停补时阶段才由替补登场的格劳扳回一球",
+    "下半场双方均有较多换人调整，浦项制铁在第82分钟曾由万德森破门但因犯规被判无效"
+  ],
+  "highlights": []
+}
