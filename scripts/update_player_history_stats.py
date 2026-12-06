@@ -64,13 +64,16 @@ COMPETITION_KEY_MAP = {
     '超级杯': 'supercup',
 }
 
-# 报告/标准名 -> player_history_stats.json（Excel）中的名字
+# 报告名/旧档案名 -> players.json 标准名（唯一标准，避免分开统计）
 ALIAS_MAP = {
-    '让克劳德': '让·克劳德',
-    '让·克劳德': '让·克劳德',
-    '奥斯卡·梅伦多': '梅伦多',
-    '维塔尔': '马特乌斯·维塔尔',
-    '吾米提江': '吾米提江.玉苏普',
+    '让·克劳德': '让克劳德',
+    '让·克洛德': '让克劳德',
+    '马特乌斯·维塔尔': '维塔尔',
+    '马特乌斯·维塔乌': '维塔尔',
+    '梅伦多': '奥斯卡·梅伦多',
+    '奇科·梅伦多': '奥斯卡·梅伦多',
+    '吾米提江.玉苏普': '吾米提江',
+    '吾米提江·玉苏普': '吾米提江',
     # 历史名单错别字（2007 中乙名单“柏佳俊”，实名柏佳骏，生日相同）
     '柏佳俊': '柏佳骏',
     # 报告/名单简写 -> 全名
@@ -191,15 +194,21 @@ def is_goalkeeper(player):
 
 
 def build_baseline():
-    """从 Excel 读取基线球员列表（结构与 convert_player_history 输出一致）"""
+    """从 Excel 读取基线球员列表（结构与 convert_player_history 输出一致）。
+
+    Excel 中的旧档案名（让·克劳德/马特乌斯·维塔尔/梅伦多/吾米提江.玉苏普）统一归一为
+    players.json 标准名，保证 --full 全量重算与增量口径一致。
+    """
     wb = openpyxl.load_workbook(EXCEL_INPUT, data_only=True)
     sheets = {SHEET_MAP.get(ws.title, ws.title): read_sheet(ws) for ws in wb.worksheets}
     summary = sheets['summary']
 
     players = []
+    seen = {}
     for name, meta in summary.items():
+        std = ALIAS_MAP.get(name, name)
         player = {
-            'name': name,
+            'name': std,
             'birthDate': meta['birthDate'],
             'position': meta['position'],
             'nationality': meta['nationality'],
@@ -207,6 +216,15 @@ def build_baseline():
         }
         for key in COMPETITION_KEYS:
             player[key] = dict(sheets[key][name]['stats']) if name in sheets[key] else None
+        if std in seen:  # Excel 两种写法归一后撞名时合并（正常不发生）
+            target = seen[std]
+            for key in ['summary'] + COMPETITION_KEYS:
+                src, dst = player.get(key), target.get(key)
+                if isinstance(src, dict) and isinstance(dst, dict):
+                    for f, v in src.items():
+                        dst[f] = to_int(dst.get(f)) + to_int(v)
+            continue
+        seen[std] = player
         players.append(player)
     return players
 
