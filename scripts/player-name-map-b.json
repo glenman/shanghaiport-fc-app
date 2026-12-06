@@ -1,0 +1,754 @@
+{
+  "title": "上海海港B队 Flashscore 球员名称映射表（抓取流程用）",
+  "version": "1.0",
+  "created_date": "2026-12-04",
+  "cn_name_source": "public/data/players_b.json（B队正式名单, 40人, 中文名以此为准）",
+  "usage": {
+    "season_rule": "同 player-name-map.json：按赛季组织, 新赛季以新赛季 players_b.json 重做, 旧赛季保留",
+    "primary_key": "number（球衣号, 同一赛季内唯一）",
+    "match_priority": [
+      "flashscore_id",
+      "slug",
+      "display_name",
+      "number（限队伍）"
+    ],
+    "rule_no_guess": "查不到输出待确认：{原名}, 禁止猜测",
+    "note": "B队英文标识（slug/id/显示名）从中乙 feed 事件与 Lineups 页逐步采集回填; 对手按队积累在 opponents"
+  },
+  "seasons": {
+    "2026": {
+      "port_team_name": "上海海港富盛经开",
+      "cn_name_ref": "public/data/players_b.json（40人）",
+      "head_coach": {
+        "cn": "成耀东",
+        "flashscore": {
+          "id": "lp9xSuiB",
+          "slug": "yaodong-cheng",
+          "display_names": [
+            "Yaodong Cheng"
+          ],
+          "evidence": "2026-11-08 Lineups 页 COACHES 段实测"
+        }
+      },
+      "port_players": [
+        {
+          "number": 1,
+          "cn": "任子豪",
+          "position": "门将",
+          "players_json_id": 1,
+          "flashscore": {
+            "display_names": [
+              "Ren Zihao"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 5,
+          "cn": "范威阳",
+          "position": "后卫",
+          "players_json_id": 2,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 7,
+          "cn": "王逸伟",
+          "position": "后卫",
+          "players_json_id": 3,
+          "flashscore": {
+            "display_names": [
+              "Wang Yiwei"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 8,
+          "cn": "范阳阳",
+          "position": "前卫",
+          "players_json_id": 4,
+          "flashscore": {
+            "display_names": [
+              "Fan Y."
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 9,
+          "cn": "黎德明",
+          "position": "前卫",
+          "players_json_id": 5,
+          "flashscore": {
+            "display_names": [
+              "Deming Li"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 10,
+          "cn": "张慧宇",
+          "position": "前锋",
+          "players_json_id": 6,
+          "flashscore": {
+            "display_names": [
+              "Zhang Huiyu"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 13,
+          "cn": "姜天乐",
+          "position": "后卫",
+          "players_json_id": 7,
+          "flashscore": {
+            "display_names": [
+              "Jiang Tianle"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 14,
+          "cn": "李圣龙",
+          "position": "前锋",
+          "players_json_id": 8,
+          "flashscore": {
+            "display_names": [
+              "Li Shenglong"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 16,
+          "cn": "李佳奇",
+          "position": "前卫",
+          "players_json_id": 9,
+          "flashscore": {
+            "display_names": [
+              "Li Jaqi"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 18,
+          "cn": "韩杨",
+          "position": "前锋",
+          "players_json_id": 10,
+          "flashscore": {
+            "display_names": [
+              "Han Yang"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 19,
+          "cn": "黄雍海",
+          "position": "后卫",
+          "players_json_id": 11,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 20,
+          "cn": "谢鸿宇",
+          "position": "后卫",
+          "players_json_id": 12,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 21,
+          "cn": "黎明",
+          "position": "后卫",
+          "players_json_id": 13,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 23,
+          "cn": "李阳",
+          "position": "前卫",
+          "players_json_id": 14,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 24,
+          "cn": "李瑞龙",
+          "position": "前卫",
+          "players_json_id": 15,
+          "flashscore": {
+            "display_names": [
+              "Li Ruilong"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 27,
+          "cn": "任晓航",
+          "position": "前卫",
+          "players_json_id": 16,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 29,
+          "cn": "陆威宇",
+          "position": "前卫",
+          "players_json_id": 17,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 30,
+          "cn": "许瑞轩",
+          "position": "后卫",
+          "players_json_id": 18,
+          "flashscore": {
+            "display_names": [
+              "Xu Ruixuan"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 35,
+          "cn": "温钧翔",
+          "position": "前锋",
+          "players_json_id": 19,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 37,
+          "cn": "张俊杰",
+          "position": "前卫",
+          "players_json_id": 20,
+          "flashscore": {
+            "display_names": [
+              "Zhang J."
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 43,
+          "cn": "汪照普",
+          "position": "前卫",
+          "players_json_id": 21,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 44,
+          "cn": "杨黔东",
+          "position": "前卫",
+          "players_json_id": 22,
+          "flashscore": {
+            "display_names": [
+              "Yang Q."
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 46,
+          "cn": "崔峻诚",
+          "position": "前锋",
+          "players_json_id": 23,
+          "flashscore": {
+            "display_names": [
+              "Juncheng Cui"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 48,
+          "cn": "李俊哲",
+          "position": "后卫",
+          "players_json_id": 24,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 50,
+          "cn": "王启戎",
+          "position": "门将",
+          "players_json_id": 25,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 51,
+          "cn": "刘铁诚",
+          "position": "后卫",
+          "players_json_id": 26,
+          "flashscore": {
+            "display_names": [
+              "Liu T."
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 52,
+          "cn": "刘文钦",
+          "position": "后卫",
+          "players_json_id": 27,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 53,
+          "cn": "李智良",
+          "position": "门将",
+          "players_json_id": 28,
+          "flashscore": {
+            "display_names": [
+              "Li Zhiliang"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 54,
+          "cn": "王东承",
+          "position": "后卫",
+          "players_json_id": 29,
+          "flashscore": {
+            "display_names": [
+              "Wang Dongcheng"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 55,
+          "cn": "张宇航",
+          "position": "门将",
+          "players_json_id": 30,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 56,
+          "cn": "姜宇斐",
+          "position": "前卫",
+          "players_json_id": 31,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 57,
+          "cn": "梁锦鸿",
+          "position": "前卫",
+          "players_json_id": 32,
+          "flashscore": {
+            "display_names": [
+              "Jinhong Liang"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 58,
+          "cn": "曹哲哲",
+          "position": "前卫",
+          "players_json_id": 33,
+          "flashscore": {
+            "display_names": [
+              "Cao Zhezhe"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 59,
+          "cn": "王晶磊",
+          "position": "后卫",
+          "players_json_id": 34,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 60,
+          "cn": "王丹",
+          "position": "前锋",
+          "players_json_id": 35,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        },
+        {
+          "number": 2,
+          "cn": "张卫",
+          "position": "后卫",
+          "players_json_id": 36,
+          "flashscore": {
+            "display_names": [
+              "Zhang Wei"
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 3,
+          "cn": "王政",
+          "position": "后卫",
+          "players_json_id": 37,
+          "flashscore": {
+            "display_names": [
+              "Wang Z."
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 11,
+          "cn": "李泽生",
+          "position": "前卫",
+          "players_json_id": 38,
+          "flashscore": {
+            "display_names": [
+              "Li Z."
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 39,
+          "cn": "黄文政",
+          "position": "前锋",
+          "players_json_id": 39,
+          "flashscore": {
+            "display_names": [
+              "Huang W."
+            ],
+            "evidence": "2026-11-08 中乙第30轮 Lineups 页实测"
+          }
+        },
+        {
+          "number": 17,
+          "cn": "彭子鸣",
+          "position": "前锋",
+          "players_json_id": 40,
+          "flashscore": {
+            "evidence": "players_b.json（英文名待从 feed/Lineups 采集）"
+          }
+        }
+      ],
+      "opponents": {
+        "_说明": "中乙对手逐队积累; 中文名与原版报告核对后回填, 英文标识从 feed/Lineups 采集",
+        "深圳二零二八": [
+          {
+            "number": 1,
+            "cn": "蒿目鉴",
+            "position": "门将",
+            "flashscore": {
+              "display_names": [
+                "Hao M."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 45,
+            "cn": "袁梓楠",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Yuan Z."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 5,
+            "cn": "海界清",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Hai J."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 15,
+            "cn": "陈子文",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Chen Z."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 6,
+            "cn": "栾程",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Luan Cheng"
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 8,
+            "cn": "陈伟",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Chen W."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "IcSrS0Tb",
+              "slug": "chen-wei"
+            }
+          },
+          {
+            "number": 27,
+            "cn": "刘权锋",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Liu Q."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "lMYfrYzf",
+              "slug": "liu-quanfeng"
+            }
+          },
+          {
+            "number": 57,
+            "cn": "王梓洋",
+            "position": "前锋",
+            "flashscore": {
+              "display_names": [
+                "Wang Ziyang"
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "QeNMuHZ2",
+              "slug": "wang-ziyang"
+            }
+          },
+          {
+            "number": 17,
+            "cn": "时子豪",
+            "position": "前锋",
+            "flashscore": {
+              "display_names": [
+                "Shi Z."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "zwcxeBKa",
+              "slug": "shi-zihao"
+            }
+          },
+          {
+            "number": 47,
+            "cn": "黄梓舜",
+            "position": "前锋",
+            "flashscore": {
+              "display_names": [
+                "Huang Z."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "SWH6Z3hM",
+              "slug": "huang-zishun"
+            }
+          },
+          {
+            "number": 49,
+            "cn": "姜文璟",
+            "position": "前锋",
+            "flashscore": {
+              "display_names": [
+                "Jiang W."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "bF8xUsGq",
+              "slug": "jiang-wenjing"
+            }
+          },
+          {
+            "number": 28,
+            "cn": "王志远",
+            "position": "前锋",
+            "flashscore": {
+              "display_names": [
+                "Wang Zhiyuan"
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "8AHtpQRs",
+              "slug": "wang-zhiyuan"
+            }
+          },
+          {
+            "number": 11,
+            "cn": "陆昶烨",
+            "position": "前锋",
+            "flashscore": {
+              "display_names": [
+                "Lu C."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "I1QBvjzJ",
+              "slug": "lu-changye"
+            }
+          },
+          {
+            "number": 10,
+            "cn": "李沛霖",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Li P."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "S8uSvaU1",
+              "slug": "li-peilin"
+            }
+          },
+          {
+            "number": 24,
+            "cn": "潘锘均",
+            "position": "前锋",
+            "flashscore": {
+              "display_names": [
+                "Pan N."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "0IommxuC",
+              "slug": "pan-nuojun"
+            }
+          },
+          {
+            "number": 20,
+            "cn": "黎乐航",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Li L."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对; feed 事件 slug 实测",
+              "id": "0bemnsxS",
+              "slug": "li-lehang"
+            }
+          },
+          {
+            "number": 4,
+            "cn": "李明杰",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Li Mingjie"
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 43,
+            "cn": "袁建锐",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Yuan J."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 12,
+            "cn": "黄永苏",
+            "position": "门将",
+            "flashscore": {
+              "display_names": [
+                "Yongsu Huang"
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 29,
+            "cn": "邓智涛",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Deng Z."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 30,
+            "cn": "胡洪宾",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Hu H."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 14,
+            "cn": "刘沛祺",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Liu P."
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          },
+          {
+            "number": 44,
+            "cn": "黄俊煊",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Huang Junxuan"
+              ],
+              "evidence": "2026-11-08 中乙第30轮 Lineups 页+原版报告核对"
+            }
+          }
+        ]
+      },
+      "port_team_name_variants": [
+        "上海海港B队（第1轮写法）",
+        "上海海港富盛经开队（第19轮写法）"
+      ]
+    }
+  },
+  "notes": [
+    "B队模板（team-b）比一队简单: 无 matchTimeline/officials/matchDetails, 用 highlights(goal/card)+playerStats",
+    "替补名单 substitutedAt/substitutedFor 语义与一队一致: 登场球员+时间+被换下者"
+  ]
+}

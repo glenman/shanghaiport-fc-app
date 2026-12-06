@@ -31,3 +31,6 @@ datafile/audit-*/
 *.backup.json
 
 datafile/
+
+# Match data collection caches (抓取缓存与运行中间件)
+scripts/collect_match/cache/

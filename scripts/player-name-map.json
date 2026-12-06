@@ -1,0 +1,870 @@
+{
+  "title": "上海海港 Flashscore 球员名称映射表（抓取流程用）",
+  "version": "2.0",
+  "created_date": "2026-12-03",
+  "cn_name_source": "public/data/players.json（网站正式球员数据，中文名以此为准保持一致）",
+  "usage": {
+    "season_rule": "映射表按赛季组织（seasons.{年份}）。每个新赛季开始（球员名单/号码更新后）新建一个赛季节点：以新赛季 players.json 为中文名基准重做海港侧映射；Flashscore 侧 slug/id/display_names 从新赛季第一场比赛的 feed/Lineups 页逐步采集回填。旧赛季节点保留不动，供历史场次复跑",
+    "primary_key": "number（球衣号码；同一赛季内唯一。注意海港与对手同号不同人，查找必须限定队伍）",
+    "match_priority": [
+      "flashscore_id（feed IU 字段 /player/{slug}/{id}/ 中的 id，精确匹配，跨赛季最稳）",
+      "slug（同上，防同一赛季内 ID 变更）",
+      "display_name（Lineups 页抓取的英文名，含缩写）",
+      "number（Lineups 页自带球衣号，兜底，仅当队伍已确认）"
+    ],
+    "rule_no_guess": "四级都查不到时输出『待确认：{原名}』，禁止按拼音或记忆猜测中文名（11-08 教训：Ma Y. 猜成马宁、Kunimoto 猜成国本裕基）",
+    "cn_variants": "cn_variants 收录原版历史报告中出现过的其他写法，仅用于识别旧报告文本，生成新报告一律用 cn（与 players.json 一致）",
+    "evidence_legend": {
+      "feed-1108": "2026-11-08 中超第30轮 df_sui 事件 feed（slug/ID 为 Flashscore 原始值，最可靠）",
+      "lineups-1201": "2026-12-01 亚冠第6轮 Flashscore Lineups 页 innerText 抓取",
+      "lineups-1108": "2026-11-08 Flashscore Lineups 页（替补席/缺阵段）",
+      "report": "仅原版中文报告有记载，Flashscore 英文标识尚未采集"
+    }
+  },
+  "seasons": {
+    "2026": {
+      "cn_name_ref": "public/data/players.json（38人，与赛季报告一致）",
+      "head_coach": {
+        "cn": "凯文·穆斯卡特",
+        "flashscore": {
+          "display_names": [
+            "Muscat K."
+          ],
+          "evidence": "feed MIT 段"
+        },
+        "cn_variants": [
+          "穆斯卡特（部分轮次简写）",
+          "凯文·马斯卡特（错字）"
+        ]
+      },
+      "port_players": [
+        {
+          "number": 1,
+          "cn": "颜骏凌",
+          "position": "守门员",
+          "players_json_id": 1,
+          "flashscore": {
+            "display_names": [
+              "Yan Junling"
+            ],
+            "evidence": "lineups-1201",
+            "id": "hCk81JOT",
+            "slug": "yan-junling"
+          }
+        },
+        {
+          "number": 3,
+          "cn": "蒋光太",
+          "position": "后卫",
+          "players_json_id": 2,
+          "flashscore": {
+            "id": "WEOqUGnp",
+            "slug": "browning-tyias",
+            "display_names": [
+              "Browning Tyias"
+            ],
+            "evidence": "feed-1108 + lineups-1201"
+          }
+        },
+        {
+          "number": 4,
+          "cn": "王燊超",
+          "position": "后卫",
+          "players_json_id": 3,
+          "flashscore": {
+            "id": "Wfhy1Z0D",
+            "slug": "wang-shenchao",
+            "display_names": [
+              "Wang Shenchao"
+            ],
+            "evidence": "feed-1108"
+          }
+        },
+        {
+          "number": 5,
+          "cn": "张琳芃",
+          "position": "后卫",
+          "players_json_id": 4,
+          "flashscore": {
+            "id": "Y58LKum1",
+            "slug": "zhang-linpeng",
+            "display_names": [
+              "Zhang Linpeng"
+            ],
+            "evidence": "feed-1108 + lineups-1108"
+          }
+        },
+        {
+          "number": 6,
+          "cn": "张源",
+          "position": "中场",
+          "players_json_id": 5,
+          "flashscore": {
+            "id": "zkldjDvQ",
+            "slug": "zhang-yuan",
+            "display_names": [
+              "Zhang Yuan"
+            ],
+            "evidence": "feed-1108 + lineups-1108"
+          }
+        },
+        {
+          "number": 7,
+          "cn": "武磊",
+          "position": "前锋",
+          "players_json_id": 6,
+          "flashscore": {
+            "id": "239IfDTS",
+            "slug": "wu-lei",
+            "display_names": [
+              "Wu Lei"
+            ],
+            "evidence": "feed-1108 + lineups-1201"
+          }
+        },
+        {
+          "number": 8,
+          "cn": "让克劳德",
+          "position": "中场",
+          "players_json_id": 7,
+          "nationality": "多哥",
+          "cn_variants": [
+            "让·克劳德",
+            "让·克洛德"
+          ],
+          "flashscore": {
+            "evidence": "report（Flashscore 英文名未采集，以号码 8 锚定）",
+            "id": "QgCDnXG1",
+            "slug": "jean-claude",
+            "display_names": [
+              "Jean Claude"
+            ]
+          }
+        },
+        {
+          "number": 10,
+          "cn": "维塔尔",
+          "position": "中场",
+          "players_json_id": 8,
+          "cn_variants": [
+            "马特乌斯·维塔尔"
+          ],
+          "flashscore": {
+            "display_names": [
+              "Mateus Vital"
+            ],
+            "evidence": "lineups-1201",
+            "id": "xOHv6BnA",
+            "slug": "mateus-vital"
+          }
+        },
+        {
+          "number": 11,
+          "cn": "加布里埃尔",
+          "position": "前锋",
+          "players_json_id": 9,
+          "note": "超级杯+中超1-5轮后从名单消失",
+          "flashscore": {
+            "display_names": [
+              "Gabrielzinho"
+            ],
+            "evidence": "lineups-1108（Inactive，推断同一人，待核）",
+            "id": "UPI1UvXF",
+            "slug": "gabrielzinho"
+          }
+        },
+        {
+          "number": 12,
+          "cn": "陈威",
+          "position": "守门员",
+          "players_json_id": 10,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "GCFUvAtK",
+            "slug": "chen-wei",
+            "display_names": [
+              "Chen Wei"
+            ]
+          }
+        },
+        {
+          "number": 13,
+          "cn": "魏震",
+          "position": "后卫",
+          "players_json_id": 11,
+          "flashscore": {
+            "display_names": [
+              "Wei Zhen"
+            ],
+            "evidence": "lineups-1201",
+            "id": "QexdCARP",
+            "slug": "wei-zhen"
+          }
+        },
+        {
+          "number": 14,
+          "cn": "安永佳",
+          "position": "前锋",
+          "players_json_id": 12,
+          "flashscore": {
+            "display_names": [
+              "Orr M."
+            ],
+            "evidence": "lineups-1108 + lineups-1201",
+            "id": "007G4LLu",
+            "slug": "orr-matthew-elliot-wing-kai"
+          }
+        },
+        {
+          "number": 16,
+          "cn": "豪梅·格劳",
+          "position": "中场",
+          "players_json_id": 37,
+          "note": "仅亚冠报名",
+          "flashscore": {
+            "evidence": "lineups-1108（Inactive）",
+            "display_names": [
+              "Grau J."
+            ],
+            "id": "nwDKcZZ3",
+            "slug": "grau-jaume"
+          }
+        },
+        {
+          "number": 17,
+          "cn": "安佩姆",
+          "position": "前锋",
+          "players_json_id": 13,
+          "flashscore": {
+            "id": "0Evt03hD",
+            "slug": "ampem-prince",
+            "display_names": [
+              "Ampem P. O."
+            ],
+            "evidence": "feed-1108 + lineups-1201"
+          }
+        },
+        {
+          "number": 19,
+          "cn": "王振澳",
+          "position": "后卫",
+          "players_json_id": 14,
+          "flashscore": {
+            "id": "fujWufVq",
+            "slug": "wang-zhenao",
+            "display_names": [
+              "Wang Zhenao"
+            ],
+            "evidence": "feed-1108"
+          }
+        },
+        {
+          "number": 20,
+          "cn": "杨世元",
+          "position": "中场",
+          "players_json_id": 15,
+          "cn_variants": [
+            "杨士元（原版第4轮 timeline 错字）"
+          ],
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "WbtpaldI",
+            "slug": "yang-shiyuan",
+            "display_names": [
+              "Yang Shiyuan"
+            ]
+          }
+        },
+        {
+          "number": 21,
+          "cn": "奥斯卡·梅伦多",
+          "position": "中场",
+          "players_json_id": 36,
+          "cn_variants": [
+            "梅伦多"
+          ],
+          "flashscore": {
+            "id": "YBQLPtt5",
+            "slug": "melendo-oscar",
+            "display_names": [
+              "Melendo O."
+            ],
+            "evidence": "feed-1108 + lineups-1201"
+          }
+        },
+        {
+          "number": 22,
+          "cn": "杨希",
+          "position": "后卫",
+          "players_json_id": 16,
+          "flashscore": {
+            "id": "fBcHVEqT",
+            "slug": "yang-alex",
+            "display_names": [
+              "Yang A."
+            ],
+            "evidence": "feed-1108 + lineups-1201"
+          }
+        },
+        {
+          "number": 23,
+          "cn": "傅欢",
+          "position": "后卫",
+          "players_json_id": 17,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "hO1Zs79L",
+            "slug": "fu-huan",
+            "display_names": [
+              "Fu Huan"
+            ]
+          }
+        },
+        {
+          "number": 26,
+          "cn": "刘若钒",
+          "position": "中场",
+          "players_json_id": 18,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "EyHTimQP",
+            "slug": "liu-ruofan",
+            "display_names": [
+              "Liu Ruofan"
+            ]
+          }
+        },
+        {
+          "number": 28,
+          "cn": "岳鑫",
+          "position": "后卫",
+          "players_json_id": 19,
+          "flashscore": {
+            "display_names": [
+              "Yue Xin"
+            ],
+            "evidence": "lineups-1108（红牌停赛）",
+            "id": "reNTGebS",
+            "slug": "yue-xin"
+          }
+        },
+        {
+          "number": 31,
+          "cn": "鲍世蒙",
+          "position": "后卫",
+          "players_json_id": 20,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "AXjcp6gi",
+            "slug": "bao-shimeng",
+            "display_names": [
+              "Bao Shimeng"
+            ]
+          }
+        },
+        {
+          "number": 32,
+          "cn": "李帅",
+          "position": "后卫",
+          "players_json_id": 21,
+          "flashscore": {
+            "id": "beTT7Ymg",
+            "slug": "li-shuai",
+            "display_names": [
+              "Li Shuai"
+            ],
+            "evidence": "feed-1108 + lineups-1201"
+          }
+        },
+        {
+          "number": 33,
+          "cn": "刘祝润",
+          "position": "前锋",
+          "players_json_id": 22,
+          "flashscore": {
+            "display_names": [
+              "Liu Zhurun"
+            ],
+            "evidence": "lineups-1108（黄牌停赛）",
+            "id": "MgQ8yy1i",
+            "slug": "liu-zhurun"
+          }
+        },
+        {
+          "number": 37,
+          "cn": "张俊杰",
+          "players_json_id": null,
+          "note": "预备队，仅足协杯第4、5轮出场；不在 players.json 中",
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "KCkq47a0",
+            "slug": "chen-zeshi",
+            "display_names": [
+              "Zhang J."
+            ]
+          }
+        },
+        {
+          "number": 38,
+          "cn": "卢永涛",
+          "position": "中场",
+          "players_json_id": 23,
+          "flashscore": {
+            "display_names": [
+              "Lu Yongtao"
+            ],
+            "evidence": "lineups-1108 + lineups-1201",
+            "id": "rmvXoFQu",
+            "slug": "lu-yongtao"
+          }
+        },
+        {
+          "number": 40,
+          "cn": "吾米提江",
+          "position": "后卫",
+          "players_json_id": 24,
+          "flashscore": {
+            "display_names": [
+              "Yusup Umidjan"
+            ],
+            "evidence": "lineups-1201",
+            "id": "pUProZbH",
+            "slug": "umutjan"
+          }
+        },
+        {
+          "number": 44,
+          "cn": "米格尔·坎波斯",
+          "position": "后卫",
+          "players_json_id": 38,
+          "cn_variants": [
+            "费雷拉（原版亚冠第5轮写法）"
+          ],
+          "note": "仅亚冠报名",
+          "flashscore": {
+            "evidence": "lineups-1108（Inactive）",
+            "display_names": [
+              "Ferreira M."
+            ],
+            "id": "EqeIh0CD",
+            "slug": "campos-miguel"
+          }
+        },
+        {
+          "number": 45,
+          "cn": "莱昂纳多",
+          "position": "前锋",
+          "players_json_id": 25,
+          "flashscore": {
+            "id": "QuU9Vqpg",
+            "slug": "leo",
+            "display_names": [
+              "Leonardo"
+            ],
+            "evidence": "feed-1108 + lineups-1201"
+          }
+        },
+        {
+          "number": 47,
+          "cn": "蒯纪闻",
+          "position": "中场",
+          "players_json_id": 26,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "QuDb5Xta",
+            "slug": "kuai-jiwen",
+            "display_names": [
+              "Kuai Jiwen"
+            ]
+          }
+        },
+        {
+          "number": 49,
+          "cn": "李新翔",
+          "position": "前锋",
+          "players_json_id": 27,
+          "flashscore": {
+            "id": "rTFIShw3",
+            "slug": "li-xinxiang",
+            "display_names": [
+              "Li X."
+            ],
+            "evidence": "feed-1108"
+          }
+        },
+        {
+          "number": 53,
+          "cn": "李智良",
+          "position": "守门员",
+          "players_json_id": 28,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "display_names": [
+              "Li Zhiliang"
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "cn": "王东承",
+          "position": "中场",
+          "players_json_id": 29,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "display_names": [
+              "Wang Dongcheng"
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "cn": "张宇航",
+          "position": "守门员",
+          "players_json_id": 30,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "display_names": [
+              "Yuhang Zhang"
+            ]
+          }
+        },
+        {
+          "number": 56,
+          "cn": "姜宇斐",
+          "position": "后卫",
+          "players_json_id": 31,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "display_names": [
+              "Jiang Yufei"
+            ]
+          }
+        },
+        {
+          "number": 57,
+          "cn": "梁锦鸿",
+          "position": "前锋",
+          "players_json_id": 32,
+          "note": "在 players.json 中但全年未出场，Flashscore 证据暂无",
+          "flashscore": {
+            "evidence": "report（无出场记录）"
+          }
+        },
+        {
+          "number": 58,
+          "cn": "曹哲哲",
+          "position": "中场",
+          "players_json_id": 33,
+          "flashscore": {
+            "evidence": "report（英文名未采集）"
+          }
+        },
+        {
+          "number": 59,
+          "cn": "王晶磊",
+          "position": "后卫",
+          "players_json_id": 34,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "id": "zP7KFsc2",
+            "slug": "xiao-lirong",
+            "display_names": [
+              "Wang Jinglei"
+            ]
+          }
+        },
+        {
+          "number": 60,
+          "cn": "王丹",
+          "position": "前锋",
+          "players_json_id": 35,
+          "flashscore": {
+            "evidence": "report（英文名未采集）",
+            "display_names": [
+              "Wang D."
+            ]
+          }
+        }
+      ],
+      "opponents": {
+        "_说明": "按对手球队逐队积累；slug/id 为 2026-11-08 feed 实测值，中文名经与原版报告对照核正；每赛季重新积累",
+        "辽宁铁人": [
+          {
+            "number": 3,
+            "cn": "潘喜明",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Pan Ximing"
+              ],
+              "evidence": "lineups-1108"
+            }
+          },
+          {
+            "number": 5,
+            "cn": "迪力穆拉提·毛拉尼牙孜",
+            "position": "后卫",
+            "flashscore": {
+              "id": "ITuQ1Tx0",
+              "slug": "mawlanyaz-dilmurat",
+              "display_names": [
+                "Mawlanniyaz D."
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 7,
+            "cn": "安以恩",
+            "position": "前锋",
+            "flashscore": {
+              "id": "x2YBZKrc",
+              "slug": "kouame-ange",
+              "display_names": [
+                "Kouame A."
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 8,
+            "cn": "严鼎皓",
+            "position": "中场",
+            "flashscore": {
+              "id": "25JoeRGE",
+              "slug": "dinghao-yan",
+              "display_names": [
+                "Yan Dinghao"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 9,
+            "cn": "姆本扎",
+            "position": "前锋",
+            "flashscore": {
+              "id": "SfqO6luj",
+              "slug": "mbenza-guy",
+              "display_names": [
+                "Mbenza G."
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 10,
+            "cn": "邦本宜裕",
+            "position": "中场",
+            "cn_variants": [
+              "国本拓弥（原版第15轮另一译法）"
+            ],
+            "flashscore": {
+              "id": "rNBW54VL",
+              "slug": "kunimoto-takahiro",
+              "display_names": [
+                "Kunimoto T."
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 11,
+            "cn": "陈彬彬",
+            "position": "前锋",
+            "flashscore": {
+              "id": "UJe5Y7Jm",
+              "slug": "chen-binbin",
+              "display_names": [
+                "Chen Binbin"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 13,
+            "cn": "解锦添",
+            "position": "守门员",
+            "flashscore": {
+              "display_names": [
+                "Xie J. G"
+              ],
+              "evidence": "lineups-1108"
+            }
+          },
+          {
+            "number": 14,
+            "cn": "臧一锋",
+            "position": "前锋",
+            "flashscore": {
+              "id": "GEWQOkGO",
+              "slug": "zang-yifeng",
+              "display_names": [
+                "Zang Yifeng"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 16,
+            "cn": "王天爱",
+            "position": "守门员",
+            "flashscore": {
+              "id": "E13qCKDO",
+              "slug": "wang-tianai",
+              "display_names": [
+                "Wang T."
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 17,
+            "cn": "田玉达",
+            "position": "中场",
+            "note": "46' 换人原版写法；Flashscore 同一换人记录为 Tian Yinong，两源分歧未仲裁",
+            "flashscore": {
+              "display_names": [
+                "Tian Yuda"
+              ],
+              "evidence": "lineups-1108"
+            }
+          },
+          {
+            "number": 18,
+            "cn": "李提香",
+            "position": "中场",
+            "flashscore": {
+              "id": "4IDzpdHA",
+              "slug": "li-tixiang",
+              "display_names": [
+                "Li Tixiang"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 19,
+            "cn": "吴明屿",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Wu Mingyu"
+              ],
+              "evidence": "lineups-1108"
+            }
+          },
+          {
+            "number": 22,
+            "cn": "刘国博",
+            "position": "中场",
+            "flashscore": {
+              "display_names": [
+                "Liu G."
+              ],
+              "evidence": "lineups-1108"
+            }
+          },
+          {
+            "number": 27,
+            "cn": "高嘉润",
+            "position": "后卫",
+            "flashscore": {
+              "id": "rBo1sNt8",
+              "slug": "gao-jiarun",
+              "display_names": [
+                "Gao Jiarun"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 30,
+            "cn": "庞盛翰",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Pang Shenghan"
+              ],
+              "evidence": "lineups-1108"
+            }
+          },
+          {
+            "number": 33,
+            "cn": "田依浓",
+            "position": "中场",
+            "note": "46' 换人 Flashscore 记录为田依浓换李提香，原版记为田玉达换李提香，两源分歧未仲裁",
+            "flashscore": {
+              "id": "CMsRiZQa",
+              "slug": "tian-yinong",
+              "display_names": [
+                "Tian Yinong"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 34,
+            "cn": "张洪福",
+            "position": "后卫",
+            "flashscore": {
+              "display_names": [
+                "Zhang H."
+              ],
+              "evidence": "lineups-1108"
+            }
+          },
+          {
+            "number": 35,
+            "cn": "李浩然",
+            "position": "中场",
+            "flashscore": {
+              "id": "QTgg4zdp",
+              "slug": "li-haoran",
+              "display_names": [
+                "Li Haoran"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 36,
+            "cn": "田德澳",
+            "position": "中场",
+            "flashscore": {
+              "id": "j7tFuRQu",
+              "slug": "tian-deao",
+              "display_names": [
+                "Tian Deao"
+              ],
+              "evidence": "feed-1108"
+            }
+          },
+          {
+            "number": 47,
+            "cn": "热菲尼奥",
+            "position": "前锋",
+            "flashscore": {
+              "id": "lCPMY0YK",
+              "slug": "jeffinho",
+              "display_names": [
+                "Jeffinho"
+              ],
+              "evidence": "feed-1108"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "notes": [
+    "结构：seasons.{年份} → port_players（海港侧）+ opponents（对手侧）。新赛季（如 2027）在 seasons 下新增节点，以新赛季 players.json 为中文名基准重做海港侧映射，Flashscore 英文标识从新赛季 feed 逐步采集回填；旧赛季节点保留供历史复跑",
+    "中文名一律以 players.json 为准（cn 字段）：如 8 号=让克劳德（不带间隔号）、10 号=维塔尔、32 号李帅=后卫、12 陈威/53 李智良=守门员（原报告写『门将』，生成时以 players.json 的『守门员』为准或按模板需要处理）",
+    "本表 2026 赛季海港 39 人条目：players.json 38 人全覆盖 + 张俊杰（预备队，报告有但 players.json 无）",
+    "cn_variants 仅用于识别旧报告文本；生成新报告时统一用 cn",
+    "号码在 2026 赛季 41 场原版报告中唯一无变动，作为主键；查找时必须限定队伍（海港 #16 格劳 与辽宁 #16 王天爱同号）",
+    "11-08 feed 实测 12 名海港球员 slug/ID（有事件的球员才出现在事件 feed），其余待后续场次自然采集",
+    "裁判名（feed 仅缩写）不进本表，输出『未知』待人工核",
+    "Kunimoto（邦本宜裕）属辽宁铁人；王天爱为辽宁门将，与海港王振澳无关"
+  ]
+}

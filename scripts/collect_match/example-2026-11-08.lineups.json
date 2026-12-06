@@ -1,0 +1,63 @@
+{
+  "_说明": "Flashscore Lineups 页结构化抓取示例（2026-11-08）；替补归队由 feed 换人事件 IA 字段自动判定，此文件只需号码+英文名；(C)=队长, (G)=门将",
+  "home": {
+    "formation": "3-4-3",
+    "coach": "Muscat K.",
+    "starters": [
+      { "number": 1, "en": "Yan Junling", "gk": true },
+      { "number": 13, "en": "Wei Zhen" },
+      { "number": 3, "en": "Browning Tyias" },
+      { "number": 40, "en": "Yusup Umidjan" },
+      { "number": 22, "en": "Yang A." },
+      { "number": 21, "en": "Melendo O." },
+      { "number": 10, "en": "Mateus Vital" },
+      { "number": 32, "en": "Li Shuai" },
+      { "number": 7, "en": "Wu Lei", "captain": true },
+      { "number": 45, "en": "Leonardo" },
+      { "number": 17, "en": "Ampem P. O." }
+    ],
+    "bench": [
+      { "number": 31, "en": "Bao Shimeng" },
+      { "number": 12, "en": "Chen Wei", "gk": true },
+      { "number": 23, "en": "Fu Huan" },
+      { "number": 8, "en": "Jean Claude" },
+      { "number": 49, "en": "Li X." },
+      { "number": 38, "en": "Lu Yongtao" },
+      { "number": 14, "en": "Orr M." },
+      { "number": 4, "en": "Wang Shenchao" },
+      { "number": 19, "en": "Wang Zhenao" },
+      { "number": 20, "en": "Yang Shiyuan" },
+      { "number": 5, "en": "Zhang Linpeng" },
+      { "number": 6, "en": "Zhang Yuan" }
+    ]
+  },
+  "away": {
+    "formation": "3-4-3",
+    "coach": "Seo Jung-Won",
+    "starters": [
+      { "number": 16, "en": "Wang T.", "gk": true },
+      { "number": 34, "en": "Zhang H." },
+      { "number": 3, "en": "Pan Ximing" },
+      { "number": 35, "en": "Li Haoran" },
+      { "number": 5, "en": "Mawlanniyaz D." },
+      { "number": 18, "en": "Li Tixiang" },
+      { "number": 36, "en": "Tian Deao" },
+      { "number": 11, "en": "Chen Binbin" },
+      { "number": 10, "en": "Kunimoto T." },
+      { "number": 9, "en": "Mbenza G." },
+      { "number": 47, "en": "Jeffinho" }
+    ],
+    "bench": [
+      { "number": 7, "en": "Kouame A." },
+      { "number": 8, "en": "Yan Dinghao" },
+      { "number": 13, "en": "Xie J. G", "gk": true },
+      { "number": 14, "en": "Zang Yifeng" },
+      { "number": 17, "en": "Tian Yuda" },
+      { "number": 19, "en": "Wu Mingyu" },
+      { "number": 22, "en": "Liu G." },
+      { "number": 27, "en": "Gao Jiarun" },
+      { "number": 30, "en": "Pang Shenghan" },
+      { "number": 33, "en": "Tian Yinong" }
+    ]
+  }
+}

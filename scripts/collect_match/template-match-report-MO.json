@@ -1,0 +1,258 @@
+{
+  "_说明": {
+    "用途": "详细数据（MO）报告模板 —— 同场真实产出为样例。由 collect-match.cjs 自动生成，Flashscore + Sofascore 双源合并。",
+    "字段来源": [
+      "各统计条目优先 Sofascore（页面内 API，需真实浏览器过 Turnstile），回退 Flashscore feed 统计",
+      "duels.duels_won: Flashscore Defense 组（计数值）；total_duels/ground/aerial/dribbles: Sofascore Duels 组",
+      "physical（跑动距离/冲刺数）: Sofascore，按场次覆盖度，无则未知",
+      "goalkeeping.punches: 双源均不提供，恒为未知",
+      "set_pieces.red_cards: 由时间线红牌事件计数",
+      "data_sources: Flashscore/Sofascore 比赛链接溯源"
+    ]
+  },
+  "match_overview": {
+    "competition": "中国足球协会超级联赛",
+    "round": "第30轮",
+    "matchweek": 30,
+    "date": "2026-11-08",
+    "time": "15:30",
+    "status": "已结束",
+    "home_team": "上海海港",
+    "away_team": "辽宁铁人",
+    "score": "6-1",
+    "data_sources": {
+      "flashscore": "https://www.flashscore.com/match/zJcqBoZQ/",
+      "sofascore": "https://www.sofascore.com/liaoning-tieren-fc-shanghai-port/15552666"
+    }
+  },
+  "statistics": {
+    "possession": {
+      "home": "61%",
+      "away": "39%"
+    },
+    "expected_goals": {
+      "home": 2.67,
+      "away": 0.75
+    },
+    "expected_goals_on_target": {
+      "home": 5.32,
+      "away": 0.28
+    },
+    "big_chances": {
+      "home": 7,
+      "away": 0
+    },
+    "shots": {
+      "total": {
+        "home": 17,
+        "away": 14
+      },
+      "on_target": {
+        "home": 8,
+        "away": 4
+      },
+      "off_target": {
+        "home": 6,
+        "away": 5
+      },
+      "blocked": {
+        "home": 3,
+        "away": 5
+      },
+      "woodwork": {
+        "home": 0,
+        "away": 0
+      },
+      "inside_box": {
+        "home": 10,
+        "away": 5
+      },
+      "outside_box": {
+        "home": 7,
+        "away": 9
+      },
+      "headed_goals": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    "goalkeeping": {
+      "saves": {
+        "home": 3,
+        "away": 2
+      },
+      "big_saves": {
+        "home": 0,
+        "away": 2
+      },
+      "high_claims": {
+        "home": 1,
+        "away": 0
+      },
+      "punches": {
+        "home": "未知",
+        "away": "未知"
+      },
+      "xgot_faced": {
+        "home": 0.28,
+        "away": 5.32
+      },
+      "goals_prevented": {
+        "home": -0.72,
+        "away": -0.68
+      },
+      "goal_kicks": {
+        "home": 9,
+        "away": 8
+      }
+    },
+    "set_pieces": {
+      "corners": {
+        "home": 5,
+        "away": 3
+      },
+      "fouls": {
+        "home": 9,
+        "away": 11
+      },
+      "free_kicks": {
+        "home": 10,
+        "away": 9
+      },
+      "offsides": {
+        "home": 2,
+        "away": 2
+      },
+      "yellow_cards": {
+        "home": 0,
+        "away": 3
+      },
+      "red_cards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    "passing": {
+      "total_passes": {
+        "home": 528,
+        "away": 339
+      },
+      "accurate_passes": {
+        "home": 455,
+        "away": 268
+      },
+      "pass_accuracy": {
+        "home": "86% (455/528)",
+        "away": "79% (268/339)"
+      },
+      "final_third_passes": {
+        "home": "115/153 (75%)",
+        "away": "52/79 (66%)"
+      },
+      "long_balls": {
+        "home": "21/30 (70%)",
+        "away": "16/45 (36%)"
+      },
+      "crosses": {
+        "home": "5/18 (28%)",
+        "away": "1/9 (11%)"
+      },
+      "expected_assists": {
+        "home": 1.65,
+        "away": 0.3
+      }
+    },
+    "defensive": {
+      "tackles": {
+        "home": 16,
+        "away": 11
+      },
+      "tackles_won": {
+        "home": "63%",
+        "away": "64%"
+      },
+      "interceptions": {
+        "home": 8,
+        "away": 12
+      },
+      "recoveries": {
+        "home": 57,
+        "away": 52
+      },
+      "clearances": {
+        "home": 17,
+        "away": 23
+      },
+      "errors_leading_to_goal": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    "attacking": {
+      "big_chances_scored": {
+        "home": 5,
+        "away": 0
+      },
+      "big_chances_missed": {
+        "home": 2,
+        "away": 0
+      },
+      "through_balls": {
+        "home": 1,
+        "away": 0
+      },
+      "touches_in_opposition_box": {
+        "home": 26,
+        "away": 9
+      },
+      "fouled_in_final_third": {
+        "home": 3,
+        "away": 1
+      },
+      "throw_ins": {
+        "home": 19,
+        "away": 27
+      },
+      "final_third_entries": {
+        "home": 62,
+        "away": 38
+      }
+    },
+    "duels": {
+      "total_duels": {
+        "home": "60%",
+        "away": "40%"
+      },
+      "duels_won": {
+        "home": 52,
+        "away": 35
+      },
+      "ground_duels": {
+        "home": "41/74 (55%)",
+        "away": "33/74 (45%)"
+      },
+      "aerial_duels": {
+        "home": "11/13 (85%)",
+        "away": "2/13 (15%)"
+      },
+      "dribbles": {
+        "home": "14/18 (78%)",
+        "away": "14/24 (58%)"
+      },
+      "dispossessed": {
+        "home": 7,
+        "away": 6
+      }
+    },
+    "physical": {
+      "distance_covered": {
+        "home": "95.7 km",
+        "away": "94.5 km"
+      },
+      "number_of_sprints": {
+        "home": 71,
+        "away": 94
+      }
+    }
+  }
+}

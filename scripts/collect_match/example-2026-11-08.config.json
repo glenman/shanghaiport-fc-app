@@ -1,0 +1,36 @@
+{
+  "_说明": "2026-11-08 中超第30轮 上海海港 6-1 辽宁铁人 —— collect-match.cjs 的示例/回归测试 config",
+  "season": "2026",
+  "fs_match_id": "zJcqBoZQ",
+  "sofa_event_id": "15552666",
+  "sofa_url": "https://www.sofascore.com/liaoning-tieren-fc-shanghai-port/15552666",
+  "report_id": 4,
+  "date": "2026-11-08",
+  "time": "15:30",
+  "round": "第30轮",
+  "matchweek": 30,
+  "competition": "Chinese Super League",
+  "home_team": "上海海港",
+  "away_team": "辽宁铁人",
+  "port_side": "home",
+  "city": "上海",
+  "opponent_coach": "徐正源",
+  "opponent_default_nationality": "中国",
+  "opponent_nationalities": {
+    "Kunimoto T.": "日本",
+    "Mbenza G.": "未知",
+    "Jeffinho": "未知",
+    "Kouame A.": "未知"
+  },
+  "files": {
+    "sui": "C:/Users/jack.huang/AppData/Local/Temp/fs1108_sui.txt",
+    "st": "C:/Users/jack.huang/AppData/Local/Temp/fs1108_st.txt",
+    "dc": "C:/Users/jack.huang/AppData/Local/Temp/fs1108_dc.txt",
+    "dos": "C:/Users/jack.huang/AppData/Local/Temp/fs1108_dos.txt",
+    "sofascore": "C:/Users/jack.huang/AppData/Local/Temp/sofascore_1108.json",
+    "lineups": "example-2026-11-08.lineups.json"
+  },
+  "work_dir": "C:/Users/jack.huang/AppData/Local/Temp",
+  "out_dir": "C:/Users/jack.huang/AppData/Local/Temp",
+  "out_prefix": "collect-test-1108"
+}
