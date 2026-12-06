@@ -377,6 +377,30 @@ python .trae/skills/football-data-audit/scripts/validate_data.py
 
 详细操作见 [docs/日常维护工作指南.md](docs/日常维护工作指南.md)。
 
+## Issue 处理流程
+
+代码审查与批量修复遵循项目标准 issue 流程（规范定义于 `.trae/skills/issue-workflow`，清单记录在 `.issues/issues.md`）：
+
+```
+review-changes → 生成 issue 清单 → 循环{ next-issue → 修复 → resolve-this-issue 验证 → commit → 清单删除 } → 全量核对 → 清单重写存档
+```
+
+| 步骤 | 动作 | 说明 |
+|------|------|------|
+| ① 发现 | `review-changes` 审查工作区变更/代码 | 全部 issue 记入 `.issues/issues.md`（编号、严重度、文件位置、问题描述），先保证全貌无遗漏 |
+| ② 分析 | `next-issue` 取下一个待处理项 | 一次只处理一个，输出根因、影响面、修复方案 |
+| ③ 修复验证 | 修复 + `resolve-this-issue` | 验证至少含 `npx tsc --noEmit` 与 `npm run build` 通过；UI 改动需浏览器实测 |
+| ④ 提交 | 一个 issue 一个 commit | 提交信息注明 issue 编号，验证通过后从清单删除 |
+| ⑤ 收尾 | 全量核对 + 重写清单 | 逐条确认修复在位，复跑 tsc 与 build，清单重写为结案存档 |
+
+**关键约定**：
+
+- issue 清单是唯一进度来源：清单里没有的不处理，解掉的必须删除
+- 未经 `resolve-this-issue` 验证通过的修复不得 commit
+- 误报/按设计接受项不 commit 代码，但需在清单记录核实证据后移除
+
+使用时直接说「处理 issue」「review-changes」或「next-issue」即可进入该流程。
+
 ## 文档
 
 - [docs/项目文件结构与数据说明.md](docs/项目文件结构与数据说明.md) - 目录结构与输出数据文件的生产/消费关系
