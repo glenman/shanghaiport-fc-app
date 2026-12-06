@@ -5,44 +5,44 @@
     "competition": "中国足球协会乙级联赛",
     "date": "2026-06-23",
     "time": "19:30",
-    "homeTeam": "南通海门珂缔缘",
+    "homeTeam": "海门珂缔缘",
     "awayTeam": "上海海港富盛经开",
-    "venue": "未提供",
+    "venue": "未知",
     "city": "南通",
     "result": "2-2",
     "status": "已结束",
     "attendance": null,
-    "referee": "未提供",
-    "weather": "未提供"
+    "referee": "程伟",
+    "weather": "未知"
   },
-  "summary": "中乙联赛第13轮，南通海门珂缔缘主场2-2战平上海海港富盛经开。主队王博文和戴源基先后进球，客队刘铁诚和杨黔东在比赛最后阶段连入两球扳平比分。",
+  "summary": "2026-06-23，中国足球协会乙级联赛第13轮，海门珂缔缘主场对阵上海海港富盛经开。半场比分 2-0。第8分钟，海门珂缔缘王博文破门（尹韩龙助攻）；第28分钟，海门珂缔缘王博文破门（戴源基助攻）；第82分钟，上海海港富盛经开刘铁诚破门（王逸伟助攻）；第89分钟，上海海港富盛经开杨黔东破门。最终 海门珂缔缘2-2上海海港富盛经开，控球率 41%/59%，射正 3/3，角球 4/3。",
   "highlights": [
     {
       "time": "8'",
-      "description": "南通海门珂缔缘王博文进球，助攻尹韩龙",
+      "description": "海门珂缔缘王博文进球，尹韩龙助攻，海门珂缔缘1-0领先",
       "type": "goal",
       "team": "home",
       "player": "王博文",
-      "assist": "尹韩龙"
+      "player2": "尹韩龙"
     },
     {
       "time": "23'",
-      "description": "上海海港富盛经开崔峻诚获得黄牌",
+      "description": "上海海港富盛经开球员崔峻诚领到黄牌",
       "type": "yellow_card",
       "team": "away",
       "player": "崔峻诚"
     },
     {
       "time": "28'",
-      "description": "南通海门珂缔缘戴源基进球，助攻王博文",
+      "description": "海门珂缔缘王博文进球，戴源基助攻，海门珂缔缘2-0领先",
       "type": "goal",
       "team": "home",
-      "player": "戴源基",
-      "assist": "王博文"
+      "player": "王博文",
+      "player2": "戴源基"
     },
     {
       "time": "46'",
-      "description": "客队换人：刘铁诚换上，谢鸿宇换下",
+      "description": "上海海港富盛经开换人：刘铁诚替补登场，换下谢鸿宇",
       "type": "substitution",
       "team": "away",
       "playerIn": "刘铁诚",
@@ -50,7 +50,7 @@
     },
     {
       "time": "46'",
-      "description": "客队换人：杨黔东换上，黎德明换下",
+      "description": "上海海港富盛经开换人：杨黔东替补登场，换下黎德明",
       "type": "substitution",
       "team": "away",
       "playerIn": "杨黔东",
@@ -58,53 +58,61 @@
     },
     {
       "time": "51'",
-      "description": "南通海门珂缔缘周贤锋获得黄牌",
+      "description": "海门珂缔缘球员余航领到黄牌",
       "type": "yellow_card",
       "team": "home",
-      "player": "周贤锋"
+      "player": "余航"
     },
     {
       "time": "53'",
-      "description": "主队换人：程鑫换上，丁建华换下",
+      "description": "海门珂缔缘换人：周贤锋替补登场，换下王博文",
       "type": "substitution",
       "team": "home",
-      "playerIn": "程鑫",
-      "playerOut": "丁建华"
+      "playerIn": "周贤锋",
+      "playerOut": "王博文"
     },
     {
       "time": "67'",
-      "description": "上海海港富盛经开刘铁诚获得黄牌",
+      "description": "上海海港富盛经开球员刘铁诚领到黄牌",
       "type": "yellow_card",
       "team": "away",
       "player": "刘铁诚"
     },
     {
       "time": "68'",
-      "description": "客队换人：梁锦鸿换上，崔峻诚换下",
+      "description": "上海海港富盛经开换人：曹哲哲替补登场，换下崔峻诚",
       "type": "substitution",
       "team": "away",
-      "playerIn": "梁锦鸿",
+      "playerIn": "曹哲哲",
       "playerOut": "崔峻诚"
     },
     {
       "time": "68'",
-      "description": "客队换人：曹哲哲换上，李佳奇换下",
+      "description": "上海海港富盛经开换人：梁锦鸿替补登场，换下李佳奇",
       "type": "substitution",
       "team": "away",
-      "playerIn": "曹哲哲",
+      "playerIn": "梁锦鸿",
       "playerOut": "李佳奇"
     },
     {
       "time": "73'",
-      "description": "主队换人：徐约瑟换上，戴源基换下",
+      "description": "海门珂缔缘换人：丁建华替补登场，换下程鑫",
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "丁建华",
+      "playerOut": "程鑫"
+    },
+    {
+      "time": "74'",
+      "description": "海门珂缔缘换人：徐约瑟替补登场，换下戴源基",
       "type": "substitution",
       "team": "home",
       "playerIn": "徐约瑟",
       "playerOut": "戴源基"
     },
     {
-      "time": "74'",
-      "description": "客队换人：任晓航换上，张俊杰换下",
+      "time": "75'",
+      "description": "上海海港富盛经开换人：任晓航替补登场，换下张俊杰",
       "type": "substitution",
       "team": "away",
       "playerIn": "任晓航",
@@ -112,52 +120,59 @@
     },
     {
       "time": "82'",
-      "description": "上海海港富盛经开刘铁诚进球，助攻王逸伟",
+      "description": "上海海港富盛经开刘铁诚进球，王逸伟助攻，海门珂缔缘2-1领先",
       "type": "goal",
       "team": "away",
       "player": "刘铁诚",
-      "assist": "王逸伟"
+      "player2": "王逸伟"
     },
     {
       "time": "84'",
-      "description": "南通海门珂缔缘尹韩龙获得黄牌",
+      "description": "海门珂缔缘球员尹韩龙领到黄牌",
       "type": "yellow_card",
       "team": "home",
       "player": "尹韩龙"
     },
     {
       "time": "86'",
-      "description": "主队换人：裴国光换上，尹韩龙换下",
+      "description": "海门珂缔缘换人：齐丹替补登场，换下尹韩龙",
       "type": "substitution",
       "team": "home",
-      "playerIn": "裴国光",
+      "playerIn": "齐丹",
       "playerOut": "尹韩龙"
     },
     {
+      "time": "86'",
+      "description": "海门珂缔缘换人：曹越涛替补登场，换下裴国光",
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "曹越涛",
+      "playerOut": "裴国光"
+    },
+    {
       "time": "89'",
-      "description": "上海海港富盛经开杨黔东进球",
+      "description": "上海海港富盛经开杨黔东进球，扳平比分",
       "type": "goal",
       "team": "away",
-      "player": "杨黔东",
-      "assist": ""
+      "player": "杨黔东"
     }
   ],
   "lineups": {
     "home": {
-      "name": "南通海门珂缔缘",
-      "formation": "4-1-3-2",
+      "name": "海门珂缔缘",
+      "formation": "未知",
       "manager": "高万国",
-      "captain": null,
+      "captain": "未知",
       "players": [
         {
-          "number": 26,
-          "name": "梁真福",
-          "position": "门将",
+          "number": 23,
+          "name": "余航",
+          "position": "后卫",
           "nationality": "中国",
           "minutes": 90,
           "goals": 0,
           "assists": 0,
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 0
         },
         {
@@ -172,22 +187,11 @@
           "redCards": 0
         },
         {
-          "number": 17,
-          "name": "白贤逸",
-          "position": "后卫",
+          "number": 8,
+          "name": "程鑫",
+          "position": "前锋",
           "nationality": "中国",
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        {
-          "number": 23,
-          "name": "余航",
-          "position": "后卫",
-          "nationality": "中国",
-          "minutes": 90,
+          "minutes": 73,
           "goals": 0,
           "assists": 0,
           "yellowCards": 0,
@@ -196,7 +200,7 @@
         {
           "number": 19,
           "name": "郑磊",
-          "position": "后卫",
+          "position": "中场",
           "nationality": "中国",
           "minutes": 90,
           "goals": 0,
@@ -209,6 +213,17 @@
           "name": "裴国光",
           "position": "中场",
           "nationality": "中国",
+          "minutes": 86,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 17,
+          "name": "白贤逸",
+          "position": "后卫",
+          "nationality": "中国",
           "minutes": 90,
           "goals": 0,
           "assists": 0,
@@ -216,20 +231,20 @@
           "redCards": 0
         },
         {
-          "number": 8,
-          "name": "程鑫",
-          "position": "中场",
+          "number": 16,
+          "name": "王博文",
+          "position": "前锋",
           "nationality": "中国",
-          "minutes": 37,
-          "goals": 0,
+          "minutes": 53,
+          "goals": 2,
           "assists": 0,
           "yellowCards": 0,
           "redCards": 0
         },
         {
-          "number": 53,
-          "name": "程艺",
-          "position": "中场",
+          "number": 26,
+          "name": "梁真福",
+          "position": "门将",
           "nationality": "中国",
           "minutes": 90,
           "goals": 0,
@@ -249,129 +264,119 @@
           "redCards": 0
         },
         {
-          "number": 16,
-          "name": "王博文",
-          "position": "前锋",
+          "number": 53,
+          "name": "程艺",
+          "position": "后卫",
           "nationality": "中国",
           "minutes": 90,
-          "goals": 1,
-          "assists": 1,
+          "goals": 0,
+          "assists": 0,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 59,
           "name": "戴源基",
-          "position": "前锋",
+          "position": "中场",
           "nationality": "中国",
-          "minutes": 73,
-          "goals": 1,
-          "assists": 0,
+          "minutes": 74,
+          "goals": 0,
+          "assists": 1,
           "yellowCards": 0,
           "redCards": 0
         }
       ],
       "substitutes": [
         {
-          "number": 51,
-          "name": "周贤锋",
-          "position": "中场",
-          "substitutedAt": 53,
-          "substitutedFor": null
-        },
-        {
-          "number": 47,
-          "name": "蔡文轩",
-          "position": "后卫"
-        },
-        {
-          "number": 41,
-          "name": "丁建华",
-          "position": "后卫",
-          "substitutedAt": 73,
-          "substitutedFor": null
-        },
-        {
-          "number": 27,
-          "name": "罗高局",
-          "position": "后卫"
-        },
-        {
           "number": 32,
           "name": "齐丹",
-          "position": "后卫",
+          "position": "未知",
+          "nationality": "中国",
           "substitutedAt": 86,
-          "substitutedFor": null
-        },
-        {
-          "number": 18,
-          "name": "谭靖波",
-          "position": "中场"
-        },
-        {
-          "number": 54,
-          "name": "王钰博",
-          "position": "后卫"
-        },
-        {
-          "number": 42,
-          "name": "吴雨成",
-          "position": "中场"
-        },
-        {
-          "number": 22,
-          "name": "谢龚博",
-          "position": "门将"
+          "substitutedFor": "尹韩龙"
         },
         {
           "number": 7,
           "name": "徐约瑟",
-          "position": "中场",
+          "position": "未知",
+          "nationality": "中国",
           "substitutedAt": 74,
-          "substitutedFor": null
-        },
-        {
-          "number": 46,
-          "name": "徐堃堃",
-          "position": "后卫"
+          "substitutedFor": "戴源基"
         },
         {
           "number": 39,
           "name": "曹越涛",
-          "position": "中场",
+          "position": "未知",
+          "nationality": "中国",
           "substitutedAt": 86,
-          "substitutedFor": null
+          "substitutedFor": "裴国光"
+        },
+        {
+          "number": 27,
+          "name": "罗高局",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 22,
+          "name": "谢龚博",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 18,
+          "name": "谭靖波",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 42,
+          "name": "吴雨成",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 54,
+          "name": "王钰博",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 51,
+          "name": "周贤锋",
+          "position": "未知",
+          "nationality": "中国",
+          "substitutedAt": 53,
+          "substitutedFor": "王博文"
+        },
+        {
+          "number": 41,
+          "name": "丁建华",
+          "position": "未知",
+          "nationality": "中国",
+          "substitutedAt": 73,
+          "substitutedFor": "程鑫"
+        },
+        {
+          "number": 46,
+          "name": "徐堃鈃",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 47,
+          "name": "蔡文轩",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     },
     "away": {
       "name": "上海海港富盛经开",
-      "formation": "4-2-3-1",
+      "formation": "未知",
       "manager": "成耀东",
-      "captain": null,
+      "captain": "未知",
       "players": [
-        {
-          "number": 55,
-          "name": "张宇航",
-          "position": "门将",
-          "nationality": "中国",
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        {
-          "number": 54,
-          "name": "王东承",
-          "position": "后卫",
-          "nationality": "中国",
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 0,
-          "redCards": 0
-        },
         {
           "number": 7,
           "name": "王逸伟",
@@ -388,18 +393,7 @@
           "name": "谢鸿宇",
           "position": "后卫",
           "nationality": "中国",
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        {
-          "number": 30,
-          "name": "许瑞轩",
-          "position": "后卫",
-          "nationality": "中国",
-          "minutes": 90,
+          "minutes": 46,
           "goals": 0,
           "assists": 0,
           "yellowCards": 0,
@@ -408,9 +402,9 @@
         {
           "number": 37,
           "name": "张俊杰",
-          "position": "中场",
+          "position": "前锋",
           "nationality": "中国",
-          "minutes": 74,
+          "minutes": 75,
           "goals": 0,
           "assists": 0,
           "yellowCards": 0,
@@ -421,29 +415,7 @@
           "name": "黎德明",
           "position": "中场",
           "nationality": "中国",
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        {
-          "number": 46,
-          "name": "崔峻诚",
-          "position": "中场",
-          "nationality": "中国",
-          "minutes": 22,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        {
-          "number": 24,
-          "name": "李瑞龙",
-          "position": "中场",
-          "nationality": "中国",
-          "minutes": 90,
+          "minutes": 46,
           "goals": 0,
           "assists": 0,
           "yellowCards": 0,
@@ -461,9 +433,64 @@
           "redCards": 0
         },
         {
+          "number": 54,
+          "name": "王东承",
+          "position": "后卫",
+          "nationality": "中国",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
           "number": 35,
           "name": "温钧翔",
           "position": "前锋",
+          "nationality": "中国",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 24,
+          "name": "李瑞龙",
+          "position": "中场",
+          "nationality": "中国",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 55,
+          "name": "张宇航",
+          "position": "门将",
+          "nationality": "中国",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 46,
+          "name": "崔峻诚",
+          "position": "前锋",
+          "nationality": "中国",
+          "minutes": 68,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 30,
+          "name": "许瑞轩",
+          "position": "后卫",
           "nationality": "中国",
           "minutes": 90,
           "goals": 0,
@@ -474,72 +501,92 @@
       ],
       "substitutes": [
         {
-          "number": 44,
-          "name": "杨黔东",
-          "position": "中场"
-        },
-        {
-          "number": 43,
-          "name": "汪照普",
-          "position": "中场"
-        },
-        {
-          "number": 59,
-          "name": "王晶磊",
-          "position": "后卫"
-        },
-        {
-          "number": 60,
-          "name": "王丹",
-          "position": "前锋"
-        },
-        {
-          "number": 1,
-          "name": "任子豪",
-          "position": "门将",
-          "substitutedAt": 75,
-          "substitutedFor": null
-        },
-        {
-          "number": 27,
-          "name": "任晓航",
-          "position": "中场",
-          "substitutedAt": 46,
-          "substitutedFor": null
-        },
-        {
           "number": 51,
           "name": "刘铁诚",
-          "position": "后卫",
-          "substitutedAt": 68,
-          "substitutedFor": null
-        },
-        {
-          "number": 57,
-          "name": "梁锦鸿",
-          "position": "中场"
-        },
-        {
-          "number": 13,
-          "name": "姜天乐",
-          "position": "后卫"
-        },
-        {
-          "number": 18,
-          "name": "韩杨",
-          "position": "前锋"
+          "position": "未知",
+          "nationality": "中国",
+          "goals": 1,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0,
+          "substitutedAt": 46,
+          "substitutedFor": "谢鸿宇"
         },
         {
           "number": 8,
           "name": "范阳阳",
-          "position": "中场",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 1,
+          "name": "任子豪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 44,
+          "name": "杨黔东",
+          "position": "未知",
+          "nationality": "中国",
+          "goals": 1,
+          "assists": 0,
+          "substitutedAt": 46,
+          "substitutedFor": "黎德明"
+        },
+        {
+          "number": 43,
+          "name": "汪照普",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 59,
+          "name": "王晶磊",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 60,
+          "name": "王丹",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 57,
+          "name": "梁锦鸿",
+          "position": "未知",
+          "nationality": "中国",
           "substitutedAt": 68,
-          "substitutedFor": null
+          "substitutedFor": "李佳奇"
         },
         {
           "number": 58,
           "name": "曹哲哲",
-          "position": "中场"
+          "position": "未知",
+          "nationality": "中国",
+          "substitutedAt": 68,
+          "substitutedFor": "崔峻诚"
+        },
+        {
+          "number": 13,
+          "name": "姜天乐",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 18,
+          "name": "韩杨",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 27,
+          "name": "任晓航",
+          "position": "未知",
+          "nationality": "中国",
+          "substitutedAt": 75,
+          "substitutedFor": "张俊杰"
         }
       ]
     }
@@ -554,6 +601,16 @@
       "name": "控球率",
       "home": "41%",
       "away": "59%"
+    },
+    {
+      "name": "进攻",
+      "home": "88",
+      "away": "90"
+    },
+    {
+      "name": "危险进攻",
+      "home": "39",
+      "away": "35"
     },
     {
       "name": "射正",
@@ -571,6 +628,11 @@
       "away": "3"
     },
     {
+      "name": "点球",
+      "home": "0",
+      "away": "0"
+    },
+    {
       "name": "黄牌",
       "home": "2",
       "away": "2"
@@ -579,18 +641,11 @@
       "name": "红牌",
       "home": "0",
       "away": "0"
-    },
-    {
-      "name": "危险进攻",
-      "home": "45",
-      "away": "31"
     }
   ],
   "keyFactors": [
-    "南通海门珂缔缘主场2-2战平上海海港富盛经开，客队在比赛最后10分钟连入两球顽强扳平",
-    "主队王博文1球1助攻表现出色，戴源基打入一球，但后防线在比赛末段出现松懈",
-    "上海海港富盛经开控球率59%占据优势，射门次数9-11稍处下风但进攻效率更高",
-    "双方各得2张黄牌，比赛对抗激烈但犯规控制得当",
-    "上海海港富盛经开展现出顽强斗志，在客场不利局面下最后时刻抢回1分"
+    "第8分钟海门珂缔缘王博文首开纪录（尹韩龙助攻）",
+    "射正 3/3、危险进攻 39/35，双方射正持平",
+    "最终 海门珂缔缘2-2上海海港富盛经开，双方战平"
   ]
 }
