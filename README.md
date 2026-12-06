@@ -112,8 +112,7 @@ shanghaiport-fc-app/
 │   ├── match-overview-stats.html       # 赛事统计详情页面
 │   ├── match-report.html               # B队赛事报告模板
 │   ├── match-report-v2.html            # 一线队赛事报告模板
-│   ├── history-match-report.html       # 历史赛事报告页面
-│   └── index.html                      # 主页面
+│   └── history-match-report.html       # 历史赛事报告页面
 ├── src/
 │   ├── components/                     # React组件
 │   │   ├── Players.tsx                 # 当前球员信息组件
@@ -125,28 +124,45 @@ shanghaiport-fc-app/
 │   │   └── History.tsx                 # 历史比赛统计组件（含历史交锋）
 │   ├── App.tsx                         # 主应用组件（侧边栏菜单）
 │   └── main.tsx                        # 入口文件
-├── datafile/                           # 源数据（CSV / XLSX，如历史比分、球员汇总、主教练表）
+├── scripts/                            # 数据处理脚本
+│   ├── collect_match/                  # 赛事数据采集与报告生成（runner/生成器/校验器/字典）
+│   ├── normalize_match_report.py       # 报告规范化
+│   ├── sync_history_data.py            # 专家库汇总①②
+│   ├── update_player_history_stats.py  # 专家库汇总③
+│   ├── update_player_appearance_details.py # 专家库汇总④
+│   ├── update_stats.py                 # 当季统计
+│   └── player-name-map.json            # 海港侧标准名映射（采集侧）
+├── datafile/                           # Excel 基线数据（不入库，--full 重算用）
+├── .trae/skills/                       # 技能编排（match-result-updater / football-data-audit）
 ├── docs/                               # 项目文档
 └── package.json
 ```
 
 ## 数据更新
 
-### 更新比赛结果
+### 更新比赛结果（推荐：调用 match-result-updater 技能）
 
-使用 match-result-updater 技能或手动更新：
+一句话触发全流程（自动抓取数据 → 生成赛事报告 → 更新赛果 → 汇总统计 → 校验）：
+
+> 更新中超第30轮比赛，上海海港vs辽宁铁人
+
+或手动执行采集 runner（比赛 ID 按日期+比分自动反查，报告直接写入正式目录）：
 
 ```bash
-# 更新赛程文件
-# - 一线队: public/data/schedule.json
-# - B队: public/data/schedule_b.json
+# 一线队中超
+node scripts/collect_match/run-a-csl.cjs --round 30
 
-# 更新数据统计（增量更新）
+# 一线队足协杯 / 亚冠 / 超级杯
+node scripts/collect_match/run-a-cups.cjs --type 足协杯 --round 5
+
+# B队中乙（纯懂球帝单源）
+node scripts/collect_match/run-b-dqd.cjs --round 30
+
+# 当季统计（增量更新，日常必用）
 python scripts/update_stats.py --incremental
-
-# 更新数据统计（全量更新）
-python scripts/update_stats.py --full
 ```
+
+详细流程见 [docs/match-result-updater-skill.md](docs/match-result-updater-skill.md)。
 
 ### 专家库四大汇总统计文件
 
@@ -213,8 +229,10 @@ python scripts/update_stats.py --full
 
 | 文件类型 | 数据来源 |
 |---------|---------|
-| 标准赛事报告（*.json） | FBref (https://fbref.com/) |
-| 赛事统计详情（*-MO.json） | SofaScore (https://www.sofascore.com/) + Flashscore (https://www.flashscore.com/) |
+| 一线队赛事报告（*.json / -MO.json） | Flashscore（feed + Lineups）+ 懂球帝（中文阵容/裁判/天气/统计）双源采集 |
+| B队赛事报告（*.json） | 懂球帝单源采集 |
+| 对手主教练中文名 | 联网按比赛日期核实 |
+| 历史赛季数据 | `datafile/` Excel 基线 + `scripts/convert_player_history.py` |
 
 ### 统计数据字段说明
 
@@ -338,11 +356,11 @@ python .trae/skills/football-data-audit/scripts/validate_data.py
 
 ## 文档
 
-- [docs/综合项目报告.md](docs/综合项目报告.md) - 完整的项目分析报告
-- [docs/日常维护工作指南.md](docs/日常维护工作指南.md) - 日常维护全流程（每轮/每周/每月/赛季末）
-- [docs/更新比赛结果操作指南.md](docs/更新比赛结果操作指南.md) - 比赛结果更新流程
-- [docs/当季数据统计更新操作指南.md](docs/当季数据统计更新操作指南.md) - 数据统计更新说明
-- [docs/match-result-updater-skill.md](docs/match-result-updater-skill.md) - 技能使用说明
+- [docs/项目文件结构与数据说明.md](docs/项目文件结构与数据说明.md) - 目录结构与输出数据文件的生产/消费关系
+- [docs/match-result-updater-skill.md](docs/match-result-updater-skill.md) - 比赛结果更新技能全流程说明
+- [docs/日常维护工作指南.md](docs/日常维护工作指南.md) - 日常维护节奏（每轮/每周/每月/赛季末）
+- [docs/e2e-test-guide.md](docs/e2e-test-guide.md) - E2E 测试说明
+- [docs/综合项目报告.md](docs/综合项目报告.md) - 项目技术架构分析报告
 
 ## 贡献
 
