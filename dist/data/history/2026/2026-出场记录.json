@@ -833,7 +833,7 @@
     },
     {
       "number": 10,
-      "name": "马特乌斯·维塔尔",
+      "name": "维塔尔",
       "birthDate": "1998-02-12",
       "position": "中场",
       "nationality": "巴西",
@@ -1637,7 +1637,7 @@
     },
     {
       "number": 40,
-      "name": "吾米提江.玉苏普",
+      "name": "吾米提江",
       "birthDate": "2004-02-28",
       "position": "后卫",
       "nationality": "中国",
@@ -3065,7 +3065,7 @@
     },
     {
       "number": 21,
-      "name": "梅伦多",
+      "name": "奥斯卡·梅伦多",
       "birthDate": "1997-08-23",
       "position": "中场",
       "nationality": "西班牙",
@@ -3945,7 +3945,7 @@
     },
     {
       "number": 8,
-      "name": "让·克劳德",
+      "name": "让克劳德",
       "birthDate": "2003-12-14",
       "position": "后卫",
       "nationality": "多哥",
@@ -3981,10 +3981,10 @@
           "redCards": 0
         },
         "亚冠精英联赛": {
-          "totalAppearances": 3,
-          "starts": 0,
+          "totalAppearances": 4,
+          "starts": 1,
           "substitutes": 3,
-          "minutes": 28,
+          "minutes": 118,
           "goals": 0,
           "assists": 0,
           "yellowCards": 0,
@@ -4225,6 +4225,15 @@
           "homeAway": "主场",
           "status": "替补",
           "minutes": 0
+        },
+        {
+          "competition": "亚冠精英联赛",
+          "round": "第6轮",
+          "date": "2026-12-01",
+          "opponent": "浦项制铁",
+          "homeAway": "客场",
+          "status": "出场",
+          "minutes": 90
         }
       ]
     },
@@ -7979,36 +7988,6 @@
       ]
     },
     {
-      "number": 8,
-      "name": "让·克洛德",
-      "birthDate": "",
-      "position": "未知",
-      "nationality": "多哥",
-      "stats": {
-        "亚冠精英联赛": {
-          "totalAppearances": 1,
-          "starts": 1,
-          "substitutes": 0,
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      "appearances": [
-        {
-          "competition": "亚冠精英联赛",
-          "round": "第6轮",
-          "date": "2026-12-01",
-          "opponent": "浦项制铁",
-          "homeAway": "客场",
-          "status": "出场",
-          "minutes": 90
-        }
-      ]
-    },
-    {
       "number": 44,
       "name": "费雷拉",
       "birthDate": "",
@@ -8547,7 +8526,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -8561,7 +8540,7 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -8582,7 +8561,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 84,
           "yellowCards": 0,
           "redCards": 0
@@ -8711,7 +8690,7 @@
         },
         {
           "minute": 84,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "蒯纪闻"
         }
       ]
@@ -8733,14 +8712,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": 70,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -8796,7 +8775,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -8906,7 +8885,7 @@
         },
         {
           "minute": 70,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "张源"
         },
         {
@@ -8933,14 +8912,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -8982,7 +8961,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -9147,14 +9126,14 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": 80,
           "yellowCards": 0,
           "redCards": 0
@@ -9168,7 +9147,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -9313,7 +9292,7 @@
         },
         {
           "minute": 80,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "卢永涛"
         }
       ]
@@ -9335,7 +9314,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -9384,7 +9363,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -9542,14 +9521,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": 69,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -9591,7 +9570,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -9703,7 +9682,7 @@
         },
         {
           "minute": 69,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "武磊"
         },
         {
@@ -9742,7 +9721,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
@@ -9798,7 +9777,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
@@ -9901,7 +9880,7 @@
         },
         {
           "minute": 81,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "武磊"
         },
         {
@@ -9935,7 +9914,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -9991,7 +9970,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
@@ -10135,7 +10114,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -10184,7 +10163,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -10335,7 +10314,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -10384,7 +10363,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 2,
           "redCards": 1
@@ -10505,7 +10484,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -10698,7 +10677,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -10733,7 +10712,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -10849,7 +10828,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -10884,7 +10863,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11012,7 +10991,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11047,7 +11026,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11170,7 +11149,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11205,7 +11184,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11321,7 +11300,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11356,7 +11335,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11458,7 +11437,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": 65,
           "yellowCards": 0,
           "redCards": 0
@@ -11572,7 +11551,7 @@
         },
         {
           "minute": 65,
-          "playerOut": "吾米提江.玉苏普",
+          "playerOut": "吾米提江",
           "playerIn": "魏震"
         },
         {
@@ -11616,7 +11595,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
@@ -11658,7 +11637,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
@@ -11681,7 +11660,7 @@
       "substitutes": [
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "onAt": 46,
           "yellowCards": 0,
           "redCards": 0
@@ -11719,7 +11698,7 @@
         {
           "minute": 46,
           "playerOut": "张源",
-          "playerIn": "克劳德"
+          "playerIn": "让克劳德"
         },
         {
           "minute": 66,
@@ -11767,14 +11746,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": 89,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11877,7 +11856,7 @@
         },
         {
           "minute": 89,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "安永佳"
         }
       ]
@@ -11899,7 +11878,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -11948,7 +11927,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -12064,7 +12043,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
@@ -12078,14 +12057,14 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 100,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": 65,
           "yellowCards": 0,
           "redCards": 0
@@ -12201,7 +12180,7 @@
       "substitutions": [
         {
           "minute": 65,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "卢永涛"
         },
         {
@@ -12226,7 +12205,7 @@
         },
         {
           "minute": 100,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "武磊"
         }
       ]
@@ -12248,7 +12227,7 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -12276,7 +12255,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -12304,7 +12283,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -12399,14 +12378,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": 38,
           "yellowCards": 1,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 81,
           "yellowCards": 0,
           "redCards": 0
@@ -12455,7 +12434,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 1,
           "redCards": 0
@@ -12508,7 +12487,7 @@
       "substitutions": [
         {
           "minute": 38,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "卢永涛"
         },
         {
@@ -12523,7 +12502,7 @@
         },
         {
           "minute": 81,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "武磊"
         },
         {
@@ -12550,7 +12529,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -12599,7 +12578,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -12708,7 +12687,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -12757,7 +12736,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": 63,
           "yellowCards": 1,
           "redCards": 0
@@ -12787,7 +12766,7 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "onAt": 64,
           "yellowCards": 0,
           "redCards": 0
@@ -12815,13 +12794,13 @@
         },
         {
           "minute": 63,
-          "playerOut": "吾米提江.玉苏普",
+          "playerOut": "吾米提江",
           "playerIn": "蒋光太"
         },
         {
           "minute": 64,
           "playerOut": "傅欢",
-          "playerIn": "克劳德"
+          "playerIn": "让克劳德"
         },
         {
           "minute": 68,
@@ -12866,14 +12845,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 64,
           "yellowCards": 0,
           "redCards": 0
@@ -12938,7 +12917,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "onAt": 64,
           "yellowCards": 0,
           "redCards": 0
@@ -12973,13 +12952,13 @@
         },
         {
           "minute": 64,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "蒯纪闻"
         },
         {
           "minute": 64,
           "playerOut": "蒋光太",
-          "playerIn": "吾米提江.玉苏普"
+          "playerIn": "吾米提江"
         },
         {
           "minute": 73,
@@ -13036,14 +13015,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": 46,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -13124,7 +13103,7 @@
       "substitutions": [
         {
           "minute": 46,
-          "playerOut": "克劳德",
+          "playerOut": "让克劳德",
           "playerIn": "蒯纪闻"
         },
         {
@@ -13173,7 +13152,7 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -13266,7 +13245,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "onAt": 80,
           "yellowCards": 0,
           "redCards": 0
@@ -13296,7 +13275,7 @@
         {
           "minute": 80,
           "playerOut": "李新翔",
-          "playerIn": "马特乌斯·维塔尔"
+          "playerIn": "维塔尔"
         }
       ]
     },
@@ -13324,14 +13303,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 86,
           "yellowCards": 0,
           "redCards": 0
@@ -13490,7 +13469,7 @@
         },
         {
           "minute": 86,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "蒯纪闻"
         },
         {
@@ -13524,14 +13503,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -13710,7 +13689,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -13761,7 +13740,7 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "onAt": 70,
           "yellowCards": 0,
           "redCards": 0
@@ -13793,7 +13772,7 @@
         {
           "minute": 70,
           "playerOut": "米格尔·坎波斯",
-          "playerIn": "克劳德"
+          "playerIn": "让克劳德"
         },
         {
           "minute": 83,
@@ -13819,14 +13798,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -13875,7 +13854,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": 82,
           "yellowCards": 1,
           "redCards": 0
@@ -13938,7 +13917,7 @@
         },
         {
           "minute": 82,
-          "playerOut": "吾米提江.玉苏普",
+          "playerOut": "吾米提江",
           "playerIn": "张琳芃"
         },
         {
@@ -14019,7 +13998,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 63,
           "yellowCards": 0,
           "redCards": 0
@@ -14063,14 +14042,14 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "onAt": 76,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "onAt": 84,
           "yellowCards": 0,
           "redCards": 0
@@ -14089,18 +14068,18 @@
         },
         {
           "minute": 63,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "刘祝润"
         },
         {
           "minute": 76,
           "playerOut": "张琳芃",
-          "playerIn": "吾米提江.玉苏普"
+          "playerIn": "吾米提江"
         },
         {
           "minute": 84,
           "playerOut": "奥斯卡·梅伦多",
-          "playerIn": "克劳德"
+          "playerIn": "让克劳德"
         }
       ]
     },
@@ -14128,14 +14107,14 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14177,7 +14156,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14272,7 +14251,7 @@
         },
         {
           "number": 8,
-          "name": "让·克劳德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14286,7 +14265,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14300,14 +14279,14 @@
         },
         {
           "number": 21,
-          "name": "梅伦多",
+          "name": "奥斯卡·梅伦多",
           "offAt": 74,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 88,
           "yellowCards": 0,
           "redCards": 0
@@ -14440,7 +14419,7 @@
         },
         {
           "minute": 74,
-          "playerOut": "梅伦多",
+          "playerOut": "奥斯卡·梅伦多",
           "playerIn": "张源"
         },
         {
@@ -14450,7 +14429,7 @@
         },
         {
           "minute": 88,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "王燊超"
         }
       ]
@@ -14486,7 +14465,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14558,7 +14537,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "onAt": 61,
           "yellowCards": 0,
           "redCards": 0
@@ -14593,7 +14572,7 @@
         },
         {
           "number": 8,
-          "name": "让·克劳德",
+          "name": "让克劳德",
           "onAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14641,7 +14620,7 @@
         {
           "minute": 61,
           "playerOut": "豪梅·格劳",
-          "playerIn": "马特乌斯·维塔尔"
+          "playerIn": "维塔尔"
         },
         {
           "minute": 89,
@@ -14686,7 +14665,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14700,7 +14679,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14772,7 +14751,7 @@
         },
         {
           "number": 8,
-          "name": "克劳德",
+          "name": "让克劳德",
           "onAt": 88,
           "yellowCards": 0,
           "redCards": 0
@@ -14851,7 +14830,7 @@
         {
           "minute": 88,
           "playerOut": "奥斯卡·梅伦多",
-          "playerIn": "克劳德"
+          "playerIn": "让克劳德"
         }
       ]
     },
@@ -14886,7 +14865,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -14907,14 +14886,14 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 21,
-          "name": "梅伦多",
+          "name": "奥斯卡·梅伦多",
           "offAt": 70,
           "yellowCards": 0,
           "redCards": 0
@@ -15000,7 +14979,7 @@
         },
         {
           "number": 8,
-          "name": "让·克劳德",
+          "name": "让克劳德",
           "onAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -15030,7 +15009,7 @@
       "substitutions": [
         {
           "minute": 70,
-          "playerOut": "梅伦多",
+          "playerOut": "奥斯卡·梅伦多",
           "playerIn": "张源"
         },
         {
@@ -15086,7 +15065,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": 94,
           "yellowCards": 1,
           "redCards": 0
@@ -15100,14 +15079,14 @@
         },
         {
           "number": 21,
-          "name": "梅伦多",
+          "name": "奥斯卡·梅伦多",
           "offAt": 93,
           "yellowCards": 0,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -15158,7 +15137,7 @@
         },
         {
           "number": 8,
-          "name": "让·克劳德",
+          "name": "让克劳德",
           "onAt": 93,
           "yellowCards": 0,
           "redCards": 0
@@ -15240,8 +15219,8 @@
         },
         {
           "minute": 93,
-          "playerOut": "梅伦多",
-          "playerIn": "让·克劳德"
+          "playerOut": "奥斯卡·梅伦多",
+          "playerIn": "让克劳德"
         },
         {
           "minute": 93,
@@ -15250,7 +15229,7 @@
         },
         {
           "minute": 94,
-          "playerOut": "吾米提江.玉苏普",
+          "playerOut": "吾米提江",
           "playerIn": "张琳芃"
         }
       ]
@@ -15293,7 +15272,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -15321,7 +15300,7 @@
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 83,
           "yellowCards": 0,
           "redCards": 0
@@ -15393,7 +15372,7 @@
         },
         {
           "number": 8,
-          "name": "让·克劳德",
+          "name": "让克劳德",
           "onAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -15445,7 +15424,7 @@
         },
         {
           "minute": 83,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "蒯纪闻"
         },
         {
@@ -15472,7 +15451,7 @@
         },
         {
           "number": 8,
-          "name": "让·克洛德",
+          "name": "让克劳德",
           "offAt": null,
           "yellowCards": 0,
           "redCards": 0
@@ -15486,7 +15465,7 @@
         },
         {
           "number": 40,
-          "name": "吾米提江.玉苏普",
+          "name": "吾米提江",
           "offAt": 76,
           "yellowCards": 0,
           "redCards": 0
@@ -15500,14 +15479,14 @@
         },
         {
           "number": 21,
-          "name": "梅伦多",
+          "name": "奥斯卡·梅伦多",
           "offAt": 46,
           "yellowCards": 1,
           "redCards": 0
         },
         {
           "number": 10,
-          "name": "马特乌斯·维塔尔",
+          "name": "维塔尔",
           "offAt": 66,
           "yellowCards": 0,
           "redCards": 0
@@ -15635,7 +15614,7 @@
         },
         {
           "minute": 46,
-          "playerOut": "梅伦多",
+          "playerOut": "奥斯卡·梅伦多",
           "playerIn": "张源"
         },
         {
@@ -15645,12 +15624,12 @@
         },
         {
           "minute": 66,
-          "playerOut": "马特乌斯·维塔尔",
+          "playerOut": "维塔尔",
           "playerIn": "李新翔"
         },
         {
           "minute": 76,
-          "playerOut": "吾米提江.玉苏普",
+          "playerOut": "吾米提江",
           "playerIn": "米格尔·坎波斯"
         }
       ]
