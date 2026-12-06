@@ -140,13 +140,38 @@ shanghaiport-fc-app/
 
 ## 数据更新
 
-### 更新比赛结果（推荐：调用 match-result-updater 技能）
+### 日常更新比赛赛事报告和结果（Use Skill: match-result-updater）
 
-一句话触发全流程（自动抓取数据 → 生成赛事报告 → 更新赛果 → 汇总统计 → 校验）：
+**首选方式**：在 Trae 中调用 `Use Skill: match-result-updater` 技能，一句话即可完成赛后全部处理：
 
-> 更新中超第30轮比赛，上海海港vs辽宁铁人
+```
+Use Skill: match-result-updater
 
-或手动执行采集 runner（比赛 ID 按日期+比分自动反查，报告直接写入正式目录）：
+更新中超第30轮比赛，上海海港vs辽宁铁人
+```
+
+技能按固定顺序自动执行三阶段，无需手工干预：
+
+| 阶段 | 自动完成的内容 | 完成判据 |
+|---|---|---|
+| ① 自动采集 | Flashscore + 懂球帝抓取数据、生成主报告与 MO 报告、V1–V7 校验 | 所选场次全部通过、0 个待人工确认 |
+| ② 赛果更新 | 报告标准化、写回赛程比分/状态/裁判/教练/上座/进球者（PK/OG 标记） | 进球者数与比分一致 |
+| ③ 汇总统计 | 当季统计 + 专家库四大汇总 + 数据校验 | validate_data.py 硬错误为 0 |
+
+**适用指令示例**：
+
+- 「更新一线队比赛结果，上海海港vs武汉三镇 4:0」
+- 「更新中超第31轮比赛，上海海港vsXXX」
+- 「更新B队比赛结果，山西崇德荣海vs上海海港富盛经开 0:3」
+- 「重跑亚冠第6轮赛事报告」
+
+**新比赛接入**：无需改代码——赛程表（`schedule.json` / `schedule_b.json`）补条目后再说一句「更新中超第X轮，上海海港vsXXX」，技能会按「日期 + 海港比分」自动反查 Flashscore 比赛 ID 并完成采集。仍需人工/联网补齐的仅两项：Flashscore Lineups 阵容与对手主教练（缺失时脚本会打印提醒并在报告中记「未知」，不会编造）。
+
+技能定义见 `.trae/skills/match-result-updater/SKILL.md`，完整流程说明见 [docs/match-result-updater-skill.md](docs/match-result-updater-skill.md)。
+
+### 手动执行采集 runner（备选）
+
+不使用技能时可手动执行（比赛 ID 按日期+比分自动反查，报告直接写入正式目录）：
 
 ```bash
 # 一线队中超
@@ -161,8 +186,6 @@ node scripts/collect_match/run-b-dqd.cjs --round 30
 # 当季统计（增量更新，日常必用）
 python scripts/update_stats.py --incremental
 ```
-
-详细流程见 [docs/match-result-updater-skill.md](docs/match-result-updater-skill.md)。
 
 ### 专家库四大汇总统计文件
 
