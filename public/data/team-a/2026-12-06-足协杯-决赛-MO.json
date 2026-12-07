@@ -11,302 +11,237 @@
     "score": "5-1",
     "data_sources": {
       "flashscore": "https://www.flashscore.com/match/QokCOvBM/",
-      "dongqiudi": "https://www.dongqiudi.com/match/54639198",
-      "attendance": 34578
-    },
-    "attendance": 34578
+      "dongqiudi": "https://www.dongqiudi.com/match/54639198"
+    }
   },
   "statistics": {
     "possession": {
       "home": "57%",
-      "away": "43%",
-      "attendance": 34578
+      "away": "43%"
     },
     "expected_goals": {
       "home": 4.32,
-      "away": 0.67,
-      "attendance": 34578
+      "away": 0.67
     },
     "expected_goals_on_target": {
       "home": 5.65,
-      "away": 0.94,
-      "attendance": 34578
+      "away": 0.94
     },
     "big_chances": {
       "home": 8,
-      "away": 0,
-      "attendance": 34578
+      "away": 0
     },
     "shots": {
       "total": {
         "home": 27,
-        "away": 12,
-        "attendance": 34578
+        "away": 12
       },
       "on_target": {
         "home": 14,
-        "away": 6,
-        "attendance": 34578
+        "away": 6
       },
       "off_target": {
         "home": 3,
-        "away": 6,
-        "attendance": 34578
+        "away": 6
       },
       "blocked": {
         "home": 10,
-        "away": 0,
-        "attendance": 34578
+        "away": 0
       },
       "woodwork": {
         "home": 0,
-        "away": 0,
-        "attendance": 34578
+        "away": 0
       },
       "inside_box": {
         "home": 19,
-        "away": 7,
-        "attendance": 34578
+        "away": 7
       },
       "outside_box": {
         "home": 8,
-        "away": 5,
-        "attendance": 34578
+        "away": 5
       },
       "headed_goals": {
         "home": 0,
-        "away": 1,
-        "attendance": 34578
-      },
-      "attendance": 34578
+        "away": 1
+      }
     },
     "goalkeeping": {
       "saves": {
         "home": 5,
-        "away": 9,
-        "attendance": 34578
+        "away": 9
       },
       "big_saves": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "high_claims": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "punches": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "xgot_faced": {
         "home": 0.94,
-        "away": 5.65,
-        "attendance": 34578
+        "away": 5.65
       },
       "goals_prevented": {
         "home": -0.06,
-        "away": 0.65,
-        "attendance": 34578
+        "away": 0.65
       },
       "goal_kicks": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
-      },
-      "attendance": 34578
+        "away": "未知"
+      }
     },
     "set_pieces": {
       "corners": {
         "home": 14,
-        "away": 4,
-        "attendance": 34578
+        "away": 4
       },
       "fouls": {
         "home": 13,
-        "away": 9,
-        "attendance": 34578
+        "away": 9
       },
       "free_kicks": {
         "home": 9,
-        "away": 13,
-        "attendance": 34578
+        "away": 13
       },
       "offsides": {
         "home": 10,
-        "away": 0,
-        "attendance": 34578
+        "away": 0
       },
       "yellow_cards": {
         "home": 3,
-        "away": 3,
-        "attendance": 34578
+        "away": 3
       },
       "red_cards": {
         "home": 0,
-        "away": 0,
-        "attendance": 34578
-      },
-      "attendance": 34578
+        "away": 0
+      }
     },
     "passing": {
       "total_passes": {
         "home": 448,
-        "away": 331,
-        "attendance": 34578
+        "away": 331
       },
       "accurate_passes": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "pass_accuracy": {
         "home": "88% (396/448)",
-        "away": "82% (273/331)",
-        "attendance": 34578
+        "away": "82% (273/331)"
       },
       "final_third_passes": {
         "home": "89% (146/164)",
-        "away": "72% (81/113)",
-        "attendance": 34578
+        "away": "72% (81/113)"
       },
       "long_balls": {
         "home": 32,
-        "away": 41,
-        "attendance": 34578
+        "away": 41
       },
       "crosses": {
         "home": 24,
-        "away": 23,
-        "attendance": 34578
+        "away": 23
       },
       "expected_assists": {
         "home": 1.55,
-        "away": 0.93,
-        "attendance": 34578
-      },
-      "attendance": 34578
+        "away": 0.93
+      }
     },
     "defensive": {
       "tackles": {
         "home": 1,
-        "away": 5,
-        "attendance": 34578
+        "away": 5
       },
       "tackles_won": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "interceptions": {
         "home": 5,
-        "away": 9,
-        "attendance": 34578
+        "away": 9
       },
       "recoveries": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "clearances": {
         "home": 29,
-        "away": 30,
-        "attendance": 34578
+        "away": 30
       },
       "errors_leading_to_goal": {
         "home": 0,
-        "away": 1,
-        "attendance": 34578
-      },
-      "attendance": 34578
+        "away": 1
+      }
     },
     "attacking": {
       "big_chances_scored": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "big_chances_missed": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "through_balls": {
         "home": 2,
-        "away": 0,
-        "attendance": 34578
+        "away": 0
       },
       "touches_in_opposition_box": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "fouled_in_final_third": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "throw_ins": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "final_third_entries": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
-      },
-      "attendance": 34578
+        "away": "未知"
+      }
     },
     "duels": {
       "total_duels": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "duels_won": {
         "home": 34,
-        "away": 48,
-        "attendance": 34578
+        "away": 48
       },
       "ground_duels": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "aerial_duels": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "dribbles": {
         "home": 17,
-        "away": 12,
-        "attendance": 34578
+        "away": 12
       },
       "dispossessed": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
-      },
-      "attendance": 34578
+        "away": "未知"
+      }
     },
     "physical": {
       "distance_covered": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
+        "away": "未知"
       },
       "number_of_sprints": {
         "home": "未知",
-        "away": "未知",
-        "attendance": 34578
-      },
-      "attendance": 34578
-    },
-    "attendance": 34578
-  },
-  "attendance": 34578
+        "away": "未知"
+      }
+    }
+  }
 }
