@@ -1,0 +1,697 @@
+{
+  "match": {
+    "id": 8,
+    "round": "决赛",
+    "date": "2026-12-06",
+    "time": "19:00",
+    "homeTeam": "上海海港",
+    "awayTeam": "云南玉昆",
+    "venue": "苏州奥体中心体育场",
+    "city": "苏州",
+    "result": "5-1",
+    "status": "已结束",
+    "attendance": 34578,
+    "referee": "马宁",
+    "weather": "阴有雨 20.4°C",
+    "competition": "中国足球协会杯",
+    "matchweek": 8,
+    "season": "2026"
+  },
+  "matchDetails": {
+    "stadiumCapacity": "40933",
+    "pitchCondition": "未知",
+    "temperature": "未知",
+    "kickoffTime": "19:00",
+    "halftimeScore": "3-0",
+    "fulltimeScore": "5-1"
+  },
+  "officials": {
+    "referee": "马宁",
+    "assistantReferee1": "未知",
+    "assistantReferee2": "未知",
+    "fourthOfficial": "未知",
+    "VAR": "未知",
+    "assistantVAR": "未知",
+    "refereeInspector": "未知"
+  },
+  "lineups": {
+    "home": {
+      "name": "上海海港",
+      "formation": "未知",
+      "manager": "凯文·穆斯卡特",
+      "captain": "未知",
+      "players": [
+        {
+          "number": 3,
+          "name": "蒋光太",
+          "position": "后卫",
+          "nationality": "中国(入籍)",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 1,
+          "name": "颜骏凌",
+          "position": "门将",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 45,
+          "name": "莱昂纳多",
+          "position": "前锋",
+          "nationality": "巴西",
+          "age": "未知",
+          "minutes": 78,
+          "goals": 0,
+          "assists": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 10,
+          "name": "维塔尔",
+          "position": "中场",
+          "nationality": "巴西",
+          "age": "未知",
+          "minutes": 85,
+          "goals": 1,
+          "assists": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 13,
+          "name": "魏震",
+          "position": "后卫",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 21,
+          "name": "奥斯卡·梅伦多",
+          "position": "中场",
+          "nationality": "西班牙",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 17,
+          "name": "安佩姆",
+          "position": "前锋",
+          "nationality": "加纳",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 32,
+          "name": "李帅",
+          "position": "后卫",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 78,
+          "goals": 1,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 33,
+          "name": "刘祝润",
+          "position": "前锋",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 2,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 40,
+          "name": "吾米提江",
+          "position": "后卫",
+          "nationality": "中国(U21)",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 22,
+          "name": "杨希",
+          "position": "后卫",
+          "nationality": "中国(U21)",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 7,
+          "name": "武磊",
+          "position": "前锋",
+          "nationality": "中国",
+          "substitutedAt": 78,
+          "substitutedFor": "莱昂纳多"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "后卫",
+          "nationality": "中国",
+          "substitutedAt": 78,
+          "substitutedFor": "李帅"
+        },
+        {
+          "number": 6,
+          "name": "张源",
+          "position": "中场",
+          "nationality": "中国",
+          "substitutedAt": 85,
+          "substitutedFor": "维塔尔"
+        },
+        {
+          "number": 47,
+          "name": "蒯纪闻",
+          "position": "中场",
+          "nationality": "中国(U21)",
+          "substitutedAt": 90,
+          "substitutedFor": "刘祝润"
+        },
+        {
+          "number": 49,
+          "name": "李新翔",
+          "position": "前锋",
+          "nationality": "中国(U21)",
+          "substitutedAt": 90,
+          "substitutedFor": "安佩姆"
+        },
+        {
+          "number": 5,
+          "name": "张琳芃",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 19,
+          "name": "王振澳",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 8,
+          "name": "让克劳德",
+          "position": "中场",
+          "nationality": "多哥"
+        }
+      ]
+    },
+    "away": {
+      "name": "云南玉昆",
+      "formation": "未知",
+      "manager": "乔迪",
+      "captain": "未知",
+      "players": [
+        {
+          "number": 10,
+          "name": "约尼查",
+          "position": "中场",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 8,
+          "name": "徐新",
+          "position": "中场",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 73,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        {
+          "number": 33,
+          "name": "布尔克",
+          "position": "后卫",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 3,
+          "name": "徐宏杰",
+          "position": "后卫",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 2,
+          "name": "胡睿宝",
+          "position": "后卫",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 23,
+          "name": "王智峰",
+          "position": "门将",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 34,
+          "name": "卡约",
+          "position": "中场",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 11,
+          "name": "奥斯卡·梅伦多",
+          "position": "中场",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 1,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 9,
+          "name": "克莱伯",
+          "position": "前锋",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        {
+          "number": 21,
+          "name": "杨梓豪",
+          "position": "后卫",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 67,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        {
+          "number": 39,
+          "name": "布尼亚明·阿不都沙拉木",
+          "position": "中场",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 85,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      ],
+      "substitutes": [
+        {
+          "number": 22,
+          "name": "段刘愚",
+          "position": "未知",
+          "nationality": "中国",
+          "substitutedAt": 85,
+          "substitutedFor": "布尼亚明·阿不都沙拉木"
+        },
+        {
+          "number": 18,
+          "name": "弋腾",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 6,
+          "name": "赵宇豪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 30,
+          "name": "侯永永",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 7,
+          "name": "叶楚贵",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 19,
+          "name": "黄紫昌",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 27,
+          "name": "韩子龙",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 1,
+          "name": "鲍亚雄",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 17,
+          "name": "孙学龙",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 36,
+          "name": "费尔南多",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 16,
+          "name": "张祥硕",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 24,
+          "name": "余鉴贤",
+          "position": "未知",
+          "nationality": "中国"
+        }
+      ]
+    }
+  },
+  "matchTimeline": [
+    {
+      "minute": 14,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "home",
+      "player": "李帅",
+      "player2": "杨希",
+      "description": "上海海港李帅破门得分，杨希助攻"
+    },
+    {
+      "minute": 17,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "home",
+      "player": "维塔尔",
+      "player2": null,
+      "description": "上海海港维塔尔破门得分"
+    },
+    {
+      "minute": 29,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "徐新",
+      "description": "云南玉昆徐新非体育行为"
+    },
+    {
+      "minute": 31,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "徐新",
+      "description": "云南玉昆徐新犯规"
+    },
+    {
+      "minute": 32,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "home",
+      "player": "刘祝润",
+      "player2": "维塔尔",
+      "description": "上海海港刘祝润破门得分，维塔尔助攻"
+    },
+    {
+      "minute": 34,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "魏震",
+      "description": "上海海港魏震犯规"
+    },
+    {
+      "minute": 36,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "杨梓豪",
+      "description": "云南玉昆杨梓豪犯规"
+    },
+    {
+      "minute": 51,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "away",
+      "player": "奥斯卡",
+      "player2": "约尼查",
+      "description": "云南玉昆奥斯卡扳回一球，约尼查助攻"
+    },
+    {
+      "minute": 59,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "维塔尔",
+      "description": "上海海港维塔尔犯规"
+    },
+    {
+      "minute": 60,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "home",
+      "player": "安佩姆",
+      "player2": "莱昂纳多",
+      "description": "上海海港安佩姆破门得分，莱昂纳多助攻"
+    },
+    {
+      "minute": 63,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "颜骏凌",
+      "description": "上海海港颜骏凌Delay of game"
+    },
+    {
+      "minute": 67,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "侯永永",
+      "playerOut": "杨梓豪",
+      "description": "云南玉昆侯永永替换杨梓豪上场"
+    },
+    {
+      "minute": 73,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "叶楚贵",
+      "playerOut": "徐新",
+      "description": "云南玉昆叶楚贵替换徐新上场"
+    },
+    {
+      "minute": 78,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "武磊",
+      "playerOut": "莱昂纳多",
+      "description": "上海海港武磊替换莱昂纳多上场"
+    },
+    {
+      "minute": 78,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "岳鑫",
+      "playerOut": "李帅",
+      "description": "上海海港岳鑫替换李帅上场（伤病换人）"
+    },
+    {
+      "minute": 79,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "卡约",
+      "description": "云南玉昆卡约犯规"
+    },
+    {
+      "minute": 81,
+      "minute_extra": 0,
+      "type": "goal",
+      "team": "home",
+      "player": "刘祝润",
+      "player2": "武磊",
+      "description": "上海海港刘祝润梅开二度，武磊助攻"
+    },
+    {
+      "minute": 85,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "张源",
+      "playerOut": "维塔尔",
+      "description": "上海海港张源替换维塔尔上场"
+    },
+    {
+      "minute": 85,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "段刘愚",
+      "playerOut": "布尼亚明·阿不都沙拉木",
+      "description": "云南玉昆段刘愚替换布尼亚明·阿不都沙拉木上场"
+    },
+    {
+      "minute": 90,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "蒯纪闻",
+      "playerOut": "刘祝润",
+      "description": "上海海港蒯纪闻替换刘祝润上场"
+    },
+    {
+      "minute": 90,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "home",
+      "playerIn": "李新翔",
+      "playerOut": "安佩姆",
+      "description": "上海海港李新翔替换安佩姆上场"
+    }
+  ],
+  "statistics": [
+    {
+      "name": "期望进球数 (xG)",
+      "home": 4.32,
+      "away": 0.67
+    },
+    {
+      "name": "控球率",
+      "home": "57%",
+      "away": "43%"
+    },
+    {
+      "name": "总射门",
+      "home": 27,
+      "away": 12
+    },
+    {
+      "name": "绝佳机会",
+      "home": 8,
+      "away": 0
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 53,
+      "away": 16
+    }
+  ],
+  "summary": "2026赛季足协杯决赛，上海海港主场5-1大胜云南玉昆。上半场上海海港由李帅、维塔尔、刘祝润连入三球；下半场上海海港由安佩姆、刘祝润连入二球，云南玉昆由奥斯卡扳回一球。",
+  "keyFactors": [
+    "上海海港在期望进球（4.32比0.67）、绝佳机会（8次比0次）和控球率（57%）上全面压制对手",
+    "维塔尔（1球1助攻）、刘祝润（2球0助攻）、李帅（1球0助攻）、杨希（0球1助攻）、安佩姆（1球0助攻）、莱昂纳多（0球1助攻）、武磊（0球1助攻），合计参与本队全部5粒进球",
+    "云南玉昆虽多次调整试图止颓，但防守端漏洞依旧，最终遭遇惨败"
+  ],
+  "highlights": []
+}
