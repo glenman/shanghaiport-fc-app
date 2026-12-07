@@ -662,8 +662,13 @@
       function renderTextStats(label, values) {
         const homeVal = values?.home ?? '数据缺失';
         const awayVal = values?.away ?? '数据缺失';
-        const homePercent = homeVal === '数据缺失' ? 0 : parseInt(homeVal.match(/\((\d+)%\)/)?.[1] || 0);
-        const awayPercent = awayVal === '数据缺失' ? 0 : parseInt(awayVal.match(/\((\d+)%\)/)?.[1] || 0);
+        // 统计值可能为数字（如长传/传中/盘带次数）或字符串（如 "89% (146/164)"），统一转字符串再提取
+        const homeStr = String(homeVal);
+        const awayStr = String(awayVal);
+        const homePercent = homeStr === '数据缺失' ? 0 : parseInt(homeStr.match(/\((\d+)%\)/)?.[1] || 0);
+        const awayPercent = awayStr === '数据缺失' ? 0 : parseInt(awayStr.match(/\((\d+)%\)/)?.[1] || 0);
+        const homeBrightness = homePercent ? '1' : '0.4';
+        const awayBrightness = awayPercent ? '1' : '0.4';
         
         return `
           <div class="stats-item pie-chart-item-wrapper">
