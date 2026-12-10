@@ -10,15 +10,15 @@
     "city": "上海",
     "result": "6-1",
     "status": "已结束",
-    "attendance": "",
+    "attendance": "18513",
     "referee": "马运坤",
-    "weather": "",
+    "weather": "阴有雨 17°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 30,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "",
+    "stadiumCapacity": "37000",
     "pitchCondition": "正常",
     "temperature": "",
     "kickoffTime": "15:30",
@@ -250,7 +250,7 @@
     "away": {
       "name": "辽宁铁人",
       "formation": "3-4-3",
-      "manager": "",
+      "manager": "徐正源",
       "captain": "邦本宜裕",
       "players": [
         {
@@ -316,7 +316,7 @@
           "minutes": 90,
           "goals": 0,
           "assists": 1,
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 0
         },
         {
@@ -385,8 +385,8 @@
           "substitutedFor": "李浩然"
         },
         {
-          "number": 17,
-          "name": "田玉达",
+          "number": 33,
+          "name": "田依浓",
           "position": "中场",
           "nationality": "中国",
           "substitutedAt": 46,
@@ -435,8 +435,8 @@
           "nationality": "中国"
         },
         {
-          "number": 33,
-          "name": "田依浓",
+          "number": 17,
+          "name": "田玉达",
           "position": "中场",
           "nationality": "中国"
         },
@@ -491,9 +491,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "田玉达",
+      "playerIn": "田依浓",
       "playerOut": "李提香",
-      "description": "辽宁铁人田玉达替换李提香上场"
+      "description": "辽宁铁人田依浓替换李提香上场"
     },
     {
       "minute": 46,
@@ -593,12 +593,12 @@
       "description": "上海海港李新翔替换武磊上场"
     },
     {
-      "minute": 83,
+      "minute": 85,
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "away",
-      "player": "",
-      "description": "辽宁铁人球员犯规领到黄牌"
+      "player": "邦本宜裕",
+      "description": "辽宁铁人邦本宜裕非体育行为领到黄牌"
     },
     {
       "minute": 85,
@@ -662,6 +662,21 @@
       "name": "红牌",
       "home": "0",
       "away": "0"
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 3.25,
+      "away": 0.79
+    },
+    {
+      "name": "绝佳机会",
+      "home": 7,
+      "away": 0
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 26,
+      "away": 9
     }
   ],
   "summary": "2026赛季中超联赛第30轮（收官战），上海海港主场对阵辽宁铁人。上半场安佩姆、莱昂纳多连入三球（莱昂纳多梅开二度）；下半场武磊点射加头球梅开二度，安佩姆再下一城，陈彬彬世界波为客队扳回一球。最终上海海港主场6-1大胜辽宁铁人，本赛季中超积45分排名第五。",

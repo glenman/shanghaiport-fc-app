@@ -12,7 +12,7 @@
     "status": "已结束",
     "attendance": "18533",
     "referee": "贺凯",
-    "weather": "未知",
+    "weather": "多云 13°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 2,
     "season": "2026"
@@ -317,18 +317,6 @@
           "redCards": 0
         },
         {
-          "number": 9,
-          "name": "让克劳德",
-          "position": "前锋",
-          "nationality": "加纳",
-          "age": "27-125",
-          "minutes": 90,
-          "goals": 0,
-          "assists": 0,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        {
           "number": 11,
           "name": "戴维森",
           "position": "前锋",
@@ -378,7 +366,7 @@
         },
         {
           "number": 23,
-          "name": "雷桑德",
+          "name": "雷森德",
           "position": "前卫",
           "nationality": "巴西",
           "age": "31-072",
@@ -390,7 +378,7 @@
         },
         {
           "number": 30,
-          "name": "杨振彪",
+          "name": "杨展彭",
           "position": "前卫",
           "nationality": "中国",
           "age": "19-010",
@@ -423,6 +411,18 @@
           "assists": 0,
           "yellowCards": 0,
           "redCards": 0
+        },
+        {
+          "number": 9,
+          "name": "阿齐兹",
+          "position": "前锋",
+          "nationality": "中国",
+          "age": "未知",
+          "minutes": 90,
+          "goals": 0,
+          "assists": 0,
+          "yellowCards": 0,
+          "redCards": 0
         }
       ],
       "substitutes": [
@@ -449,7 +449,7 @@
         },
         {
           "number": 17,
-          "name": "王镘幼",
+          "name": "王镡幼",
           "position": "前锋",
           "nationality": "中国"
         },
@@ -597,8 +597,8 @@
       "type": "substitution",
       "team": "away",
       "playerIn": "方海洋",
-      "playerOut": "杨振彪",
-      "description": "青岛西海岸方海洋替换杨振彪上场"
+      "playerOut": "杨展彭",
+      "description": "青岛西海岸方海洋替换杨展彭上场"
     },
     {
       "minute": 47,
@@ -848,6 +848,21 @@
       "name": "红牌",
       "home": "0",
       "away": "0"
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 3.12,
+      "away": 1.63
+    },
+    {
+      "name": "绝佳机会",
+      "home": 7,
+      "away": 2
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 40,
+      "away": 26
     }
   ],
   "keyMetrics": {

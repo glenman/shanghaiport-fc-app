@@ -18,7 +18,7 @@
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -60,7 +60,7 @@
           "minutes": 90,
           "goals": 0,
           "assists": 0,
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 0
         },
         {
@@ -180,7 +180,8 @@
           "nationality": "中国",
           "age": "未知",
           "substitutedAt": 62,
-          "substitutedFor": "岳鑫"
+          "substitutedFor": "岳鑫",
+          "yellowCards": 1
         },
         {
           "number": 23,
@@ -217,6 +218,48 @@
           "age": "未知",
           "substitutedAt": 87,
           "substitutedFor": "莱昂纳多"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 26,
+          "name": "刘若钒",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 33,
+          "name": "刘祝润",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 53,
+          "name": "李智良",
+          "position": "门将",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 37,
+          "name": "张俊杰",
+          "position": "未知",
+          "nationality": "未知"
         }
       ]
     },
@@ -362,12 +405,21 @@
       "substitutes": [
         {
           "number": 30,
-          "name": "徐皓阳",
+          "name": "谢鹏飞",
           "position": "中场",
           "nationality": "中国",
           "age": "未知",
           "substitutedAt": 65,
           "substitutedFor": "特谢拉"
+        },
+        {
+          "number": 39,
+          "name": "徐皓阳",
+          "position": "中场",
+          "nationality": "中国",
+          "age": "未知",
+          "substitutedAt": 90,
+          "substitutedFor": "汪海健"
         },
         {
           "number": 6,
@@ -386,6 +438,48 @@
           "age": "未知",
           "substitutedAt": 78,
           "substitutedFor": "高天意"
+        },
+        {
+          "number": 45,
+          "name": "韩嘉文",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 36,
+          "name": "黄铭",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 50,
+          "name": "姜智诚",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 24,
+          "name": "马镇",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 2,
+          "name": "王世龙",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 26,
+          "name": "杨帅",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 25,
+          "name": "朱越",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     }
@@ -438,9 +532,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "徐皓阳",
+      "playerIn": "谢鹏飞",
       "playerOut": "特谢拉",
-      "description": "上海申花徐皓阳替换特谢拉上场"
+      "description": "上海申花谢鹏飞替换特谢拉上场"
     },
     {
       "minute": 78,
@@ -511,6 +605,15 @@
       "team": "home",
       "player": "王振澳",
       "description": "上海海港王振澳上抢犯规铲倒拉唐领到黄牌"
+    },
+    {
+      "minute": 90,
+      "minute_extra": 2,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "徐皓阳",
+      "playerOut": "汪海健",
+      "description": "上海申花徐皓阳替换汪海健上场"
     }
   ],
   "statistics": [
@@ -548,6 +651,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.47,
+      "away": 1.23
+    },
+    {
+      "name": "绝佳机会",
+      "home": 2,
+      "away": 4
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 16,
+      "away": 27
     }
   ],
   "summary": "2026赛季中超第20轮上海德比，上海海港主场2-0击败上海申花。上半场海港迅速建立优势，第28分钟莱昂纳多破门，第36分钟李新翔再下一城，半场取得两球领先。下半场申花持续发起进攻，多次威胁对手球门，但颜骏凌发挥稳健完成多次扑救，申花始终无法破门，最终海港零封对手拿下德比战。",

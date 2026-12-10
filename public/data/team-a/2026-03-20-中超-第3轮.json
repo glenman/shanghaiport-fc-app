@@ -18,7 +18,7 @@
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "63000",
     "pitchCondition": "良好",
     "temperature": "未知",
     "kickoffTime": "19:00",
@@ -161,7 +161,7 @@
           "position": "中场",
           "nationality": "中国",
           "age": "18-349",
-          "minutes": 90,
+          "minutes": 71,
           "goals": 0,
           "assists": 0,
           "yellowCards": 0,
@@ -185,7 +185,7 @@
           "position": "前锋",
           "nationality": "加纳",
           "age": "32-155",
-          "minutes": 90,
+          "minutes": 81,
           "goals": 1,
           "assists": 0,
           "yellowCards": 0,
@@ -233,7 +233,9 @@
           "number": 7,
           "name": "罗竞",
           "position": "中场",
-          "nationality": "中国"
+          "nationality": "中国",
+          "substitutedAt": 71,
+          "substitutedFor": "杨铭锐"
         },
         {
           "number": 8,
@@ -389,7 +391,7 @@
           "position": "前锋",
           "nationality": "加纳",
           "age": "27-341",
-          "minutes": 79,
+          "minutes": 80,
           "goals": 0,
           "assists": 0,
           "yellowCards": 0,
@@ -489,7 +491,9 @@
           "name": "刘祝润",
           "position": "前锋",
           "nationality": "中国",
-          "yellowCards": 1
+          "yellowCards": 1,
+          "substitutedAt": 80,
+          "minutes": 10
         },
         {
           "number": 49,
@@ -669,6 +673,15 @@
       "description": "上海海港卢永涛替换让克劳德上场"
     },
     {
+      "minute": 80,
+      "minute_extra": 0,
+      "type": "substitution",
+      "team": "away",
+      "playerIn": "刘祝润",
+      "playerOut": "安佩姆",
+      "description": "上海海港刘祝润替换安佩姆上场"
+    },
+    {
       "minute": 81,
       "minute_extra": 0,
       "type": "substitution",
@@ -771,6 +784,21 @@
       "name": "红牌",
       "home": "0",
       "away": "0"
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 0.98,
+      "away": 0.29
+    },
+    {
+      "name": "绝佳机会",
+      "home": 3,
+      "away": 0
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 16,
+      "away": 19
     }
   ],
   "keyMetrics": {

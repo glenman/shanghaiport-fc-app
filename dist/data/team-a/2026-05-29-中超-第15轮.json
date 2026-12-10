@@ -18,7 +18,7 @@
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "60000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -37,7 +37,7 @@
       "name": "辽宁铁人",
       "formation": "4-1-4-1",
       "manager": "徐正源",
-      "captain": "国本拓弥",
+      "captain": "邦本宜裕",
       "players": [
         {
           "number": 29,
@@ -53,7 +53,7 @@
         },
         {
           "number": 7,
-          "name": "安格·塞缪尔",
+          "name": "安以恩",
           "position": "右前卫",
           "nationality": "中国台北",
           "age": "29-158",
@@ -77,7 +77,7 @@
         },
         {
           "number": 9,
-          "name": "盖伊·姆本扎",
+          "name": "居伊·姆本扎",
           "position": "前锋",
           "nationality": "刚果",
           "age": "26-058",
@@ -89,7 +89,7 @@
         },
         {
           "number": 10,
-          "name": "国本拓弥",
+          "name": "邦本宜裕",
           "position": "中场",
           "nationality": "日本",
           "age": "28-233",
@@ -161,7 +161,7 @@
         },
         {
           "number": 47,
-          "name": "杰弗尼奥",
+          "name": "热菲尼奥",
           "position": "左前卫",
           "nationality": "巴西",
           "age": "26-150",
@@ -202,12 +202,12 @@
         },
         {
           "number": 5,
-          "name": "迪力木拉提·毛拉尼牙孜",
+          "name": "迪力穆拉提·毛拉尼牙孜",
           "position": "后卫",
           "nationality": "中国",
           "age": "36-327",
           "substitutedAt": 89,
-          "substitutedFor": "盖伊·姆本扎"
+          "substitutedFor": "居伊·姆本扎"
         },
         {
           "number": 17,
@@ -216,7 +216,49 @@
           "nationality": "中国",
           "age": "24-184",
           "substitutedAt": 93,
-          "substitutedFor": "安格·塞缪尔"
+          "substitutedFor": "安以恩"
+        },
+        {
+          "number": 27,
+          "name": "高嘉润",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 21,
+          "name": "韩镕泽",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 30,
+          "name": "庞盛翰",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "田子羿",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "许东",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 34,
+          "name": "张洪福",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 37,
+          "name": "郑家骋",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     },
@@ -376,7 +418,8 @@
           "nationality": "中国",
           "age": "26-137",
           "substitutedAt": 60,
-          "substitutedFor": "张源"
+          "substitutedFor": "张源",
+          "yellowCards": 1
         },
         {
           "number": 7,
@@ -404,11 +447,61 @@
           "age": "26-292",
           "substitutedAt": 83,
           "substitutedFor": "李帅"
+        },
+        {
+          "number": 31,
+          "name": "鲍世蒙",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 5,
+          "name": "张琳芃",
+          "position": "后卫",
+          "nationality": "中国"
         }
       ]
     }
   },
   "matchTimeline": [
+    {
+      "minute": 1,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "热菲尼奥",
+      "description": "辽宁铁人热菲尼奥开场犯规领到黄牌"
+    },
     {
       "minute": 0,
       "minute_extra": 0,
@@ -421,8 +514,9 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "home",
-      "player": "杰弗尼奥",
-      "description": "辽宁铁人1-0领先，杰弗尼奥进球"
+      "player": "邦本宜裕",
+      "description": "辽宁铁人1-0领先，邦本宜裕进球，李提香助攻",
+      "player2": "李提香"
     },
     {
       "minute": 20,
@@ -498,9 +592,9 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "home",
-      "player": "盖伊·姆本扎",
-      "player2": "杰弗尼奥",
-      "description": "辽宁铁人2-1领先，盖伊·姆本扎进球，杰弗尼奥助攻"
+      "player": "居伊·姆本扎",
+      "player2": "热菲尼奥",
+      "description": "辽宁铁人2-1领先，居伊·姆本扎进球，热菲尼奥助攻"
     },
     {
       "minute": 72,
@@ -551,35 +645,43 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "home",
-      "player": "杰弗尼奥",
-      "player2": "安格·塞缪尔",
-      "description": "辽宁铁人3-2领先，杰弗尼奥进球，安格·塞缪尔助攻"
+      "player": "热菲尼奥",
+      "player2": "安以恩",
+      "description": "辽宁铁人3-2领先，热菲尼奥进球，安以恩助攻"
+    },
+    {
+      "minute": 86,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "热菲尼奥",
+      "description": "辽宁铁人热菲尼奥再次犯规，两黄变一红"
     },
     {
       "minute": 86,
       "minute_extra": 0,
       "type": "red_card",
       "team": "home",
-      "player": "杰弗尼奥",
-      "description": "辽宁铁人杰弗尼奥获得红牌"
+      "player": "热菲尼奥",
+      "description": "辽宁铁人热菲尼奥获得红牌"
     },
     {
       "minute": 89,
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "迪力木拉提·毛拉尼牙孜",
-      "playerOut": "盖伊·姆本扎",
-      "description": "辽宁铁人迪力木拉提·毛拉尼牙孜替换盖伊·姆本扎上场"
+      "playerIn": "迪力穆拉提·毛拉尼牙孜",
+      "playerOut": "居伊·姆本扎",
+      "description": "辽宁铁人迪力穆拉提·毛拉尼牙孜替换居伊·姆本扎上场"
     },
     {
-      "minute": 93,
+      "minute": 90,
       "minute_extra": 3,
       "type": "substitution",
       "team": "home",
       "playerIn": "田玉达",
-      "playerOut": "安格·塞缪尔",
-      "description": "辽宁铁人田玉达替换安格·塞缪尔上场"
+      "playerOut": "安以恩",
+      "description": "辽宁铁人田玉达替换安以恩上场"
     }
   ],
   "statistics": [
@@ -617,20 +719,35 @@
       "name": "红牌",
       "home": 1,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.59,
+      "away": 2.17
+    },
+    {
+      "name": "绝佳机会",
+      "home": 4,
+      "away": 3
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 12,
+      "away": 30
     }
   ],
-  "summary": "2026赛季中超第15轮，辽宁铁人在主场3-2战胜上海海港。杰弗尼奥梅开二度，盖伊·姆本扎打入制胜球，虽然杰弗尼奥在比赛末段被红牌罚下，但辽宁铁人成功守住胜果。",
+  "summary": "2026赛季中超第15轮，辽宁铁人在主场3-2战胜上海海港。热菲尼奥梅开二度，居伊·姆本扎打入制胜球，虽然热菲尼奥在比赛末段被红牌罚下，但辽宁铁人成功守住胜果。",
   "keyFactors": [
     "辽宁铁人控球率41%处于劣势但进攻效率更高",
     "辽宁铁人9次射门4次射正打入3球，上海海港12次射门4次射正打入2球",
-    "杰弗尼奥贡献2球1助攻但被红牌罚下",
+    "热菲尼奥贡献2球1助攻但被红牌罚下",
     "上海海港角球12-1占据绝对优势但未能转化为进球",
     "辽宁铁人门将张岩完成2次扑救，成功率50%"
   ],
   "highlights": [
     {
       "minute": 9,
-      "description": "辽宁铁人杰弗尼奥首开纪录",
+      "description": "辽宁铁人热菲尼奥首开纪录",
       "type": "goal",
       "team": "home"
     },
@@ -642,7 +759,7 @@
     },
     {
       "minute": 70,
-      "description": "辽宁铁人盖伊·姆本扎再次领先",
+      "description": "辽宁铁人居伊·姆本扎再次领先",
       "type": "goal",
       "team": "home"
     },
@@ -654,13 +771,13 @@
     },
     {
       "minute": 85,
-      "description": "辽宁铁人杰弗尼奥打入制胜球",
+      "description": "辽宁铁人热菲尼奥打入制胜球",
       "type": "goal",
       "team": "home"
     },
     {
       "minute": 86,
-      "description": "辽宁铁人杰弗尼奥被红牌罚下",
+      "description": "辽宁铁人热菲尼奥被红牌罚下",
       "type": "red_card",
       "team": "home"
     }

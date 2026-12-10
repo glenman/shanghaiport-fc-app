@@ -18,7 +18,7 @@
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "20℃",
     "kickoffTime": "20:00",
@@ -298,7 +298,7 @@
       "name": "武汉三镇",
       "formation": "5-4-1",
       "manager": "本杰明·莫拉",
-      "captain": "何冠",
+      "captain": "贺惯",
       "players": [
         {
           "number": 31,
@@ -314,7 +314,7 @@
         },
         {
           "number": 2,
-          "name": "何冠",
+          "name": "贺惯",
           "position": "后卫",
           "nationality": "中国",
           "age": "33-090",
@@ -338,7 +338,7 @@
         },
         {
           "number": 7,
-          "name": "古斯塔沃·索尔",
+          "name": "古斯塔沃·绍尔",
           "position": "中场",
           "nationality": "巴西",
           "age": "32-360",
@@ -398,7 +398,7 @@
         },
         {
           "number": 21,
-          "name": "熊继正",
+          "name": "熊继政",
           "position": "后卫",
           "nationality": "中国",
           "age": "20-344",
@@ -422,7 +422,7 @@
         },
         {
           "number": 37,
-          "name": "康王",
+          "name": "王康",
           "position": "后卫",
           "nationality": "中国",
           "age": "19-355",
@@ -450,21 +450,21 @@
         },
         {
           "number": 8,
-          "name": "王金仙",
+          "name": "王毅",
           "position": "中场",
           "nationality": "中国",
           "age": "未知"
         },
         {
           "number": 9,
-          "name": "郑浩谦",
+          "name": "郑浩乾",
           "position": "前锋",
           "nationality": "中国",
           "age": "未知"
         },
         {
           "number": 14,
-          "name": "夏晓西",
+          "name": "夏晓曦",
           "position": "前锋",
           "nationality": "中国",
           "age": "21-107",
@@ -481,57 +481,63 @@
         },
         {
           "number": 17,
-          "name": "哈利特·阿布杜格内",
+          "name": "哈力提·阿不都艾尼",
           "position": "中场",
           "nationality": "中国",
           "age": "未知"
         },
         {
           "number": 19,
-          "name": "刘一鸣",
+          "name": "刘奕鸣",
           "position": "后卫",
           "nationality": "中国",
           "age": "未知"
         },
         {
           "number": 24,
-          "name": "蒋立伦",
+          "name": "姜利勋",
           "position": "前锋",
           "nationality": "中国",
           "age": "19-250",
           "substitutedAt": 69,
-          "substitutedFor": "古斯塔沃·索尔",
+          "substitutedFor": "古斯塔沃·绍尔",
           "yellowCards": 0
         },
         {
           "number": 28,
-          "name": "王义丹尼",
+          "name": "王毅",
           "position": "后卫",
           "nationality": "中国",
           "age": "28-010",
           "substitutedAt": 69,
-          "substitutedFor": "熊继正",
+          "substitutedFor": "熊继政",
           "yellowCards": 0
         },
         {
           "number": 34,
-          "name": "阮景伟",
+          "name": "阮景威",
           "position": "后卫",
           "nationality": "中国",
           "age": "21-052",
           "substitutedAt": 76,
-          "substitutedFor": "康王",
+          "substitutedFor": "王康",
           "yellowCards": 0
         },
         {
           "number": 35,
-          "name": "余天乐",
+          "name": "余田乐",
           "position": "后卫",
           "nationality": "中国",
           "age": "20-179",
           "substitutedAt": 69,
-          "substitutedFor": "何冠",
+          "substitutedFor": "贺惯",
           "yellowCards": 0
+        },
+        {
+          "number": 8,
+          "name": "汪晋贤",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     }
@@ -559,9 +565,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "夏晓西",
+      "playerIn": "夏晓曦",
       "playerOut": "基利安·贝维斯",
-      "description": "武汉三镇夏晓西替换基利安·贝维斯上场"
+      "description": "武汉三镇夏晓曦替换基利安·贝维斯上场"
     },
     {
       "minute": 46,
@@ -578,8 +584,8 @@
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "away",
-      "player": "熊继正",
-      "description": "武汉三镇熊继正获得黄牌"
+      "player": "熊继政",
+      "description": "武汉三镇熊继政获得黄牌"
     },
     {
       "minute": 58,
@@ -614,36 +620,36 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "蒋立伦",
-      "playerOut": "古斯塔沃·索尔",
-      "description": "武汉三镇蒋立伦替换古斯塔沃·索尔上场"
+      "playerIn": "姜利勋",
+      "playerOut": "古斯塔沃·绍尔",
+      "description": "武汉三镇姜利勋替换古斯塔沃·绍尔上场"
     },
     {
       "minute": 69,
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "王义丹尼",
-      "playerOut": "熊继正",
-      "description": "武汉三镇王义丹尼替换熊继正上场"
+      "playerIn": "王毅",
+      "playerOut": "熊继政",
+      "description": "武汉三镇王毅替换熊继政上场"
     },
     {
       "minute": 69,
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "余天乐",
-      "playerOut": "何冠",
-      "description": "武汉三镇余天乐替换何冠上场"
+      "playerIn": "余田乐",
+      "playerOut": "贺惯",
+      "description": "武汉三镇余田乐替换贺惯上场"
     },
     {
       "minute": 76,
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "阮景伟",
-      "playerOut": "康王",
-      "description": "武汉三镇阮景伟替换康王上场"
+      "playerIn": "阮景威",
+      "playerOut": "王康",
+      "description": "武汉三镇阮景威替换王康上场"
     },
     {
       "minute": 76,
@@ -768,6 +774,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.37,
+      "away": 0.41
+    },
+    {
+      "name": "绝佳机会",
+      "home": 6,
+      "away": 1
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 17,
+      "away": 11
     }
   ],
   "keyMetrics": {
@@ -810,13 +831,13 @@
       {
         "name": "刘祝润",
         "team": "home",
-        "rating": 8.0,
+        "rating": 8,
         "summary": "1球1助攻，攻防兼备"
       },
       {
         "name": "颜骏凌",
         "team": "home",
-        "rating": 8.0,
+        "rating": 8,
         "summary": "3次扑救，成功率100%，零封对手"
       },
       {
@@ -828,7 +849,7 @@
       {
         "name": "阿德里亚诺",
         "team": "away",
-        "rating": 7.0,
+        "rating": 7,
         "summary": "3次射门2次射正，进攻端表现活跃"
       }
     ]
@@ -904,10 +925,10 @@
     {
       "minute": 56,
       "minute_extra": 0,
-      "description": "武汉三镇熊继正犯规获得黄牌",
+      "description": "武汉三镇熊继政犯规获得黄牌",
       "type": "yellow_card",
       "team": "away",
-      "player": "熊继正"
+      "player": "熊继政"
     }
   ],
   "matchAnalysis": {

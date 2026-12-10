@@ -12,7 +12,7 @@
     "status": "已结束",
     "attendance": "22863",
     "referee": "唐顺齐",
-    "weather": "未知",
+    "weather": "多云 6°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 1,
     "season": "2026"
@@ -394,7 +394,7 @@
         },
         {
           "number": 21,
-          "name": "柯超",
+          "name": "何超",
           "position": "前卫",
           "nationality": "中国",
           "age": "30-322",
@@ -442,7 +442,9 @@
           "name": "周缘德",
           "position": "后卫",
           "nationality": "中国",
-          "age": "未知"
+          "age": "未知",
+          "substitutedAt": 90,
+          "substitutedFor": "纳萨里奥"
         },
         {
           "number": 5,
@@ -462,12 +464,12 @@
         },
         {
           "number": 13,
-          "name": "阿卜杜外力·阿不都拉木",
+          "name": "阿卜杜肉苏力·阿不都拉木",
           "position": "前卫",
           "nationality": "中国",
           "age": "24-362",
           "substitutedAt": 90,
-          "substitutedFor": "柯超"
+          "substitutedFor": "何超"
         },
         {
           "number": 15,
@@ -480,14 +482,14 @@
         },
         {
           "number": 16,
-          "name": "杨闯",
+          "name": "杨阔",
           "position": "后卫",
           "nationality": "中国",
           "age": "未知"
         },
         {
           "number": 19,
-          "name": "徐皓峰",
+          "name": "徐浩峰",
           "position": "后卫",
           "nationality": "中国",
           "age": "未知"
@@ -721,9 +723,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "阿卜杜外力·阿不都拉木",
-      "playerOut": "柯超",
-      "description": "河南队阿卜杜外力·阿不都拉木替换柯超上场"
+      "playerIn": "阿卜杜肉苏力·阿不都拉木",
+      "playerOut": "何超",
+      "description": "河南队阿卜杜肉苏力·阿不都拉木替换何超上场"
     },
     {
       "minute": 90,
@@ -833,6 +835,21 @@
       "name": "黄牌",
       "home": "1",
       "away": "1"
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 2.05,
+      "away": 1.4
+    },
+    {
+      "name": "绝佳机会",
+      "home": 3,
+      "away": 3
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 43,
+      "away": 19
     }
   ],
   "keyMetrics": {

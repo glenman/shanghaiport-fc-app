@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "30157",
     "referee": "艾堃",
-    "weather": "未知",
+    "weather": "多云 28.3°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 23,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "54000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -77,7 +77,7 @@
         },
         {
           "number": 7,
-          "name": "古斯塔沃·萨乌尔",
+          "name": "古斯塔沃·绍尔",
           "position": "前锋",
           "nationality": "巴西",
           "age": "33-106",
@@ -149,7 +149,7 @@
         },
         {
           "number": 29,
-          "name": "洪德·加迪斯",
+          "name": "卡迪斯",
           "position": "前锋",
           "nationality": "委内瑞拉",
           "age": "31-016",
@@ -161,10 +161,10 @@
         },
         {
           "number": 50,
-          "name": "莱昂纳多",
-          "position": "右前卫",
-          "nationality": "法国",
-          "age": "30-122",
+          "name": "洛泰",
+          "position": "前锋",
+          "nationality": "中国",
+          "age": "未知",
           "minutes": 90,
           "goals": 1,
           "assists": 0,
@@ -198,7 +198,7 @@
           "nationality": "中国",
           "age": "31-204",
           "substitutedAt": 75,
-          "substitutedFor": "古斯塔沃·萨乌尔"
+          "substitutedFor": "古斯塔沃·绍尔"
         },
         {
           "number": 8,
@@ -208,6 +208,54 @@
           "age": "30-214",
           "substitutedAt": 88,
           "substitutedFor": "徐浩峰"
+        },
+        {
+          "number": 31,
+          "name": "郭嘉宇",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 12,
+          "name": "廖承坚",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 5,
+          "name": "李申圆",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 33,
+          "name": "刘彬彬",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 19,
+          "name": "刘奕鸣",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 16,
+          "name": "闵紫曦",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 9,
+          "name": "郑浩乾",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 13,
+          "name": "郑凯木",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     },
@@ -395,6 +443,48 @@
           "age": "37-097",
           "substitutedAt": 84,
           "substitutedFor": "莱昂纳多"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 47,
+          "name": "蒯纪闻",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 49,
+          "name": "李新翔",
+          "position": "前锋",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 19,
+          "name": "王振澳",
+          "position": "后卫",
+          "nationality": "中国"
         }
       ]
     }
@@ -412,9 +502,9 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "home",
-      "player": "洪德·加迪斯",
+      "player": "卡迪斯",
       "player2": "基利安·比维斯",
-      "description": "武汉三镇1-0领先，洪德·加迪斯破门，基利安·比维斯助攻"
+      "description": "武汉三镇1-0领先，卡迪斯破门，基利安·比维斯助攻"
     },
     {
       "minute": 12,
@@ -541,7 +631,7 @@
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "home",
-      "player": "安托万·莱奥泰",
+      "player": "洛泰",
       "description": "武汉三镇安托万·莱昂纳多泰获得黄牌"
     },
     {
@@ -549,7 +639,7 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "home",
-      "player": "安托万·莱奥泰",
+      "player": "洛泰",
       "player2": "龙威",
       "description": "武汉三镇2-3扳回一城，安托万·莱昂纳多泰破门，龙威助攻"
     },
@@ -559,8 +649,8 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "龙威",
-      "playerOut": "古斯塔沃·萨乌尔",
-      "description": "武汉三镇龙威替换古斯塔沃·萨乌尔上场"
+      "playerOut": "古斯塔沃·绍尔",
+      "description": "武汉三镇龙威替换古斯塔沃·绍尔上场"
     },
     {
       "minute": 84,
@@ -616,9 +706,24 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.25,
+      "away": 1.76
+    },
+    {
+      "name": "绝佳机会",
+      "home": 2,
+      "away": 5
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 19,
+      "away": 22
     }
   ],
-  "summary": "2026赛季中超第23轮，武汉三镇主场2-3不敌上海海港。比赛开局仅3分钟，主队武汉三镇由洪德·加迪斯接基利安·比维斯助攻闪击破门，1-0领先结束上半场。进入下半场风云突变，第50分钟魏震接维塔尔助攻为上海海港扳平比分。随后，客队外援普林斯·奥本·安佩姆在第55分钟和第59分钟连入两球完成梅开二度，帮助上海海港3-1反超比分。第75分钟，武汉三镇由安托万·莱奥泰接替补出场的龙威助攻扳回一球，但最终未能扭转败局，上海海港客场全取三分。",
+  "summary": "2026赛季中超第23轮，武汉三镇主场2-3不敌上海海港。比赛开局仅3分钟，主队武汉三镇由卡迪斯接基利安·比维斯助攻闪击破门，1-0领先结束上半场。进入下半场风云突变，第50分钟魏震接维塔尔助攻为上海海港扳平比分。随后，客队外援普林斯·奥本·安佩姆在第55分钟和第59分钟连入两球完成梅开二度，帮助上海海港3-1反超比分。第75分钟，武汉三镇由洛泰接替补出场的龙威助攻扳回一球，但最终未能扭转败局，上海海港客场全取三分。",
   "keyFactors": [
     "上海海港在下半场进攻端大爆发，在短短10分钟内连入三球，成功扭转了上半场落后的局面",
     "客队外援普林斯·奥本·安佩姆状态极佳，短时间内完成梅开二度，是球队获胜的关键",
@@ -628,10 +733,10 @@
   "highlights": [
     {
       "minute": 3,
-      "description": "基利安·比维斯送出助攻，洪德·加迪斯破门得分，武汉三镇1-0取得梦幻开局",
+      "description": "基利安·比维斯送出助攻，卡迪斯破门得分，武汉三镇1-0取得梦幻开局",
       "type": "goal",
       "team": "home",
-      "player": "洪德·加迪斯",
+      "player": "卡迪斯",
       "assist": "基利安·比维斯"
     },
     {
@@ -663,7 +768,7 @@
       "description": "龙威助攻安托万·莱昂纳多泰破门，武汉三镇将比分追近至2-3",
       "type": "goal",
       "team": "home",
-      "player": "安托万·莱奥泰",
+      "player": "洛泰",
       "assist": "龙威"
     }
   ]

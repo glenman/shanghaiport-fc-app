@@ -12,7 +12,7 @@
     "status": "已结束",
     "attendance": "32157",
     "referee": "麦麦提江",
-    "weather": "",
+    "weather": "阴 18°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 29,
     "season": "2026"
@@ -130,7 +130,7 @@
         },
         {
           "number": 8,
-          "name": "扎达斯",
+          "name": "哈达斯",
           "position": "中场",
           "nationality": "",
           "minutes": 90,
@@ -141,7 +141,7 @@
         },
         {
           "number": 9,
-          "name": "奎利斯",
+          "name": "基莱斯",
           "position": "前锋",
           "nationality": "",
           "minutes": 90,
@@ -152,7 +152,7 @@
         },
         {
           "number": 7,
-          "name": "格鲁吉·舍蒂内",
+          "name": "吉列尔梅·谢蒂内",
           "position": "前锋",
           "nationality": "",
           "minutes": 80,
@@ -165,7 +165,7 @@
       "substitutes": [
         {
           "number": 20,
-          "name": "吉圣攀",
+          "name": "季胜攀",
           "position": "中场",
           "nationality": "中国",
           "substitutedAt": 61,
@@ -193,11 +193,11 @@
           "position": "中场",
           "nationality": "中国",
           "substitutedAt": 80,
-          "substitutedFor": "格鲁吉·舍蒂内"
+          "substitutedFor": "吉列尔梅·谢蒂内"
         },
         {
           "number": 19,
-          "name": "刘俊",
+          "name": "刘俊贤",
           "position": "中场",
           "nationality": "中国",
           "substitutedAt": 80,
@@ -211,7 +211,7 @@
         },
         {
           "number": 38,
-          "name": "李思",
+          "name": "李帅琪",
           "position": "后卫",
           "nationality": "中国"
         },
@@ -524,9 +524,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "吉圣攀",
+      "playerIn": "季胜攀",
       "playerOut": "黄嘉辉",
-      "description": "天津津门虎吉圣攀替换黄嘉辉上场"
+      "description": "天津津门虎季胜攀替换黄嘉辉上场"
     },
     {
       "minute": 61,
@@ -585,8 +585,8 @@
       "type": "goal",
       "team": "home",
       "player": "孙铭谦",
-      "player2": "奎利斯",
-      "description": "天津津门虎孙铭谦进球，奎利斯助攻，天津津门虎扳回一城1-2"
+      "player2": "基莱斯",
+      "description": "天津津门虎孙铭谦进球，基莱斯助攻，天津津门虎扳回一城1-2"
     },
     {
       "minute": 74,
@@ -612,17 +612,17 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "王秋明",
-      "playerOut": "格鲁吉·舍蒂内",
-      "description": "天津津门虎王秋明替换格鲁吉·舍蒂内上场"
+      "playerOut": "吉列尔梅·谢蒂内",
+      "description": "天津津门虎王秋明替换吉列尔梅·谢蒂内上场"
     },
     {
       "minute": 80,
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "刘俊",
+      "playerIn": "刘俊贤",
       "playerOut": "萨尔瓦多",
-      "description": "天津津门虎刘俊替换萨尔瓦多上场"
+      "description": "天津津门虎刘俊贤替换萨尔瓦多上场"
     },
     {
       "minute": 87,
@@ -687,6 +687,21 @@
       "name": "红牌",
       "home": "0",
       "away": "1"
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 0.94,
+      "away": 1.77
+    },
+    {
+      "name": "绝佳机会",
+      "home": 1,
+      "away": 4
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 21,
+      "away": 24
     }
   ],
   "summary": "2026赛季中超联赛第29轮，天津津门虎主场对阵上海海港。上半场补时阶段安佩姆为海港打破僵局；下半场莱昂纳多点射扩大比分，随后岳鑫染红下场。孙铭谦为主队扳回一球，但终场前莱昂纳多再进一球锁定胜局。最终上海海港客场3-1击败天津津门虎。",

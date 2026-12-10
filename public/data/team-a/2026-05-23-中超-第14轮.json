@@ -18,7 +18,7 @@
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:00",
@@ -217,6 +217,48 @@
           "age": "30-194",
           "substitutedAt": 95,
           "substitutedFor": "刘祝润"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 56,
+          "name": "姜宇斐",
+          "position": "后卫",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 54,
+          "name": "王东承",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 19,
+          "name": "王振澳",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 55,
+          "name": "张宇航",
+          "position": "门将",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 5,
+          "name": "张琳芃",
+          "position": "后卫",
+          "nationality": "中国"
         }
       ]
     },
@@ -288,7 +330,7 @@
         },
         {
           "number": 8,
-          "name": "沙达斯",
+          "name": "哈达斯",
           "position": "中场",
           "nationality": "葡萄牙",
           "age": "28-172",
@@ -300,7 +342,7 @@
         },
         {
           "number": 9,
-          "name": "阿尔贝托·奎莱斯",
+          "name": "基莱斯",
           "position": "中场",
           "nationality": "西班牙",
           "age": "31-026",
@@ -395,6 +437,54 @@
           "age": "22-241",
           "substitutedAt": 92,
           "substitutedFor": "豪梅·格劳"
+        },
+        {
+          "number": 39,
+          "name": "蔡承峻",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "郭皓",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "李帅琪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 19,
+          "name": "刘俊贤",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 22,
+          "name": "李永佳",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 21,
+          "name": "齐雨熙",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 3,
+          "name": "王政豪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 11,
+          "name": "谢维军",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     }
@@ -466,8 +556,9 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "away",
-      "player": "沙达斯",
-      "description": "天津津门虎1-1扳平，沙达斯点球破门"
+      "player": "哈达斯",
+      "description": "天津津门虎1-1扳平，哈达斯点球破门",
+      "goal_type": "penalty"
     },
     {
       "minute": 85,
@@ -487,7 +578,7 @@
       "description": "天津津门虎豪梅·格劳获得黄牌"
     },
     {
-      "minute": 92,
+      "minute": 90,
       "minute_extra": 2,
       "type": "substitution",
       "team": "away",
@@ -496,7 +587,7 @@
       "description": "天津津门虎季胜攀替换吉列尔梅·谢蒂内上场"
     },
     {
-      "minute": 92,
+      "minute": 90,
       "minute_extra": 2,
       "type": "substitution",
       "team": "away",
@@ -505,7 +596,7 @@
       "description": "天津津门虎陈哲宣替换豪梅·格劳上场"
     },
     {
-      "minute": 95,
+      "minute": 90,
       "minute_extra": 5,
       "type": "substitution",
       "team": "home",
@@ -549,9 +640,24 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.05,
+      "away": 1.56
+    },
+    {
+      "name": "绝佳机会",
+      "home": 2,
+      "away": 3
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 28,
+      "away": 13
     }
   ],
-  "summary": "2026赛季中超第14轮，上海海港在主场1-1战平天津津门虎。上海海港凭借莱昂纳多在第52分钟的进球取得领先，但天津津门虎在第77分钟由沙达斯点球扳平比分。",
+  "summary": "2026赛季中超第14轮，上海海港在主场1-1战平天津津门虎。上海海港凭借莱昂纳多在第52分钟的进球取得领先，但天津津门虎在第77分钟由哈达斯点球扳平比分。",
   "keyFactors": [
     "上海海港控球率57%占据优势但未能扩大比分",
     "上海海港射门12次5次射正，天津津门虎11次射门3次射正",
@@ -568,7 +674,7 @@
     },
     {
       "minute": 77,
-      "description": "天津津门虎沙达斯点球扳平",
+      "description": "天津津门虎哈达斯点球扳平",
       "type": "goal",
       "team": "away"
     }

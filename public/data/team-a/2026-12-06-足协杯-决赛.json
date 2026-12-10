@@ -286,7 +286,7 @@
           "minutes": 73,
           "goals": 0,
           "assists": 0,
-          "yellowCards": 2,
+          "yellowCards": 1,
           "redCards": 0
         },
         {
@@ -423,13 +423,17 @@
           "number": 30,
           "name": "侯永永",
           "position": "未知",
-          "nationality": "中国"
+          "nationality": "中国",
+          "substitutedAt": 67,
+          "substitutedFor": "杨梓豪"
         },
         {
           "number": 7,
           "name": "叶楚贵",
           "position": "未知",
-          "nationality": "中国"
+          "nationality": "中国",
+          "substitutedAt": 73,
+          "substitutedFor": "徐新"
         },
         {
           "number": 19,
@@ -494,14 +498,6 @@
       "player": "维塔尔",
       "player2": null,
       "description": "上海海港维塔尔破门得分"
-    },
-    {
-      "minute": 29,
-      "minute_extra": 0,
-      "type": "yellow_card",
-      "team": "away",
-      "player": "徐新",
-      "description": "云南玉昆徐新非体育行为"
     },
     {
       "minute": 31,

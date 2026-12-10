@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "25381",
     "referee": "牟宇晨",
-    "weather": "未知",
+    "weather": "晴 28°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 21,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -217,6 +217,48 @@
           "age": "20-154",
           "substitutedAt": 82,
           "substitutedFor": "奥斯卡·梅伦多"
+        },
+        {
+          "number": 3,
+          "name": "蒋光太",
+          "position": "后卫",
+          "nationality": "中国(入籍)"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 26,
+          "name": "刘若钒",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 37,
+          "name": "张俊杰",
+          "position": "未知",
+          "nationality": "未知"
         }
       ]
     },
@@ -389,7 +431,7 @@
         },
         {
           "number": 17,
-          "name": "拉斐尔·梅尔基斯",
+          "name": "李小恒",
           "position": "后卫",
           "nationality": "中国香港",
           "age": "24-108",
@@ -404,6 +446,48 @@
           "age": "26-152",
           "substitutedAt": 78,
           "substitutedFor": "吉列尔梅·马德鲁加"
+        },
+        {
+          "number": 33,
+          "name": "高准翼",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 36,
+          "name": "刘骐玮",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 41,
+          "name": "路俊伟",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "依木兰·买买提",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 42,
+          "name": "彭逸翔",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 32,
+          "name": "孙启航",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 34,
+          "name": "尹嘉熙",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     }
@@ -524,9 +608,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "拉斐尔·梅尔基斯",
+      "playerIn": "李小恒",
       "playerOut": "瓦列里·卡扎伊什维利",
-      "description": "山东泰山拉斐尔·梅尔基斯替换瓦列里·卡扎伊什维利上场"
+      "description": "山东泰山李小恒替换瓦列里·卡扎伊什维利上场"
     },
     {
       "minute": 78,
@@ -607,6 +691,21 @@
       "name": "红牌",
       "home": 0,
       "away": 1
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 2.75,
+      "away": 0.35
+    },
+    {
+      "name": "绝佳机会",
+      "home": 5,
+      "away": 1
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 36,
+      "away": 10
     }
   ],
   "summary": "2026赛季中超第21轮，上海海港主场0-1不敌山东泰山。比赛开场仅5分钟，买乌郎·米吉提助攻泽卡破门，山东泰山取得梦幻开局。下半场第64分钟，山东泰山黄政宇领到第二张黄牌被红牌罚下。少打一人的山东泰山坚守阵地，第78分钟海港获得点球，但维塔尔主罚的点球被山东泰山门将于金永神勇扑出。最终，高光狂扑7次的于金永帮助山东泰山在客场1-0战胜上海海港。",

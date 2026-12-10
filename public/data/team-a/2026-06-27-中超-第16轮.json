@@ -18,7 +18,7 @@
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "29860",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -53,7 +53,7 @@
         },
         {
           "number": 3,
-          "name": "奥利弗·格比格",
+          "name": "周缘德",
           "position": "中后卫",
           "nationality": "中国香港",
           "age": "27-197",
@@ -65,7 +65,7 @@
         },
         {
           "number": 4,
-          "name": "叶力江·什纳尔",
+          "name": "叶力江·什那尔",
           "position": "右后卫",
           "nationality": "中国",
           "age": "27-021",
@@ -175,7 +175,7 @@
       "substitutes": [
         {
           "number": 39,
-          "name": "奥斯曼·艾克拜尔",
+          "name": "艾克拜尔·吾斯曼",
           "position": "中场",
           "nationality": "中国",
           "age": "20-238",
@@ -193,7 +193,7 @@
         },
         {
           "number": 15,
-          "name": "阿不都拉·哈利克",
+          "name": "阿布拉汗·哈力克",
           "position": "中场",
           "nationality": "中国",
           "age": "25-062",
@@ -217,6 +217,42 @@
           "age": "29-115",
           "substitutedAt": 90,
           "substitutedFor": "王上源"
+        },
+        {
+          "number": 13,
+          "name": "阿卜杜肉苏力·阿不都拉木",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "杜长杰",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 5,
+          "name": "刘家辉",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 11,
+          "name": "乃比江·莫合买提",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 33,
+          "name": "史成龙",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 16,
+          "name": "杨阔",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     },
@@ -404,6 +440,48 @@
           "age": "30-229",
           "substitutedAt": 88,
           "substitutedFor": "李帅"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 26,
+          "name": "刘若钒",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 54,
+          "name": "王东承",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
         }
       ]
     }
@@ -463,9 +541,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "奥斯曼·艾克拜尔",
+      "playerIn": "艾克拜尔·吾斯曼",
       "playerOut": "杨意林",
-      "description": "河南奥斯曼·艾克拜尔替换杨意林上场"
+      "description": "河南艾克拜尔·吾斯曼替换杨意林上场"
     },
     {
       "minute": 46,
@@ -525,9 +603,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "阿不都拉·哈利克",
+      "playerIn": "阿布拉汗·哈力克",
       "playerOut": "何超",
-      "description": "河南阿不都拉·哈利克替换何超上场"
+      "description": "河南阿布拉汗·哈力克替换何超上场"
     },
     {
       "minute": 79,
@@ -601,6 +679,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 0.8,
+      "away": 1.09
+    },
+    {
+      "name": "绝佳机会",
+      "home": 1,
+      "away": 2
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 15,
+      "away": 17
     }
   ],
   "summary": "2026赛季中超第16轮，河南在主场1-2不敌上海海港。河南队开场7分钟由布鲁诺·纳扎里奥首开纪录，但上海海港凭借李新翔和科乔·阿齐安贝的进球逆转取胜。",

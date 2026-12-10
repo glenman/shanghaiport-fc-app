@@ -223,7 +223,7 @@
         },
         {
           "number": 17,
-          "name": "拉斐尔·梅基耶斯",
+          "name": "李小恒",
           "position": "后卫",
           "nationality": "中国香港",
           "age": "24-002",
@@ -740,9 +740,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "拉斐尔·梅基耶斯",
+      "playerIn": "李小恒",
       "playerOut": "黄政宇",
-      "description": "山东泰山拉斐尔·梅基耶斯替换黄政宇上场"
+      "description": "山东泰山李小恒替换黄政宇上场"
     },
     {
       "minute": 72,
@@ -768,7 +768,7 @@
       "type": "substitution",
       "team": "away",
       "playerIn": "武磊",
-      "playerOut": "让克劳德",
+      "playerOut": "安永佳",
       "description": "上海海港武磊替换安永佳上场"
     },
     {
@@ -899,6 +899,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.13,
+      "away": 0.73
+    },
+    {
+      "name": "绝佳机会",
+      "home": 2,
+      "away": 1
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 33,
+      "away": 13
     }
   ],
   "keyMetrics": {

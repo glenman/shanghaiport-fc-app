@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "20132",
     "referee": "金京元",
-    "weather": "未知",
+    "weather": "阴有雨/局部有雷暴 23°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 19,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "30300",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "20:00",
@@ -149,7 +149,7 @@
         },
         {
           "number": 30,
-          "name": "约翰·侯·永永",
+          "name": "侯永永",
           "position": "攻击型中场",
           "nationality": "挪威",
           "age": "28-185",
@@ -175,7 +175,7 @@
       "substitutes": [
         {
           "number": 39,
-          "name": "布尼亚明·阿卜杜外力",
+          "name": "布尼亚明·阿不都沙拉木",
           "position": "前锋",
           "nationality": "中国",
           "age": "18-099",
@@ -189,7 +189,7 @@
           "nationality": "中国",
           "age": "31-312",
           "substitutedAt": 72,
-          "substitutedFor": "约翰·侯·永永"
+          "substitutedFor": "侯永永"
         },
         {
           "number": 8,
@@ -202,7 +202,7 @@
         },
         {
           "number": 26,
-          "name": "张晨亮",
+          "name": "张宸梁",
           "position": "后卫",
           "nationality": "中国",
           "age": "28-021",
@@ -217,6 +217,48 @@
           "age": "25-025",
           "substitutedAt": 90,
           "substitutedFor": "亚历山德鲁·约尼察"
+        },
+        {
+          "number": 36,
+          "name": "费尔南多",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 27,
+          "name": "韩子龙",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 2,
+          "name": "胡睿宝",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "荣家辉",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 17,
+          "name": "孙学龙",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "王智峰",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 24,
+          "name": "余鉴贤",
+          "position": "门将",
+          "nationality": "中国"
         }
       ]
     },
@@ -404,6 +446,48 @@
           "age": "26-341",
           "substitutedAt": 81,
           "substitutedFor": "岳鑫"
+        },
+        {
+          "number": 31,
+          "name": "鲍世蒙",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 54,
+          "name": "王东承",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 55,
+          "name": "张宇航",
+          "position": "门将",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 37,
+          "name": "张俊杰",
+          "position": "未知",
+          "nationality": "未知"
         }
       ]
     }
@@ -443,21 +527,13 @@
       "description": "上海海港2-0领先，岳鑫进球，莱昂纳多助攻"
     },
     {
-      "minute": 40,
-      "minute_extra": 0,
-      "type": "yellow_card",
-      "team": "home",
-      "player": "荣家徽",
-      "description": "云南玉昆荣家徽在替补席或场边获得黄牌"
-    },
-    {
       "minute": 46,
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "布尼亚明·阿卜杜外力",
+      "playerIn": "布尼亚明·阿不都沙拉木",
       "playerOut": "黄紫昌",
-      "description": "云南玉昆布尼亚明·阿卜杜外力替换黄紫昌上场"
+      "description": "云南玉昆布尼亚明·阿不都沙拉木替换黄紫昌上场"
     },
     {
       "minute": 49,
@@ -473,9 +549,9 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "home",
-      "player": "布尼亚明·阿卜杜外力",
+      "player": "布尼亚明·阿不都沙拉木",
       "player2": "亚历山德鲁·约尼察",
-      "description": "云南玉昆顽强扳平2-2，布尼亚明·阿卜杜外力进球，亚历山德鲁·约尼察助攻"
+      "description": "云南玉昆顽强扳平2-2，布尼亚明·阿不都沙拉木进球，亚历山德鲁·约尼察助攻"
     },
     {
       "minute": 60,
@@ -501,8 +577,8 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "叶楚贵",
-      "playerOut": "约翰·侯·永永",
-      "description": "云南玉昆叶楚贵替换约翰·侯·永永上场"
+      "playerOut": "侯永永",
+      "description": "云南玉昆叶楚贵替换侯永永上场"
     },
     {
       "minute": 77,
@@ -545,9 +621,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "张晨亮",
+      "playerIn": "张宸梁",
       "playerOut": "克莱伯",
-      "description": "云南玉昆张晨亮替换克莱伯上场"
+      "description": "云南玉昆张宸梁替换克莱伯上场"
     },
     {
       "minute": 90,
@@ -602,6 +678,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 2.44,
+      "away": 0.74
+    },
+    {
+      "name": "绝佳机会",
+      "home": 5,
+      "away": 0
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 27,
+      "away": 24
     }
   ],
   "summary": "2026赛季中超第19轮，云南玉昆主场2-2顽强逼平上海海港。上半场上海海港凭借魏震和岳鑫的进球取得两球领先；下半场云南玉昆展开绝地反击，由奥斯卡·马里图和替补登场的18岁小将布尼亚明在4分钟内连追两球，最终双方握手言和。",

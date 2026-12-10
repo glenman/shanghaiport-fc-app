@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "18416",
     "referee": "陶然",
-    "weather": "未知",
+    "weather": "阴 29°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 25,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "44050",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "20:00",
@@ -53,7 +53,7 @@
         },
         {
           "number": 2,
-          "name": "田玉达",
+          "name": "田逸梵",
           "position": "右前卫",
           "nationality": "中国",
           "age": "25-208",
@@ -113,7 +113,7 @@
         },
         {
           "number": 11,
-          "name": "阿尔比恩·阿德米",
+          "name": "阿尔比恩·阿代米",
           "position": "左前卫",
           "nationality": "阿尔巴尼亚",
           "age": "27-190",
@@ -149,7 +149,7 @@
         },
         {
           "number": 20,
-          "name": "申智健",
+          "name": "玄智健",
           "position": "左后卫",
           "nationality": "中国",
           "age": "20-304",
@@ -198,16 +198,16 @@
           "nationality": "中国",
           "age": "28-217",
           "substitutedAt": 64,
-          "substitutedFor": "田玉达"
+          "substitutedFor": "田逸梵"
         },
         {
           "number": 39,
-          "name": "于蒙辉",
+          "name": "余梦辉",
           "position": "中场",
           "nationality": "中国",
           "age": "21-008",
           "substitutedAt": 77,
-          "substitutedFor": "阿尔比恩·阿德米"
+          "substitutedFor": "阿尔比恩·阿代米"
         },
         {
           "number": 23,
@@ -217,6 +217,36 @@
           "age": "31-095",
           "substitutedAt": 77,
           "substitutedFor": "于睿"
+        },
+        {
+          "number": 1,
+          "name": "季家葆",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 56,
+          "name": "王昱衡",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 35,
+          "name": "魏黾哲",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 49,
+          "name": "张皓楠",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 25,
+          "name": "赵剑非",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     },
@@ -404,6 +434,48 @@
           "age": "28-197",
           "substitutedAt": 80,
           "substitutedFor": "李新翔"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 33,
+          "name": "刘祝润",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
         }
       ]
     }
@@ -483,8 +555,8 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "李龙",
-      "playerOut": "田玉达",
-      "description": "深圳新鹏城李龙替换田玉达上场"
+      "playerOut": "田逸梵",
+      "description": "深圳新鹏城李龙替换田逸梵上场"
     },
     {
       "minute": 73,
@@ -500,9 +572,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "于蒙辉",
-      "playerOut": "阿尔比恩·阿德米",
-      "description": "深圳新鹏城于蒙辉替换阿尔比恩·阿德米上场"
+      "playerIn": "余梦辉",
+      "playerOut": "阿尔比恩·阿代米",
+      "description": "深圳新鹏城余梦辉替换阿尔比恩·阿代米上场"
     },
     {
       "minute": 77,
@@ -575,6 +647,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 0.55,
+      "away": 1.35
+    },
+    {
+      "name": "绝佳机会",
+      "home": 0,
+      "away": 4
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 17,
+      "away": 19
     }
   ],
   "summary": "2026赛季中超第25轮，深圳新鹏城主场0-1不敌上海海港。上半场双方均无建树打成0-0平。下半场第81分钟，替补登场的武磊送出关键助攻，蒯纪闻破门打破僵局。最终上海海港客场1-0绝杀深圳新鹏城带走三分。",

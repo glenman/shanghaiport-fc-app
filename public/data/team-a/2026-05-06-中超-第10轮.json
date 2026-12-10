@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "13778",
     "referee": "马运坤",
-    "weather": "未知",
+    "weather": "多云 22°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 10,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -382,7 +382,7 @@
         },
         {
           "number": 20,
-          "name": "宣志坚",
+          "name": "玄智健",
           "position": "后卫",
           "nationality": "中国",
           "age": "20-190",
@@ -406,7 +406,7 @@
         },
         {
           "number": 36,
-          "name": "伊登·卡泽夫",
+          "name": "卡尔采夫",
           "position": "中场",
           "nationality": "以色列",
           "age": "26-025",
@@ -418,7 +418,7 @@
         },
         {
           "number": 46,
-          "name": "沈焕明",
+          "name": "申桓铭",
           "position": "后卫",
           "nationality": "中国",
           "age": "22-097",
@@ -439,7 +439,7 @@
         },
         {
           "number": 2,
-          "name": "田逸凡",
+          "name": "田逸梵",
           "position": "后卫",
           "nationality": "中国",
           "age": "25-094",
@@ -462,11 +462,11 @@
           "nationality": "中国",
           "age": "28-103",
           "substitutedAt": 70,
-          "substitutedFor": "沈焕明"
+          "substitutedFor": "申桓铭"
         },
         {
           "number": 17,
-          "name": "宁力",
+          "name": "李宁",
           "position": "未知",
           "nationality": "中国",
           "age": "未知"
@@ -489,14 +489,14 @@
         },
         {
           "number": 34,
-          "name": "沙哈沙特·胡贾马特",
+          "name": "夏合扎提·吾加合买提",
           "position": "未知",
           "nationality": "未知",
           "age": "未知"
         },
         {
           "number": 35,
-          "name": "魏闵哲",
+          "name": "魏黾哲",
           "position": "未知",
           "nationality": "中国",
           "age": "未知"
@@ -517,7 +517,7 @@
         },
         {
           "number": 56,
-          "name": "王宇恒",
+          "name": "王昱衡",
           "position": "未知",
           "nationality": "中国",
           "age": "未知"
@@ -603,8 +603,8 @@
       "type": "substitution",
       "team": "away",
       "playerIn": "李龙",
-      "playerOut": "沈焕明",
-      "description": "深圳鹏城李龙替换沈焕明上场"
+      "playerOut": "申桓铭",
+      "description": "深圳鹏城李龙替换申桓铭上场"
     },
     {
       "minute": 78,
@@ -620,9 +620,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "田逸凡",
+      "playerIn": "田逸梵",
       "playerOut": "戴伟浚",
-      "description": "深圳鹏城田逸凡替换戴伟浚上场"
+      "description": "深圳鹏城田逸梵替换戴伟浚上场"
     },
     {
       "minute": 83,
@@ -643,7 +643,7 @@
       "description": "上海海港1-1扳平比分，刘祝润进球"
     },
     {
-      "minute": 98,
+      "minute": 90,
       "minute_extra": 8,
       "type": "red_card",
       "team": "home",
@@ -716,6 +716,21 @@
       "name": "红牌",
       "home": 1,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 0.67,
+      "away": 1.41
+    },
+    {
+      "name": "绝佳机会",
+      "home": 0,
+      "away": 2
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 32,
+      "away": 6
     }
   ],
   "summary": "上海海港在2026赛季中超第10轮主场1-1战平深圳鹏城。虽然控球率占优，但上海海港射门效率低下，14次射门仅1次射正。深圳鹏城凭借周定洋的进球先拔头筹，刘祝润在第86分钟为上海海港扳平比分。比赛最后时刻，上海海港的安佩姆在第90+8分钟被红牌罚下。",

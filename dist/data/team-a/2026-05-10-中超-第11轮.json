@@ -18,7 +18,7 @@
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "60000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -113,7 +113,7 @@
         },
         {
           "number": 21,
-          "name": "于子男",
+          "name": "茹子楠",
           "position": "后卫",
           "nationality": "中国香港",
           "age": "27-363",
@@ -125,7 +125,7 @@
         },
         {
           "number": 23,
-          "name": "道汉",
+          "name": "达万",
           "position": "中场",
           "nationality": "巴西",
           "age": "29-341",
@@ -137,7 +137,7 @@
         },
         {
           "number": 26,
-          "name": "白杨",
+          "name": "柏杨",
           "position": "后卫",
           "nationality": "中国",
           "age": "28-065",
@@ -180,7 +180,7 @@
           "nationality": "中国",
           "age": "33-345",
           "substitutedAt": 46,
-          "substitutedFor": "白杨"
+          "substitutedFor": "柏杨"
         },
         {
           "number": 11,
@@ -189,7 +189,7 @@
           "nationality": "中国",
           "age": "28-340",
           "substitutedAt": 63,
-          "substitutedFor": "于子男"
+          "substitutedFor": "茹子楠"
         },
         {
           "number": 6,
@@ -199,6 +199,48 @@
           "age": "36-196",
           "substitutedAt": 90,
           "substitutedFor": "张稀哲"
+        },
+        {
+          "number": 24,
+          "name": "阿不都海米提",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 47,
+          "name": "邓捷夫",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 16,
+          "name": "冯博轩",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 36,
+          "name": "贾非凡",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 35,
+          "name": "江文豪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 18,
+          "name": "王禹",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 39,
+          "name": "张健智",
+          "position": "门将",
+          "nationality": "中国"
         }
       ]
     },
@@ -376,7 +418,8 @@
           "nationality": "中国",
           "age": "26-273",
           "substitutedAt": 64,
-          "substitutedFor": "鲍世蒙"
+          "substitutedFor": "鲍世蒙",
+          "yellowCards": 1
         },
         {
           "number": 38,
@@ -386,6 +429,42 @@
           "age": "26-118",
           "substitutedAt": 64,
           "substitutedFor": "刘祝润"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 56,
+          "name": "姜宇斐",
+          "position": "后卫",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 26,
+          "name": "刘若钒",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 53,
+          "name": "李智良",
+          "position": "门将",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 54,
+          "name": "王东承",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "后卫",
+          "nationality": "中国"
         }
       ]
     }
@@ -412,7 +491,6 @@
       "type": "goal",
       "team": "away",
       "player": "维塔尔",
-      "player2": "李新翔",
       "goal_type": "penalty",
       "description": "上海海港1-0领先，维塔尔点球破门"
     },
@@ -430,8 +508,8 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "李磊",
-      "playerOut": "白杨",
-      "description": "北京国安李磊替换白杨上场"
+      "playerOut": "柏杨",
+      "description": "北京国安李磊替换柏杨上场"
     },
     {
       "minute": 49,
@@ -457,8 +535,8 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "林良铭",
-      "playerOut": "于子男",
-      "description": "北京国安林良铭替换于子男上场"
+      "playerOut": "茹子楠",
+      "description": "北京国安林良铭替换茹子楠上场"
     },
     {
       "minute": 64,
@@ -583,6 +661,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 2.34,
+      "away": 1.06
+    },
+    {
+      "name": "绝佳机会",
+      "home": 3,
+      "away": 1
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 27,
+      "away": 7
     }
   ],
   "summary": "2026赛季中超第11轮，北京国安在主场2-2战平上海海港。上海海港上半场由维塔尔点球首开记录，下半场莱奥扩大比分，北京国安由法比奥·阿布雷乌和张稀哲的点球顽强扳平比分。",

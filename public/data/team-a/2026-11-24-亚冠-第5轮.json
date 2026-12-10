@@ -79,7 +79,7 @@
         },
         {
           "number": 44,
-          "name": "费雷拉",
+          "name": "米格尔·坎波斯",
           "position": "后卫",
           "nationality": "葡萄牙",
           "age": "未知",
@@ -182,7 +182,8 @@
           "nationality": "中国",
           "age": "未知",
           "substitutedAt": 70,
-          "substitutedFor": "王振澳"
+          "substitutedFor": "王振澳",
+          "yellowCards": 1
         },
         {
           "number": 49,
@@ -284,7 +285,7 @@
         },
         {
           "number": 17,
-          "name": "阿希哈多",
+          "name": "阿伊哈多",
           "position": "后卫",
           "nationality": "西班牙",
           "age": "未知",
@@ -320,7 +321,7 @@
         },
         {
           "number": 40,
-          "name": "埃杜·曼查",
+          "name": "埃杜·曼沙",
           "position": "后卫",
           "nationality": "巴西",
           "age": "未知",
@@ -332,7 +333,7 @@
         },
         {
           "number": 31,
-          "name": "卡茹",
+          "name": "卡尤",
           "position": "中场",
           "nationality": "巴西",
           "age": "未知",
@@ -368,7 +369,7 @@
         },
         {
           "number": 23,
-          "name": "考西奇",
+          "name": "乔希奇",
           "position": "中场",
           "nationality": "塞尔维亚",
           "age": "未知",
@@ -415,16 +416,16 @@
         },
         {
           "number": 33,
-          "name": "素帕那",
+          "name": "他那吉",
           "position": "前锋",
           "nationality": "泰国",
           "age": "未知",
           "substitutedAt": 80,
-          "substitutedFor": "埃杜·曼查"
+          "substitutedFor": "埃杜·曼沙"
         },
         {
           "number": 34,
-          "name": "布特蓬",
+          "name": "察猜",
           "position": "门将",
           "nationality": "泰国"
         },
@@ -454,13 +455,13 @@
         },
         {
           "number": 30,
-          "name": "席默",
+          "name": "席默尔",
           "position": "前锋",
           "nationality": "德国"
         },
         {
           "number": 27,
-          "name": "披提瓦",
+          "name": "比提瓦",
           "position": "中场",
           "nationality": "泰国"
         },
@@ -479,8 +480,8 @@
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "home",
-      "player": "费雷拉",
-      "description": "上海海港费雷拉犯规/吃到黄牌"
+      "player": "米格尔·坎波斯",
+      "description": "上海海港米格尔·坎波斯犯规/吃到黄牌"
     },
     {
       "minute": 23,
@@ -504,9 +505,9 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "away",
-      "player": "阿希哈多",
+      "player": "阿伊哈多",
       "player2": "莫亚诺",
-      "description": "武里南联阿希哈多破门得分，莫亚诺助攻"
+      "description": "武里南联阿伊哈多破门得分，莫亚诺助攻"
     },
     {
       "minute": 50,
@@ -574,9 +575,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "素帕那",
-      "playerOut": "埃杜·曼查",
-      "description": "武里南联素帕那替换埃杜·曼查上场"
+      "playerIn": "他那吉",
+      "playerOut": "埃杜·曼沙",
+      "description": "武里南联他那吉替换埃杜·曼沙上场"
     },
     {
       "minute": 83,
@@ -633,7 +634,7 @@
       "away": 16
     }
   ],
-  "summary": "2026/27赛季亚冠精英联赛联赛阶段第5轮，上海海港主场3-1战胜武里南联。上半场刘祝润首开纪录，阿希哈多随后为武里南联扳平比分，双方1-1战平；下半场安佩姆连入两球完成梅开二度，帮助上海海港锁定胜局，最终主场3-1击败武里南联。",
+  "summary": "2026/27赛季亚冠精英联赛联赛阶段第5轮，上海海港主场3-1战胜武里南联。上半场刘祝润首开纪录，阿伊哈多随后为武里南联扳平比分，双方1-1战平；下半场安佩姆连入两球完成梅开二度，帮助上海海港锁定胜局，最终主场3-1击败武里南联。",
   "keyFactors": [
     "上海海港在控球率（56%）、射门次数（18比12）和进攻威胁（预期进球1.53比0.68、绝佳机会4次比1次）上全面占优",
     "安佩姆下半场梅开二度，莱昂纳多送出两次助攻，前场进攻配合与把握机会能力突出",

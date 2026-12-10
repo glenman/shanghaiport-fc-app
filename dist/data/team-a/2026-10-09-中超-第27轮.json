@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "22574",
     "referee": "何鑫",
-    "weather": "未知",
+    "weather": "多云 23.4°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 27,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "40000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "20:00",
@@ -60,7 +60,7 @@
           "minutes": 90,
           "goals": 0,
           "assists": 0,
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 0
         },
         {
@@ -202,12 +202,60 @@
         },
         {
           "number": 6,
-          "name": "包盛鑫",
+          "name": "鲍盛鑫",
           "position": "中场",
           "nationality": "中国",
           "age": "23",
           "substitutedAt": 65,
           "substitutedFor": "程进"
+        },
+        {
+          "number": 1,
+          "name": "董春雨",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 9,
+          "name": "高迪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 8,
+          "name": "钱杰给",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 17,
+          "name": "汪士钦",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 3,
+          "name": "王瑒",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "张瑷晖",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 29,
+          "name": "张佳祺",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 24,
+          "name": "赵培成",
+          "position": "门将",
+          "nationality": "中国"
         }
       ]
     },
@@ -319,7 +367,7 @@
           "position": "中场",
           "nationality": "中国",
           "age": "25",
-          "minutes": 80,
+          "minutes": 82,
           "goals": 1,
           "assists": 0,
           "yellowCards": 0,
@@ -395,6 +443,48 @@
           "age": "20",
           "substitutedAt": 88,
           "substitutedFor": "安佩姆"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 6,
+          "name": "张源",
+          "position": "中场",
+          "nationality": "中国"
         }
       ]
     }
@@ -432,6 +522,14 @@
       "player": "安佩姆",
       "player2": "让克劳德",
       "description": "上海海港安佩姆进球，让克劳德助攻"
+    },
+    {
+      "minute": 25,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "home",
+      "player": "朴镇燮",
+      "description": "浙江朴镇燮犯规领到黄牌"
     },
     {
       "minute": 46,
@@ -515,9 +613,17 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "包盛鑫",
+      "playerIn": "鲍盛鑫",
       "playerOut": "程进",
-      "description": "浙江包盛鑫替换程进上场"
+      "description": "浙江鲍盛鑫替换程进上场"
+    },
+    {
+      "minute": 67,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "穆斯卡特",
+      "description": "上海海港主教练穆斯卡特因拖延时间领到黄牌"
     },
     {
       "minute": 70,
@@ -538,7 +644,7 @@
       "description": "浙江亚历山德鲁·米特里策点球破门"
     },
     {
-      "minute": 81,
+      "minute": 82,
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
@@ -637,6 +743,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 3.34,
+      "away": 2.26
+    },
+    {
+      "name": "绝佳机会",
+      "home": 6,
+      "away": 4
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 29,
+      "away": 36
     }
   ],
   "summary": "2026赛季中超第27轮，浙江主场迎战上海海港。经过一场进球大战，上海海港客场以4-2击败浙江。比赛中上海海港凭借奥斯卡·梅伦多、安佩姆、刘祝润和莱昂纳多的进球确立优势，尽管浙江凭借杨希的乌龙球和米特里策的点射两度破门，且颜骏凌扑出了托利奇的点球，但最终上海海港仍顺利从客场全取三分。",

@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "16313",
     "referee": "万涛",
-    "weather": "未知",
+    "weather": "多云 24°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 17,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "30000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:00",
@@ -184,7 +184,7 @@
         },
         {
           "number": 30,
-          "name": "杨占鹏",
+          "name": "杨展彭",
           "position": "中场",
           "nationality": "中国",
           "age": "19-121",
@@ -202,12 +202,60 @@
         },
         {
           "number": 6,
-          "name": "金石铭",
+          "name": "金世明",
           "position": "中场",
           "nationality": "日本",
           "age": "20-018",
           "substitutedAt": 90,
           "substitutedFor": "张修维"
+        },
+        {
+          "number": 32,
+          "name": "丁海峰",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 37,
+          "name": "东航",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "何龙海",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 29,
+          "name": "贾伟伟",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 26,
+          "name": "刘世博",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 45,
+          "name": "刘小龙",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 36,
+          "name": "孙捷",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 3,
+          "name": "赵宏略",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     },
@@ -358,7 +406,8 @@
           "nationality": "中国",
           "age": "21-021",
           "substitutedAt": 65,
-          "substitutedFor": "王振澳"
+          "substitutedFor": "王振澳",
+          "yellowCards": 1
         },
         {
           "number": 33,
@@ -386,6 +435,54 @@
           "age": "29-184",
           "substitutedAt": 89,
           "substitutedFor": "让克劳德"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 26,
+          "name": "刘若钒",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 54,
+          "name": "王东承",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "后卫",
+          "nationality": "中国"
         }
       ]
     }
@@ -490,9 +587,9 @@
       "minute_extra": 3,
       "type": "substitution",
       "team": "home",
-      "playerIn": "杨占鹏",
+      "playerIn": "杨展彭",
       "playerOut": "彭欣力",
-      "description": "青岛西海岸杨占鹏替换彭欣力上场"
+      "description": "青岛西海岸杨展彭替换彭欣力上场"
     },
     {
       "minute": 90,
@@ -508,9 +605,9 @@
       "minute_extra": 8,
       "type": "substitution",
       "team": "home",
-      "playerIn": "金石铭",
+      "playerIn": "金世明",
       "playerOut": "张修维",
-      "description": "青岛西海岸金石铭替换张修维上场"
+      "description": "青岛西海岸金世明替换张修维上场"
     },
     {
       "minute": 90,
@@ -565,6 +662,21 @@
       "name": "红牌",
       "home": 0,
       "away": 1
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.18,
+      "away": 0.67
+    },
+    {
+      "name": "绝佳机会",
+      "home": 2,
+      "away": 1
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 17,
+      "away": 11
     }
   ],
   "summary": "2026赛季中超第17轮，青岛西海岸在主场2-1战胜上海海港。青岛西海岸在下半场最后阶段由内尔松和戴维森连入两球锁定胜局，上海海港在补时阶段由麦高恩扳回一球。",

@@ -12,7 +12,7 @@
     "status": "已结束",
     "attendance": "2320",
     "referee": "扎伊德·萨米尔·穆罕默德（Zaid Thamer Mohammed，伊拉克）",
-    "weather": "未知",
+    "weather": "晴 11°C",
     "competition": "亚足联冠军精英联赛",
     "matchweek": 6,
     "season": "2026"
@@ -43,7 +43,7 @@
       "players": [
         {
           "number": 21,
-          "name": "黄仁载",
+          "name": "黄仁具",
           "position": "门将",
           "nationality": "韩国",
           "age": "未知",
@@ -55,7 +55,7 @@
         },
         {
           "number": 14,
-          "name": "李昌雨",
+          "name": "李昌宇",
           "position": "未知",
           "nationality": "韩国",
           "age": "未知",
@@ -67,7 +67,7 @@
         },
         {
           "number": 5,
-          "name": "秦时宇",
+          "name": "陈时佑",
           "position": "未知",
           "nationality": "韩国",
           "age": "未知",
@@ -91,7 +91,7 @@
         },
         {
           "number": 36,
-          "name": "金某",
+          "name": "金浩镇",
           "position": "未知",
           "nationality": "韩国",
           "age": "未知",
@@ -139,7 +139,7 @@
         },
         {
           "number": 31,
-          "name": "西屋健",
+          "name": "西矢健人",
           "position": "未知",
           "nationality": "日本",
           "age": "未知",
@@ -151,7 +151,7 @@
         },
         {
           "number": 70,
-          "name": "黄瑞雄",
+          "name": "黄序雄",
           "position": "未知",
           "nationality": "韩国",
           "age": "未知",
@@ -177,12 +177,12 @@
       "substitutes": [
         {
           "number": 16,
-          "name": "金东进",
+          "name": "金东真",
           "position": "未知",
           "nationality": "韩国",
           "age": "未知",
           "substitutedAt": 57,
-          "substitutedFor": "黄瑞雄"
+          "substitutedFor": "黄序雄"
         },
         {
           "number": 18,
@@ -200,20 +200,20 @@
           "nationality": "韩国",
           "age": "未知",
           "substitutedAt": 77,
-          "substitutedFor": "李昌雨"
+          "substitutedFor": "李昌宇"
         },
         {
           "number": 8,
-          "name": "金胜浩",
+          "name": "金昇浩",
           "position": "未知",
           "nationality": "韩国",
           "age": "未知",
           "substitutedAt": 77,
-          "substitutedFor": "西屋健"
+          "substitutedFor": "西矢健人"
         },
         {
           "number": 22,
-          "name": "姜光元",
+          "name": "金光元",
           "position": "未知",
           "nationality": "韩国"
         },
@@ -225,37 +225,37 @@
         },
         {
           "number": 25,
-          "name": "豪尔赫·特谢拉",
+          "name": "若热·路易斯",
           "position": "未知",
           "nationality": "巴西"
         },
         {
           "number": 33,
-          "name": "曹成旭",
+          "name": "赵成昱",
           "position": "未知",
           "nationality": "韩国"
         },
         {
           "number": 37,
-          "name": "郑翰民",
+          "name": "郑翰旻",
           "position": "未知",
           "nationality": "韩国"
         },
         {
           "number": 13,
-          "name": "姜敏俊",
+          "name": "姜民俊",
           "position": "未知",
           "nationality": "韩国"
         },
         {
           "number": 30,
-          "name": "金容鹤",
+          "name": "金龙鹤",
           "position": "未知",
           "nationality": "韩国"
         },
         {
           "number": 20,
-          "name": "朴灿勇",
+          "name": "朴璨溶",
           "position": "未知",
           "nationality": "韩国"
         }
@@ -497,8 +497,8 @@
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "home",
-      "player": "金某",
-      "description": "浦项制铁金某犯规"
+      "player": "金浩镇",
+      "description": "浦项制铁金浩镇犯规"
     },
     {
       "minute": 18,
@@ -514,8 +514,8 @@
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "home",
-      "player": "李昌雨",
-      "description": "浦项制铁李昌雨犯规"
+      "player": "李昌宇",
+      "description": "浦项制铁李昌宇犯规"
     },
     {
       "minute": 23,
@@ -523,8 +523,8 @@
       "type": "goal",
       "team": "home",
       "player": "安在俊",
-      "player2": "黄瑞雄",
-      "description": "浦项制铁安在俊梅开二度，黄瑞雄助攻"
+      "player2": "黄序雄",
+      "description": "浦项制铁安在俊梅开二度，黄序雄助攻"
     },
     {
       "minute": 41,
@@ -581,9 +581,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "金东进",
-      "playerOut": "黄瑞雄",
-      "description": "浦项制铁金东进替换黄瑞雄上场"
+      "playerIn": "金东真",
+      "playerOut": "黄序雄",
+      "description": "浦项制铁金东真替换黄序雄上场"
     },
     {
       "minute": 64,
@@ -627,17 +627,17 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "申光勋",
-      "playerOut": "李昌雨",
-      "description": "浦项制铁申光勋替换李昌雨上场"
+      "playerOut": "李昌宇",
+      "description": "浦项制铁申光勋替换李昌宇上场"
     },
     {
       "minute": 77,
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "金胜浩",
-      "playerOut": "西屋健",
-      "description": "浦项制铁金胜浩替换西屋健上场"
+      "playerIn": "金昇浩",
+      "playerOut": "西矢健人",
+      "description": "浦项制铁金昇浩替换西矢健人上场"
     },
     {
       "minute": 82,

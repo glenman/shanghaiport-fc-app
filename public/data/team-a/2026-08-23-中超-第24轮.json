@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "18575",
     "referee": "任通",
-    "weather": "未知",
+    "weather": "多云 29°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 24,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -217,6 +217,48 @@
           "age": "37-196",
           "substitutedAt": 86,
           "substitutedFor": "张琳芃"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 54,
+          "name": "王东承",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 19,
+          "name": "王振澳",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
         }
       ]
     },
@@ -264,7 +306,7 @@
         },
         {
           "number": 7,
-          "name": "亚乌·叶博亚",
+          "name": "叶博亚",
           "position": "右前卫",
           "nationality": "加纳",
           "age": "29-148",
@@ -288,7 +330,7 @@
         },
         {
           "number": 9,
-          "name": "刘鑫宇",
+          "name": "刘鑫瑜",
           "position": "前锋",
           "nationality": "中国",
           "age": "34-279",
@@ -376,7 +418,7 @@
           "nationality": "中国",
           "age": "23-115",
           "substitutedAt": 63,
-          "substitutedFor": "刘鑫宇"
+          "substitutedFor": "刘鑫瑜"
         },
         {
           "number": 23,
@@ -398,12 +440,54 @@
         },
         {
           "number": 17,
-          "name": "王娇",
+          "name": "王峤",
           "position": "后卫/中场",
           "nationality": "中国",
           "age": "31-150",
           "substitutedAt": 81,
           "substitutedFor": "李海龙"
+        },
+        {
+          "number": 20,
+          "name": "宫睿聪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 39,
+          "name": "李嗣镕",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 33,
+          "name": "刘佳燊",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 1,
+          "name": "刘君",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "孙正傲",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 22,
+          "name": "杨聪",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 47,
+          "name": "郑传辉",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     }
@@ -456,8 +540,8 @@
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "away",
-      "player": "亚乌·叶博亚",
-      "description": "青岛海牛亚乌·叶博亚获得黄牌"
+      "player": "叶博亚",
+      "description": "青岛海牛叶博亚获得黄牌"
     },
     {
       "minute": 54,
@@ -482,8 +566,8 @@
       "type": "substitution",
       "team": "away",
       "playerIn": "刘国宝",
-      "playerOut": "刘鑫宇",
-      "description": "青岛海牛刘国宝替换刘鑫宇上场"
+      "playerOut": "刘鑫瑜",
+      "description": "青岛海牛刘国宝替换刘鑫瑜上场"
     },
     {
       "minute": 66,
@@ -542,9 +626,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "王娇",
+      "playerIn": "王峤",
       "playerOut": "李海龙",
-      "description": "青岛海牛王娇替换李海龙上场"
+      "description": "青岛海牛王峤替换李海龙上场"
     },
     {
       "minute": 86,
@@ -599,6 +683,21 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 2.29,
+      "away": 0.68
+    },
+    {
+      "name": "绝佳机会",
+      "home": 2,
+      "away": 1
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 29,
+      "away": 23
     }
   ],
   "summary": "2026赛季中超第24轮，上海海港主场2-1逆转青岛海牛。第16分钟，青岛海牛由卡洛斯·斯特兰德贝里破门取得1-0领先。第44分钟，杨希送出助攻，武磊建功帮助海港追平比分。下半场第67分钟，武磊主罚点球命中完成梅开二度，帮助上海海港2-1反超比分。最终上海海港主场成功锁定胜局拿下三分。",

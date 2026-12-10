@@ -21,7 +21,7 @@
     "stadiumCapacity": "56808",
     "pitchCondition": "未知",
     "temperature": "未知",
-    "kickoffTime": "未知",
+    "kickoffTime": "19:35",
     "halftimeScore": "0-2",
     "fulltimeScore": "0-3",
     "extraTimeScore": "0-3",
@@ -76,7 +76,7 @@
         },
         {
           "number": 8,
-          "name": "德尔加多",
+          "name": "马德鲁加",
           "position": "中场",
           "nationality": "中国",
           "minutes": 90,
@@ -153,9 +153,10 @@
         },
         {
           "number": 38,
-          "name": "买乌郎·米吉提",
-          "position": "前锋",
+          "name": "依木兰·买买提",
+          "position": "中场",
           "nationality": "中国",
+          "age": "未知",
           "minutes": 30,
           "goals": 0,
           "assists": 0,
@@ -180,7 +181,7 @@
         },
         {
           "number": 17,
-          "name": "梅尔基斯",
+          "name": "李小恒",
           "position": "中场",
           "substitutedAt": 58,
           "substitutedFor": "谢文能"
@@ -216,7 +217,7 @@
         },
         {
           "number": 36,
-          "name": "刘琪玮",
+          "name": "刘骐玮",
           "position": "门将"
         },
         {
@@ -226,12 +227,12 @@
         },
         {
           "number": 41,
-          "name": "路俊杰",
+          "name": "路俊伟",
           "position": "中场"
         },
         {
           "number": 42,
-          "name": "彭依凡",
+          "name": "彭逸翔",
           "position": "后卫"
         }
       ]
@@ -463,8 +464,8 @@
       "type": "substitution",
       "team": "home",
       "playerIn": "卡扎伊什维利",
-      "playerOut": "买乌郎·米吉提",
-      "description": "山东泰山卡扎伊什维利替换买乌郎·米吉提上场"
+      "playerOut": "依木兰·买买提",
+      "description": "山东泰山卡扎伊什维利替换依木兰·买买提上场"
     },
     {
       "minute": 46,
@@ -480,9 +481,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "梅尔基斯",
+      "playerIn": "李小恒",
       "playerOut": "谢文能",
-      "description": "山东泰山梅尔基斯替换谢文能上场"
+      "description": "山东泰山李小恒替换谢文能上场"
     },
     {
       "minute": 58,
@@ -590,6 +591,11 @@
       "name": "对手禁区内触球",
       "home": 24,
       "away": 27
+    },
+    {
+      "name": "总射门",
+      "home": 12,
+      "away": 17
     }
   ],
   "summary": "山东泰山主场对阵上海海港。上半场刘祝润和安佩姆分别为客队建功，帮助上海海港取得2-0领先。下半场杨希破门锁住胜局。最终，上海海港客场3-0战胜山东泰山。",

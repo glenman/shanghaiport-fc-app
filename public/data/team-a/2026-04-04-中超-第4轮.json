@@ -298,7 +298,7 @@
       "players": [
         {
           "number": 1,
-          "name": "包亚雄",
+          "name": "鲍亚雄",
           "position": "门将",
           "nationality": "中国",
           "age": "28-316",
@@ -474,7 +474,7 @@
           "nationality": "中国",
           "age": "35-170",
           "substitutedAt": 75,
-          "substitutedFor": "叶初贵"
+          "substitutedFor": "叶楚贵"
         },
         {
           "number": 23,
@@ -631,6 +631,14 @@
       "description": "上海海港1-0领先"
     },
     {
+      "minute": 41,
+      "minute_extra": 0,
+      "type": "yellow_card",
+      "team": "away",
+      "player": "乔迪",
+      "description": "云南玉昆主教练乔迪抗议判罚领到黄牌"
+    },
+    {
       "minute": 42,
       "minute_extra": 0,
       "type": "yellow_card",
@@ -660,9 +668,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "杨士元",
+      "playerIn": "杨世元",
       "playerOut": "卢永涛",
-      "description": "上海海港杨士元替换卢永涛上场"
+      "description": "上海海港杨世元替换卢永涛上场"
     },
     {
       "minute": 61,
@@ -698,16 +706,16 @@
       "type": "substitution",
       "team": "away",
       "playerIn": "唐淼",
-      "playerOut": "叶初贵",
-      "description": "云南玉昆唐淼替换叶初贵上场"
+      "playerOut": "叶楚贵",
+      "description": "云南玉昆唐淼替换叶楚贵上场"
     },
     {
       "minute": 76,
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "away",
-      "player": "张陈亮",
-      "description": "云南玉昆张陈亮获得黄牌"
+      "player": "张宸梁",
+      "description": "云南玉昆张宸梁获得黄牌"
     },
     {
       "minute": 83,
@@ -749,9 +757,9 @@
       "minute_extra": 1,
       "type": "substitution",
       "team": "away",
-      "playerIn": "布尼亚明·阿布都沙拉木",
+      "playerIn": "布尼亚明·阿不都沙拉木",
       "playerOut": "卡约",
-      "description": "云南玉昆布尼亚明·阿布都沙拉木替换卡约上场"
+      "description": "云南玉昆布尼亚明·阿不都沙拉木替换卡约上场"
     },
     {
       "minute": 90,
@@ -849,12 +857,27 @@
       "name": "红牌",
       "home": "0",
       "away": "0"
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.95,
+      "away": 1.42
+    },
+    {
+      "name": "绝佳机会",
+      "home": 5,
+      "away": 4
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 23,
+      "away": 22
     }
   ],
   "keyMetrics": {
     "expectedGoals": {
       "home": 1.2,
-      "away": 1.0
+      "away": 1
     },
     "bigChances": {
       "home": 2,
@@ -891,7 +914,7 @@
       {
         "name": "加布里埃尔",
         "team": "home",
-        "rating": 8.0,
+        "rating": 8,
         "summary": "送出两次助攻，进攻组织出色"
       },
       {

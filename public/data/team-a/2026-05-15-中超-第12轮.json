@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "20135",
     "referee": "单丹奥",
-    "weather": "未知",
+    "weather": "晴 22°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 12,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -226,6 +226,42 @@
           "age": "30-331",
           "substitutedAt": 56,
           "substitutedFor": "王振澳"
+        },
+        {
+          "number": 31,
+          "name": "鲍世蒙",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 53,
+          "name": "李智良",
+          "position": "门将",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 54,
+          "name": "王东承",
+          "position": "中场",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
         }
       ]
     },
@@ -233,11 +269,11 @@
       "name": "浙江",
       "formation": "4-2-3-1",
       "manager": "罗斯·阿洛伊西",
-      "captain": "董恒屹",
+      "captain": "董春雨",
       "players": [
         {
           "number": 1,
-          "name": "董恒屹",
+          "name": "董春雨",
           "position": "门将",
           "nationality": "中国",
           "age": "35-051",
@@ -273,7 +309,7 @@
         },
         {
           "number": 11,
-          "name": "王玉栋",
+          "name": "王钰栋",
           "position": "中场",
           "nationality": "中国",
           "age": "19-173",
@@ -321,7 +357,7 @@
         },
         {
           "number": 28,
-          "name": "米特里察",
+          "name": "米特里策",
           "position": "中场",
           "nationality": "罗马尼亚",
           "age": "31-096",
@@ -333,7 +369,7 @@
         },
         {
           "number": 29,
-          "name": "张家齐",
+          "name": "张佳祺",
           "position": "中场",
           "nationality": "中国",
           "age": "34-157",
@@ -345,7 +381,7 @@
         },
         {
           "number": 36,
-          "name": "卢卡斯·波西尼奥洛",
+          "name": "卢卡斯·波西诺洛",
           "position": "后卫",
           "nationality": "葡萄牙",
           "age": "32-004",
@@ -357,7 +393,7 @@
         },
         {
           "number": 38,
-          "name": "张爱辉",
+          "name": "张瑷晖",
           "position": "后卫",
           "nationality": "中国",
           "age": "20-353",
@@ -371,30 +407,30 @@
       "substitutes": [
         {
           "number": 3,
-          "name": "王洋",
+          "name": "王瑒",
           "position": "后卫",
           "nationality": "中国",
           "age": "33-112",
           "substitutedAt": 76,
-          "substitutedFor": "王玉栋"
+          "substitutedFor": "王钰栋"
         },
         {
           "number": 6,
-          "name": "包盛鑫",
+          "name": "鲍盛鑫",
           "position": "中场",
           "nationality": "中国",
           "age": "22-287",
           "substitutedAt": 89,
-          "substitutedFor": "张爱辉"
+          "substitutedFor": "张瑷晖"
         },
         {
           "number": 8,
-          "name": "亚历山大·恩杜姆布",
+          "name": "钱杰给",
           "position": "中场",
           "nationality": "加蓬",
           "age": "34-131",
           "substitutedAt": 69,
-          "substitutedFor": "张家齐"
+          "substitutedFor": "张佳祺"
         },
         {
           "number": 22,
@@ -422,6 +458,30 @@
           "age": "21-126",
           "substitutedAt": 69,
           "substitutedFor": "陶强龙"
+        },
+        {
+          "number": 19,
+          "name": "阿布力克木·阿布都沙拉木",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 18,
+          "name": "方昊",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 34,
+          "name": "王鹏博",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 33,
+          "name": "赵博",
+          "position": "门将",
+          "nationality": "中国"
         }
       ]
     }
@@ -464,8 +524,8 @@
       "minute_extra": 0,
       "type": "goal",
       "team": "away",
-      "player": "王玉栋",
-      "description": "浙江1-1扳平比分，王玉栋进球"
+      "player": "王钰栋",
+      "description": "浙江1-1扳平比分，王钰栋进球"
     },
     {
       "minute": 34,
@@ -523,9 +583,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "亚历山大·恩杜姆布",
-      "playerOut": "张家齐",
-      "description": "浙江亚历山大·恩杜姆布替换张家齐上场"
+      "playerIn": "钱杰给",
+      "playerOut": "张佳祺",
+      "description": "浙江钱杰给替换张佳祺上场"
     },
     {
       "minute": 72,
@@ -550,9 +610,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "王洋",
-      "playerOut": "王玉栋",
-      "description": "浙江王洋替换王玉栋上场"
+      "playerIn": "王瑒",
+      "playerOut": "王钰栋",
+      "description": "浙江王瑒替换王钰栋上场"
     },
     {
       "minute": 77,
@@ -610,8 +670,8 @@
       "minute_extra": 0,
       "type": "yellow_card",
       "team": "away",
-      "player": "卢卡斯·波西尼奥洛",
-      "description": "浙江卢卡斯·波西尼奥洛获得黄牌"
+      "player": "卢卡斯·波西诺洛",
+      "description": "浙江卢卡斯·波西诺洛获得黄牌"
     },
     {
       "minute": 89,
@@ -627,9 +687,9 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "包盛鑫",
-      "playerOut": "张爱辉",
-      "description": "浙江包盛鑫替换张爱辉上场"
+      "playerIn": "鲍盛鑫",
+      "playerOut": "张瑷晖",
+      "description": "浙江鲍盛鑫替换张瑷晖上场"
     }
   ],
   "statistics": [
@@ -667,13 +727,28 @@
       "name": "红牌",
       "home": 0,
       "away": 0
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 1.3,
+      "away": 1.64
+    },
+    {
+      "name": "绝佳机会",
+      "home": 1,
+      "away": 3
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 26,
+      "away": 19
     }
   ],
-  "summary": "2026赛季中超第12轮，上海海港在主场2-2战平浙江。上海海港由维塔尔首开记录，浙江王玉栋和高迪连入两球反超比分，最终张源为上海海港扳平比分。",
+  "summary": "2026赛季中超第12轮，上海海港在主场2-2战平浙江。上海海港由维塔尔首开记录，浙江王钰栋和高迪连入两球反超比分，最终张源为上海海港扳平比分。",
   "keyFactors": [
     "上海海港控球率64%占据优势但进攻效率不高",
     "浙江射门次数更多且射正率更高",
-    "浙江门将董恒屹全场0扑救，上海海港射正2次全部转化为进球",
+    "浙江门将董春雨全场0扑救，上海海港射正2次全部转化为进球",
     "双方犯规次数相当，比赛对抗激烈",
     "上海海港在落后情况下顽强扳平比分"
   ],
@@ -686,7 +761,7 @@
     },
     {
       "minute": 28,
-      "description": "浙江王玉栋扳平比分",
+      "description": "浙江王钰栋扳平比分",
       "type": "goal",
       "team": "away"
     },

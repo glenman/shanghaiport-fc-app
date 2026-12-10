@@ -37,11 +37,11 @@
       "name": "拉查武里",
       "formation": "4-2-3-1",
       "manager": "沃拉武",
-      "captain": "甘达",
+      "captain": "甘邦",
       "players": [
         {
           "number": 99,
-          "name": "甘达",
+          "name": "甘邦",
           "position": "门将",
           "nationality": "泰国",
           "age": "未知",
@@ -65,7 +65,7 @@
         },
         {
           "number": 4,
-          "name": "乔纳坦·肯迪",
+          "name": "乔纳森·甘迪",
           "position": "后卫",
           "nationality": "泰国/丹麦",
           "age": "未知",
@@ -89,7 +89,7 @@
         },
         {
           "number": 31,
-          "name": "范韦梅斯凯尔肯·际",
+          "name": "范韦梅斯凯尔肯",
           "position": "后卫",
           "nationality": "日本/荷兰",
           "age": "未知",
@@ -193,7 +193,7 @@
         },
         {
           "number": 5,
-          "name": "陈丹善",
+          "name": "楚提巴",
           "position": "后卫",
           "nationality": "马来西亚/英格兰",
           "age": "未知",
@@ -202,7 +202,7 @@
         },
         {
           "number": 88,
-          "name": "楚提巴",
+          "name": "陈丹善",
           "position": "前锋",
           "nationality": "泰国",
           "age": "未知",
@@ -217,6 +217,42 @@
           "age": "未知",
           "substitutedAt": 66,
           "substitutedFor": "布鲁诺·门德斯"
+        },
+        {
+          "number": 1,
+          "name": "罗蓬",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "讪猜·农他西叻",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 42,
+          "name": "索拉威",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 15,
+          "name": "阿迪颂",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 22,
+          "name": "蓬沙功",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 97,
+          "name": "乌吉",
+          "position": "门将",
+          "nationality": "中国"
         }
       ]
     },
@@ -404,6 +440,48 @@
           "age": "29",
           "substitutedAt": 83,
           "substitutedFor": "奥斯卡·梅伦多"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 53,
+          "name": "李智良",
+          "position": "门将",
+          "nationality": "中国(U21)"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 4,
+          "name": "王燊超",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 20,
+          "name": "杨世元",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 5,
+          "name": "张琳芃",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 6,
+          "name": "张源",
+          "position": "中场",
+          "nationality": "中国"
         }
       ]
     }
@@ -482,18 +560,18 @@
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "陈丹善",
+      "playerIn": "楚提巴",
       "playerOut": "杰西·柯伦",
-      "description": "拉查武里陈丹善替换杰西·柯伦上场"
+      "description": "拉查武里楚提巴替换杰西·柯伦上场"
     },
     {
       "minute": 55,
       "minute_extra": 0,
       "type": "substitution",
       "team": "home",
-      "playerIn": "楚提巴",
+      "playerIn": "陈丹善",
       "playerOut": "拉斐尔·比卢",
-      "description": "拉查武里楚提巴替换拉斐尔·比卢上场"
+      "description": "拉查武里陈丹善替换拉斐尔·比卢上场"
     },
     {
       "minute": 64,
@@ -546,8 +624,8 @@
       "type": "goal",
       "team": "home",
       "player": "拉科托哈里马拉拉",
-      "player2": "楚提巴",
-      "description": "拉查武里拉科托哈里马拉拉接楚提巴助攻破门"
+      "player2": "陈丹善",
+      "description": "拉查武里拉科托哈里马拉拉接陈丹善助攻破门"
     },
     {
       "minute": 74,

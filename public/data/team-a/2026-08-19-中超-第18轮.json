@@ -12,13 +12,13 @@
     "status": "已结束",
     "attendance": "19806",
     "referee": "Jansen Mehmetjan",
-    "weather": "未知",
+    "weather": "多云 29.7°C",
     "competition": "中国足球协会超级联赛",
     "matchweek": 18,
     "season": "2026"
   },
   "matchDetails": {
-    "stadiumCapacity": "未知",
+    "stadiumCapacity": "37000",
     "pitchCondition": "未知",
     "temperature": "未知",
     "kickoffTime": "19:35",
@@ -226,6 +226,42 @@
           "age": "37-192",
           "substitutedAt": 95,
           "substitutedFor": "杨希"
+        },
+        {
+          "number": 12,
+          "name": "陈威",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 23,
+          "name": "傅欢",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 38,
+          "name": "卢永涛",
+          "position": "中场",
+          "nationality": "中国"
+        },
+        {
+          "number": 14,
+          "name": "安永佳",
+          "position": "前锋",
+          "nationality": "中国"
+        },
+        {
+          "number": 28,
+          "name": "岳鑫",
+          "position": "后卫",
+          "nationality": "中国"
+        },
+        {
+          "number": 5,
+          "name": "张琳芃",
+          "position": "后卫",
+          "nationality": "中国"
         }
       ]
     },
@@ -297,7 +333,7 @@
         },
         {
           "number": 12,
-          "name": "冯伯元",
+          "name": "冯博轩",
           "position": "左后卫",
           "nationality": "中国",
           "age": "29-154",
@@ -321,7 +357,7 @@
         },
         {
           "number": 27,
-          "name": "杨明锐",
+          "name": "杨铭锐",
           "position": "前腰",
           "nationality": "中国",
           "age": "19-136",
@@ -403,11 +439,11 @@
           "nationality": "中国",
           "age": "20-000",
           "substitutedAt": 74,
-          "substitutedFor": "冯伯元"
+          "substitutedFor": "冯博轩"
         },
         {
           "number": 59,
-          "name": "肖立嵘",
+          "name": "肖力荣",
           "position": "前锋",
           "nationality": "中国",
           "age": "21-051",
@@ -422,6 +458,30 @@
           "age": "19-047",
           "substitutedAt": 93,
           "substitutedFor": "宋岳"
+        },
+        {
+          "number": 33,
+          "name": "曹海清",
+          "position": "未知",
+          "nationality": "中国"
+        },
+        {
+          "number": 1,
+          "name": "葛彭",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 26,
+          "name": "黄子豪",
+          "position": "门将",
+          "nationality": "中国"
+        },
+        {
+          "number": 15,
+          "name": "温家宝",
+          "position": "未知",
+          "nationality": "中国"
         }
       ]
     }
@@ -543,17 +603,17 @@
       "type": "substitution",
       "team": "away",
       "playerIn": "孙康博",
-      "playerOut": "冯伯元",
-      "description": "大连英博孙康博替换冯伯元上场"
+      "playerOut": "冯博轩",
+      "description": "大连英博孙康博替换冯博轩上场"
     },
     {
       "minute": 75,
       "minute_extra": 0,
       "type": "substitution",
       "team": "away",
-      "playerIn": "肖立嵘",
+      "playerIn": "肖力荣",
       "playerOut": "阿奇姆彭",
-      "description": "大连英博肖立嵘替换阿奇姆彭上场"
+      "description": "大连英博肖力荣替换阿奇姆彭上场"
     },
     {
       "minute": 77,
@@ -643,6 +703,21 @@
       "name": "红牌",
       "home": 0,
       "away": 1
+    },
+    {
+      "name": "期望进球数 (xG)",
+      "home": 4,
+      "away": 1.02
+    },
+    {
+      "name": "绝佳机会",
+      "home": 7,
+      "away": 2
+    },
+    {
+      "name": "对方禁区内触球次数",
+      "home": 43,
+      "away": 10
     }
   ],
   "summary": "2026赛季中超第18轮，上海海港主场1-1战平大连英博。第22分钟，大连英博获得点球机会，队长斯坦丘主罚命中，帮助客队1-0取得领先。下半场尾声阶段风云突变，第85分钟大连英博佩德罗·德尔加多领到第二张黄牌被红牌罚下，随后第86分钟上海海港魏震主罚点球破门失败。但在伤停补时第91分钟，上海海港抓住机会，由替补登场的李新翔接刘祝润助攻绝平比分。最终上海海港主场1-1大连英博，双方各取一分。",
