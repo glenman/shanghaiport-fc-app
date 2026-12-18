@@ -1,0 +1,20 @@
+/* theme: port-red — 上海海港主题（深色运动风） */
+/* 配色源: 上海海港官网红 #c00010 / 深红 #a0000e / 金 #ffd700，背景对齐网站深色 #1a1a1a */
+:root{
+  --bg:#121214;--bg-soft:#1a1a1c;--surface:#1e1e21;--surface-2:#26262a;
+  --border:rgba(255,255,255,.09);--border-strong:rgba(255,255,255,.18);
+  --text-1:#f5f5f6;--text-2:#b9b9c0;--text-3:#82828b;
+  --accent:#e60019;--accent-2:#ff4757;--accent-3:#ffd700;
+  --good:#22c55e;--warn:#fbbf24;--bad:#ef4444;
+  --grad:linear-gradient(135deg,#c00010,#ff2d3f 60%,#ff4757);
+  --grad-soft:linear-gradient(135deg,rgba(192,0,16,.22),rgba(255,71,87,.1));
+  --radius:10px;--radius-sm:6px;--radius-lg:18px;
+  --shadow:0 8px 26px rgba(0,0,0,.45);
+  --shadow-lg:0 18px 50px rgba(0,0,0,.55);
+  --font-sans:'Noto Sans SC','Inter',-apple-system,sans-serif;
+  --font-display:'Archivo Black','Noto Sans SC',sans-serif;
+}
+.card{border:1px solid var(--border);background:rgba(30,30,33,.92)}
+.kicker{color:var(--accent-2);text-transform:uppercase;letter-spacing:.14em;font-weight:700}
+.h1,.h2{font-family:var(--font-display);font-weight:400;letter-spacing:.01em}
+.divider-accent{background:var(--grad)}

@@ -107,13 +107,33 @@ const App: React.FC = () => {
             <span className="menu-icon">📊</span>
             <span className="menu-text">进球助攻汇总</span>
           </div>
-          <div 
+          <div
             className={`menu-item ${activeTab === 'history' ? 'active' : ''}`}
             onClick={() => setActiveTab('history')}
           >
             <span className="menu-icon">📅</span>
             <span className="menu-text">历史比赛统计</span>
           </div>
+          <a
+            className="menu-item"
+            href={`${import.meta.env.BASE_URL}port-2026-review/port-2026-review.html`}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="2026赛季总结"
+          >
+            <span className="menu-icon">⭐</span>
+            <span className="menu-text">2026赛季总结</span>
+          </a>
+          <a
+            className="menu-item"
+            href={`${import.meta.env.BASE_URL}port-data-deck/port-data-deck.html`}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="网站介绍"
+          >
+            <span className="menu-icon">🎬</span>
+            <span className="menu-text">网站介绍</span>
+          </a>
         </nav>
       </aside>
       
