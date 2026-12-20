@@ -34,3 +34,6 @@ datafile/
 
 # Match data collection caches (抓取缓存与运行中间件)
 scripts/collect_match/cache/
+
+# 本地视频成品（大文件不入库）
+video/

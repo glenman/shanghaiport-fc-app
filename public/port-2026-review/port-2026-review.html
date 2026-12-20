@@ -63,6 +63,45 @@
 .gold-grad{background:linear-gradient(135deg,#ffd700,#ffb300 55%,#cd7f32);
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
 .cup-glow{text-shadow:0 0 30px rgba(255,215,0,.55),0 0 80px rgba(255,179,0,.3)}
+.fp{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:12px;font-weight:700;
+  color:#fff;background:rgba(192,0,16,.85);border:1px solid rgba(255,255,255,.25);
+  padding:3px 9px;border-radius:999px;box-shadow:0 3px 10px rgba(0,0,0,.4);z-index:2}
+.player-card{position:relative;z-index:1;background:rgba(30,30,33,.92);border:1px solid var(--border);
+  border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);overflow:hidden}
+.player-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
+.player-card .role{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3)}
+.player-card h4{margin:4px 0 8px;font-size:21px}
+.player-card .stat{font-family:var(--font-display);font-size:15px;color:#ff5a68}
+.player-card p{margin:8px 0 0;font-size:12.5px;line-height:1.6;color:var(--text-2)}
+.player-card .src{display:block;margin-top:8px;font-size:10.5px;color:var(--text-3)}
+.coach-photo{width:330px;border-radius:var(--radius);border:3px solid rgba(192,0,16,.55);
+  box-shadow:var(--shadow-lg),0 0 46px rgba(192,0,16,.32);object-fit:cover;position:relative;z-index:1}
+.trophy-photo{height:560px;width:auto;border-radius:var(--radius);border:3px solid rgba(255,215,0,.45);
+  box-shadow:var(--shadow-lg),0 0 56px rgba(255,179,0,.28);object-fit:cover;flex-shrink:0}
+.renew-figure{margin:20px auto 0;width:460px}
+.renew-figure img{width:100%;display:block;border-radius:var(--radius);border:1px solid var(--border);
+  box-shadow:var(--shadow)}
+.renew-figure figcaption{font-size:12px;color:var(--text-3);margin-top:8px;text-align:center}
+.coach-kv.compact .ck{padding:14px 18px}
+.coach-kv.compact .ck .num{font-size:28px}
+.coach-kv.compact .ck .sub{font-size:11.5px;margin-top:4px}
+.rival-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px;position:relative;z-index:1}
+.rival-card{position:relative;background:rgba(30,30,33,.92);border:1px solid var(--border);
+  border-radius:var(--radius);padding:14px 16px 12px;box-shadow:var(--shadow);overflow:hidden}
+.rival-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
+.rival-card .rh{display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700}
+.rival-card .rh .dim2{font-size:11px}
+.rival-card .rr{font-family:var(--font-display);font-size:21px;color:#ff5a68;margin-top:6px}
+.rival-card p{margin:6px 0 0;font-size:11.5px;line-height:1.55;color:var(--text-2)}
+.rival-card.gold::before{background:linear-gradient(180deg,#ffd700,#cd7f32)}
+.rival-card.gold .rr{color:#ffd700}
+.trophy-row{display:flex;justify-content:center;align-items:flex-end;gap:30px;margin-top:36px}
+.cup-item{display:flex;flex-direction:column;align-items:center;gap:7px}
+.cup-item img{height:128px;width:auto;filter:drop-shadow(0 10px 24px rgba(255,179,0,.3))}
+.cup-item span{font-size:12px;color:var(--text-2);font-weight:600;line-height:1.3}
+.cup-item span b{display:block;font-size:16px;color:#ffd700;font-family:var(--font-display);letter-spacing:.04em}
+.title-eagle{display:inline-block;height:20px;width:auto;vertical-align:-5px;margin-right:10px;opacity:.9;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.kicker{white-space:nowrap}
 </style>
 </head>
 <body data-themes="port-red,cinema-dark,minimal-white" data-theme-base="./_shared/themes/">
@@ -74,21 +113,23 @@
       <div class="slash"></div><div class="slash s2"></div><div class="slash s3"></div></div>
     <div style="position:relative;z-index:2;height:100%;display:flex;flex-direction:column;padding:64px 96px">
       <div class="deck-header" style="position:static;justify-content:flex-start;gap:18px">
-        <span style="display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--grad);align-items:center;justify-content:center;font-size:16px">🏆</span>
+        <img src="../images/shanghaiport_logo.jpg" alt="上海海港队徽" style="width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.35),0 4px 16px rgba(0,0,0,.5)">
         <span style="color:rgba(255,255,255,.72);font-weight:600;letter-spacing:.22em">SHANGHAI PORT FC · SEASON REVIEW 2026</span>
       </div>
       <div style="margin:auto 0">
         <p class="kicker anim-fade-down" data-anim="fade-down" style="font-size:15px;margin-bottom:20px">赛季总结 · 2026.03 — 2026.12</p>
-        <h1 class="h1 anim-rise-in" data-anim="rise-in" style="font-size:92px;max-width:22ch">
-          上海海港<br><span class="gradient-text">2026 赛季总结</span>
-        </h1>
+        <div style="display:flex;align-items:center;gap:44px">
+          <h1 class="h1 anim-rise-in" data-anim="rise-in" style="font-size:92px;max-width:22ch;margin-bottom:0">
+            上海海港<br><span class="gradient-text">2026 赛季总结</span>
+          </h1>
+          <img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="anim-fade-up" data-anim="fade-up" style="height:190px;width:auto;flex-shrink:0;filter:drop-shadow(0 12px 30px rgba(0,0,0,.55))">
+        </div>
         <p class="lede anim-fade-up" data-anim="fade-up" style="color:rgba(255,255,255,.75);margin-top:26px;font-size:24px">
-          四线征战 42 场，以一座足协杯金杯收官 —— 队史第二冠，决赛历史最大分差。
+          全年 42 场正式比赛，以一座足协杯金杯收官 —— 队史第二冠，决赛历史最大分差。
         </p>
       </div>
       <div class="deck-footer" style="position:static;color:rgba(255,255,255,.5)">
-        <span>主教练 · 凯文·穆斯卡特</span>
-        <span>上海海港数据查询系统</span>
+        <span>基于上海海港数据查询系统分析汇总</span>
       </div>
     </div>
     <div class="notes">封面：2026 赛季总结。海港全年四线作战 42 场正式比赛，最终在 12 月 6 日足协杯决赛 5-1 击败云南玉昆捧杯，是队史第二座足协杯冠军。</div>
@@ -96,7 +137,7 @@
 
   <!-- 2. 赛季时间线 -->
   <section class="slide" data-deck-label="赛季时间线" style="--bg-texture:radial-gradient(60% 50% at 85% 15%,rgba(192,0,16,.1),transparent 70%)">
-    <p class="kicker">Timeline · 赛季时间线</p>
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Timeline · 赛季时间线</p>
     <h2 class="h2">从亚军开局，到冠军收官</h2>
     <div class="tl anim-stagger-list" data-anim-target style="margin-top:48px">
       <div class="row">
@@ -114,44 +155,21 @@
       <span class="lbl">全年</span>
       <span class="flowtext">正式比赛 42 场 <span class="sep">·</span> 22 胜 9 平 11 负 <span class="sep">·</span> 进 86 球 失 55 球 <span class="sep">·</span> 1 座冠军奖杯</span>
     </div>
-    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="2" data-total="10"></span></div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="2" data-total="20"></span></div>
     <div class="notes">时间线概览全年：3 月初超级杯 0-2 憾负国安；中超 3 月至 11 月最终第 5；亚冠精英跨年进行中；12 月 6 日足协杯决赛 5-1 大胜云南玉昆捧杯，34578 名观众现场见证。</div>
   </section>
 
-  <!-- 3. 主教练 -->
-  <section class="slide" data-deck-label="主教练" style="--bg-texture:radial-gradient(55% 45% at 8% 90%,rgba(192,0,16,.09),transparent 70%)">
-    <div class="pitch"><div class="glow"></div><div class="jersey-num" style="font-size:300px;bottom:-46px">M</div></div>
-    <p class="kicker" style="position:relative;z-index:1">Head Coach · 主教练</p>
-    <h2 class="coach-name anim-fade-up" data-anim="fade-up" style="position:relative;z-index:1;margin:0">凯文·穆斯卡特</h2>
-    <p class="lede anim-fade-up" data-anim="fade-up" style="position:relative;z-index:1;margin-top:10px">
-      Kevin Muscat · 澳大利亚籍 · 2024 年初入主球队，连夺 2024、2025 两届中超冠军，2026 赛季继续带队四线征战
-    </p>
-    <div class="coach-kv anim-stagger-list" data-anim-target>
-      <div class="ck"><p class="eyebrow">全年执教</p><div class="num gradient-text"><span class="counter" data-to="42">0</span> 场</div><p class="sub">超级杯 1 + 中超 30 + 亚冠 6 + 足协杯 5</p></div>
-      <div class="ck"><p class="eyebrow">胜场</p><div class="num gradient-text"><span class="counter" data-to="22">0</span> 胜</div><p class="sub">胜率 52.4%，另有 9 平 11 负</p></div>
-      <div class="ck"><p class="eyebrow">进攻产出</p><div class="num gradient-text"><span class="counter" data-to="86">0</span> 球</div><p class="sub">场均 2.05 球，四线火力均衡</p></div>
-      <div class="ck" style="border-color:rgba(255,215,0,.4)"><p class="eyebrow" style="color:#ffd700">赛季冠军</p><div class="num gold-grad cup-glow">1 座</div><p class="sub">中国足协杯冠军 🏆</p></div>
-    </div>
-    <div class="ops-strip anim-fade-up" data-anim="fade-up">
-      <span class="lbl">执教轨迹</span>
-      <span class="flowtext">上半程外援伤病困扰仅积 17 分 <span class="sep">→</span> 中期坚持轮换与年轻化 <span class="sep">→</span> 下半程率队反弹 33 分并以足协杯夺冠收官</span>
-    </div>
-    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="3" data-total="10"></span></div>
-    <div class="notes">主教练穆斯卡特：2024 年上任以来第三年。本季 42 场 22 胜、86 球。上半程外援伤病导致积分被动，下半程调整得当强势反弹，最终以足协杯冠军为赛季正名。</div>
-  </section>
 
-  <!-- 4. 四线成绩 -->
+  <!-- 3. 球队成绩 -->
   <section class="slide" data-deck-label="球队成绩">
-    <div class="pitch"><div class="glow"></div><div class="jersey-num">4</div></div>
-    <p class="kicker" style="position:relative;z-index:1">Results · 球队成绩</p>
-    <h2 class="h2" style="position:relative;z-index:1">四线作战 · 一冠一亚</h2>
-    <div class="grid anim-stagger-list" data-anim-target style="grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px;position:relative;z-index:1">
-      <div class="mod-card"><span class="ic">🥈</span><h4>超级杯</h4>
-        <p>0-2 负北京国安，屈居亚军，新赛季首战失利为全年埋下伏笔。</p><span class="tag">亚军 · 1 场</span></div>
+    <div class="pitch"><div class="glow"></div><div class="jersey-num">3</div></div>
+    <p class="kicker" style="position:relative;z-index:1"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Results · 球队成绩</p>
+    <h2 class="h2" style="position:relative;z-index:1">三线出击 · 一座金杯</h2>
+    <div class="grid anim-stagger-list" data-anim-target style="grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px;position:relative;z-index:1">
       <div class="mod-card"><span class="ic">⚽</span><h4>中超联赛</h4>
         <p>30 轮 14 胜 8 平 8 负积 50 分，最终排名第 5；大连英博夺冠。</p><span class="tag">第 5 名 · 50 分</span></div>
       <div class="mod-card"><span class="ic">🌏</span><h4>亚冠精英联赛</h4>
-        <p>联赛阶段 6 轮 3 胜 1 平 2 负积 10 分，进 17 失 13，晋级淘汰赛阶段。</p><span class="tag">进行中 · 积 10 分</span></div>
+        <p>联赛阶段 6 轮 3 胜 1 平 2 负积 10 分，进 17 失 13，尚余两轮，跨年进行中。</p><span class="tag">进行中 · 积 10 分</span></div>
       <div class="mod-card gold"><span class="ic">🏆</span><h4 class="gold-text">足协杯</h4>
         <p>5 战全胜、进 13 失 3；决赛 5-1 大胜云南玉昆，队史第二冠。</p><span class="tag">冠军 · 5 战 5 胜</span></div>
     </div>
@@ -159,20 +177,20 @@
       <span class="lbl">亮点</span>
       <span class="flowtext">足协杯 5 战全胜仅失 3 球 <span class="sep">·</span> 决赛 5-1 创足协杯决赛历史最大分差 <span class="sep">·</span> 中超下半程 33 分为积分榜前段最佳冲刺之一</span>
     </div>
-    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="4" data-total="10"></span></div>
-    <div class="notes">四线成绩一览：超级杯亚军、中超第 5、亚冠精英联赛阶段积 10 分（跨年待续）、足协杯冠军。重点讲足协杯的五战全胜与决赛大胜。</div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="3" data-total="20"></span></div>
+    <div class="notes">三线成绩一览：中超第 5、亚冠精英联赛阶段积 10 分（跨年待续）、足协杯冠军。重点讲足协杯的五战全胜与决赛大胜。</div>
   </section>
 
-  <!-- 5. 中超复盘 -->
+  <!-- 4. 中超复盘 -->
   <section class="slide" data-deck-label="中超复盘" style="--bg-texture:radial-gradient(55% 45% at 90% 10%,rgba(192,0,16,.09),transparent 70%)">
-    <p class="kicker">League Review · 中超复盘</p>
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">League Review · 中超复盘</p>
     <h2 class="h2">一个赛季的两副面孔</h2>
     <div class="vs anim-stagger-list" data-anim-target style="margin-top:34px">
       <div class="side card bad-side"><h3>上半程 · 17 分</h3>
-        <ul><li>外援接连伤病，阵容深度受考验</li><li>积分一度滑落中游</li><li>进攻端磨合不畅，胜场偏少</li></ul></div>
+        <ul><li>外援接连伤病，阵容深度受考验</li><li>积分一度滑落下游</li><li>进攻端结构性问题，胜场偏少</li></ul></div>
       <div class="mid">⟷</div>
       <div class="side card good-side"><h3>下半程 · 33 分</h3>
-        <ul><li>伤员回归 + 年轻球员成长，强势反弹</li><li>冲刺期连胜，重返积分榜上半区</li><li>末段稳定收官，锁定第 5 名</li></ul></div>
+        <ul><li>补报梅伦多，解决进攻端串联，升级阵型</li><li>伤员回归 + 年轻球员成长，强势反弹</li><li>冲刺期连胜，重返积分榜上半区</li><li>末段稳定收官，锁定第 5 名</li></ul></div>
     </div>
     <div class="coach-kv anim-stagger-list" data-anim-target>
       <div class="ck"><p class="eyebrow">战绩</p><div class="num" style="font-size:34px">14胜 8平 8负</div><p class="sub">30 轮积 50 分</p></div>
@@ -180,13 +198,13 @@
       <div class="ck"><p class="eyebrow">最终排名</p><div class="num gradient-text" style="font-size:34px">第 5 名</div><p class="sub">冠军：大连英博（末轮逆转蓉城）</p></div>
       <div class="ck"><p class="eyebrow">队内中超射手王</p><div class="num" style="font-size:34px">莱昂纳多 14 球</div><p class="sub">全年各项赛事 16 球 10 助攻</p></div>
     </div>
-    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="5" data-total="10"></span></div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="4" data-total="20"></span></div>
     <div class="notes">中超复盘：上半程 17 分、下半程 33 分，是典型的"V 型赛季"。虽然最终仅列第 5，但下半程的反弹势头为足协杯夺冠奠定基础。</div>
   </section>
 
-  <!-- 6. 球队数据 -->
+  <!-- 5. 球队数据 -->
   <section class="slide" data-deck-label="球队数据">
-    <p class="kicker">Team Data · 球队数据</p>
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Team Data · 球队数据</p>
     <h2 class="h2">42 场正式比赛的数字画像</h2>
     <div class="grid g4 mt-l anim-stagger-list" data-anim-target>
       <div class="card card-accent"><p class="eyebrow">正式比赛</p>
@@ -198,48 +216,396 @@
       <div class="card card-accent"><p class="eyebrow">进球 / 失球</p>
         <div style="font-size:64px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="86">0</span> : 55</div>
         <p class="dim">场均进球 2.05，火力四线均衡</p></div>
-      <div class="card card-accent"><p class="eyebrow">出场王</p>
+      <div class="card card-accent"><p class="eyebrow">出场王（场次）</p>
         <div style="font-size:44px;font-weight:800;font-family:var(--font-display);margin-top:6px">维塔尔</div>
-        <p class="dim">41 场 3,448 分钟，出场数全队第一</p></div>
+        <p class="dim">41 场全队第一 · 3,448 分钟（时间榜第三）</p></div>
     </div>
     <div class="ops-strip anim-fade-up" data-anim="fade-up">
-      <span class="lbl">铁人榜</span>
-      <span class="flowtext">颜骏凌 40 场 3,600 分钟全勤首发 <span class="sep">·</span> 魏震 40 场 3,485 分钟 <span class="sep">·</span> 杨希（U21）39 场 3,128 分钟 <span class="sep">·</span> 刘祝润 38 场</span>
+      <span class="lbl">出场时间榜</span>
+      <span class="flowtext">颜骏凌 3,600 分钟（40 场全部首发打满，仅缺 2 场足协杯）<span class="sep">·</span> 魏震 3,485 分钟 <span class="sep">·</span> 维塔尔 3,448 分钟 <span class="sep">·</span> 杨希（U21）3,128 分钟</span>
     </div>
     <div class="ops-strip anim-fade-up" data-anim="fade-up" style="margin-top:14px">
       <span class="lbl">纪律</span>
       <span class="flowtext">黄牌最多：魏震 10 张 <span class="sep">·</span> 红牌 4 张（吾米提江、安佩姆、张源、岳鑫各 1）</span>
     </div>
-    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="6" data-total="10"></span></div>
-    <div class="notes">球队数据：42 场 22 胜、进 86 失 55。维塔尔以 41 场成为出场王；颜骏凌 3600 分钟全勤首发，36 岁仍是铁打主力。</div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="5" data-total="20"></span></div>
+    <div class="notes">球队数据：42 场（超级杯 1 + 中超 30 + 足协杯 5 + 亚冠 6）22 胜、进 86 失 55。维塔尔 41 场为出场场次王（仅缺足协杯第 4 轮）；出场时间第一是颜骏凌（3,600 分钟，除 2 场足协杯外全部首发打满），36 岁仍是铁打主力。</div>
   </section>
 
-  <!-- 7. 核心球员 -->
-  <section class="slide" data-deck-label="核心球员">
-    <div class="pitch"><div class="glow"></div><div class="jersey-num" style="font-size:300px;bottom:-40px">FC</div></div>
-    <p class="kicker" style="position:relative;z-index:1">Squad · 核心球员</p>
-    <h2 class="h2" style="position:relative;z-index:1">这支海港的骨架</h2>
+  <!-- 6. 数字看海港·里程碑 -->
+  <section class="slide" data-deck-label="数字看海港·里程碑" style="--bg-texture:radial-gradient(60% 50% at 90% 88%,rgba(192,0,16,.1),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Milestones · 数字看海港 ①</p>
+    <h2 class="h2">里程碑之年：600 场、300 球与队史 700 场</h2>
+    <div class="grid g2 anim-stagger-list" data-anim-target style="margin-top:26px;position:relative;z-index:1">
+      <div class="mod-card" style="padding:28px 30px">
+        <div class="row" style="gap:18px;align-items:baseline">
+          <div class="num gradient-text" style="font-family:var(--font-display);font-size:96px;line-height:1"><span class="counter" data-to="600">0</span></div>
+          <h4 style="margin:0;font-size:22px">王燊超 · 队史出场纪录</h4>
+        </div>
+        <p style="margin-top:12px;font-size:14.5px;line-height:1.7;color:var(--text-2)">
+          2026.11.08 中超第 30 轮 6-1 辽宁铁人，替补登场完成 <b>第 600 场</b>。<br>
+          生涯 601 场：中超 362 · 亚冠两级 77 · 中甲 126 · 杯赛 36，另有 40 球 31 助攻。
+        </p>
+        <span class="tag">崇明一期 · 队史出场第一人</span>
+      </div>
+      <div class="mod-card gold" style="padding:28px 30px">
+        <div class="row" style="gap:18px;align-items:baseline">
+          <div class="num gold-grad cup-glow" style="font-family:var(--font-display);font-size:96px;line-height:1"><span class="counter" data-to="300">0</span></div>
+          <h4 style="margin:0;font-size:22px" class="gold-text">武磊 · 职业生涯进球</h4>
+        </div>
+        <p style="margin-top:12px;font-size:14.5px;line-height:1.7;color:var(--text-2)">
+          2026.11.20 足协杯半决赛 30' 点球攻破北京国安，打进 <b>生涯第 300 球</b>。<br>
+          构成：海港 248 + 西班牙人 16 + 国家队 36 —— 二十年生涯，一朝圆整。<br>
+          同季达成<b>海港生涯第 450 场</b>（现 472 场，队史第三），5.06 中超第 10 轮达成。
+        </p>
+        <span class="tag">11.20 半决赛 · 通往冠军之路</span>
+      </div>
+    </div>
+    <div class="coach-kv anim-stagger-list" data-anim-target style="grid-template-columns:repeat(3,1fr);margin-top:22px">
+      <div class="ck" style="border-color:rgba(255,215,0,.4)"><p class="eyebrow" style="color:#ffd700">队史第 700 场</p><div class="num gold-grad" style="font-size:30px">11.24 vs 武里南联</div><p class="sub">亚冠 3-1 主场告捷，21 年队史正式比赛场次破七百</p></div>
+      <div class="ck"><p class="eyebrow">防线中坚</p><div class="num" style="font-size:30px">魏震生涯 200 场</div><p class="sub">2026 第 8 次出场达成，现 232 场 · 三中卫基石</p></div>
+      <div class="ck"><p class="eyebrow">五十场关口 ×4</p><div class="num" style="font-size:30px">年内四人过 50</div><p class="sub">维塔尔 · 莱昂纳多（另跨生涯 30 球）· 李新翔、吾米提江（U21）</p></div>
+    </div>
+    <div class="coach-kv anim-stagger-list" data-anim-target style="grid-template-columns:repeat(3,1fr);margin-top:18px">
+      <div class="ck"><p class="eyebrow">中超百场 ×2</p><div class="num" style="font-size:26px">李帅 · 蒋光太</div><p class="sub">防线双子星同季达成中超 100 场里程碑</p></div>
+      <div class="ck"><p class="eyebrow">队史中超第 800 球</p><div class="num" style="font-size:26px">8.09 vs 重庆铜梁龙</div><p class="sub">2026.08.09 客战铜梁龙一役达成</p></div>
+      <div class="ck"><p class="eyebrow">主帅百场</p><div class="num" style="font-size:26px">5.15 执教第 100 场</div><p class="sub">2026.05.15 主场对阵浙江达成</p></div>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="6" data-total="20"></span></div>
+    <div class="notes">里程碑之年：王燊超 11.08 完成生涯 600 场（队史第一人）+ 生涯第 40 球；武磊 11.20 打进生涯第 300 球、海港生涯第 450 场（现 472 场队史第三）；11.24 亚冠 3-1 武里南联是队史第 700 场正式比赛；魏震生涯 200 场，维塔尔、莱昂纳多（生涯 30 球）、李新翔、吾米提江跨过 50 场关口；李帅、蒋光太同季达成中超百场；8.09 对阵重庆铜梁龙打进队史中超第 800 球；穆斯卡特 5.15 迎来执教海港第 100 场。</div>
+  </section>
+
+  <!-- 7. 数字看海港·赛季密码 -->
+  <section class="slide" data-deck-label="数字看海港·赛季密码" style="--bg-texture:radial-gradient(60% 50% at 8% 10%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Season Code · 数字看海港 ②</p>
+    <h2 class="h2">86 粒进球里的赛季密码</h2>
+    <div class="grid g4 mt-l anim-stagger-list" data-anim-target>
+      <div class="card card-accent"><p class="eyebrow">下半场进球</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="53">0</span> 粒</div>
+        <p class="dim">61% 的进球来自下半场 —— 典型的"下半场之师"</p></div>
+      <div class="card card-accent"><p class="eyebrow">80 分钟后进球</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="16">0</span> 粒</div>
+        <p class="dim">占 86 粒总进球的 19%，末段火力全联盟顶级</p></div>
+      <div class="card card-accent"><p class="eyebrow">零封场次</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="8">0</span> 场</div>
+        <p class="dim">42 场正式比赛，防线 8 次完封对手</p></div>
+      <div class="card card-accent"><p class="eyebrow">最大胜利</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)">6-1</div>
+        <p class="dim">11.08 vs 辽宁铁人，恰是王燊超 600 场之夜</p></div>
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up">
+      <span class="lbl">火力曲线</span>
+      <span class="flowtext">月度进球：3月 5 <span class="sep">→</span> 5月 10 <span class="sep">→</span> 8月 9 <span class="sep">→</span> 10月 11 <span class="sep">→</span> 11月 12 <span class="sep">→</span> 12月 6（决赛月）—— 与中超下半程 33 分的冲刺曲线完全同频</span>
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up" style="margin-top:14px">
+      <span class="lbl">关键词</span>
+      <span class="flowtext">落后翻盘 5 场（8 月三连逆转：铜梁龙、三镇、海牛）<span class="sep">·</span> 最快进球 13' 梅伦多（vs 浙江）<span class="sep">·</span> 最晚进球 94' 武磊（vs 蓉城）</span>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="7" data-total="20"></span></div>
+    <div class="notes">数字看海港之二：86 粒总进球中 53 粒（61%）在下半场、16 粒（19%）在 80 分钟后（口径：射手明细 84 粒含进球时间 + 2 粒乌龙）；月度火力从 3 月 5 球升至 11 月 12 球，与下半程 33 分反弹同频；5 场落后翻盘集中在 8 月反弹期。</div>
+  </section>
+
+  <!-- 8. 数字看海港·技术统计 -->
+  <section class="slide" data-deck-label="数字看海港·技术统计" style="--bg-texture:radial-gradient(60% 50% at 90% 10%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Match Stats · 数字看海港 ③</p>
+    <h2 class="h2">42 场技术统计：控制力画像</h2>
+    <div class="grid g4 mt-l anim-stagger-list" data-anim-target>
+      <div class="card card-accent"><p class="eyebrow">场均控球率</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="58.3">0</span>%</div>
+        <p class="dim">42 场全覆盖，压制型打法底色</p></div>
+      <div class="card card-accent"><p class="eyebrow">场均预期进球</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="1.7">0</span></div>
+        <p class="dim">40 场 xG 样本 1.69，总计 67.5</p></div>
+      <div class="card card-accent"><p class="eyebrow">总射门 / 场均</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="534">0</span></div>
+        <p class="dim">场均 12.7 次，射正场均 4.4 次</p></div>
+      <div class="card card-accent"><p class="eyebrow">场均绝佳机会</p>
+        <div style="font-size:56px;font-weight:800;font-family:var(--font-display)"><span class="counter gradient-text" data-to="3.2">0</span></div>
+        <p class="dim">全季 129 次，场均禁区内触球 25.7</p></div>
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up" style="margin-top:30px">
+      <span class="lbl">超额兑现</span>
+      <span class="flowtext">实际进球 86 vs 累计 xG 67.5 <span class="sep">→</span> 完成率 <b>127%</b>，把握机会能力远超机会产出 <span class="sep">·</span> 射门转化率 16.1%（86/534）</span>
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up" style="margin-top:14px">
+      <span class="lbl">单场极值</span>
+      <span class="flowtext">决赛 27 射门 · xG 4.32（12.06 vs 玉昆）<span class="sep">·</span> 最高控球 71%（4.21 vs 铜梁龙）<span class="sep">·</span> 单场 9 次绝佳机会（11.20 半决赛 vs 国安）</span>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="8" data-total="20"></span></div>
+    <div class="notes">技术统计总览：场均控球 58.3%、xG 1.69、射门 12.7。最大亮点是超额兑现——86 个实际进球远超 67.5 的 xG 总量，射门转化率 16.1%，说明锋线终结效率极高。</div>
+  </section>
+
+  <!-- 9. 数字看海港·分赛事画像 -->
+  <section class="slide" data-deck-label="数字看海港·分赛事画像" style="--bg-texture:radial-gradient(60% 50% at 10% 88%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">By Competition · 数字看海港 ④</p>
+    <h2 class="h2">分赛事画像：杯赛切换"碾压模式"</h2>
     <div class="grid anim-stagger-list" data-anim-target style="grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px;position:relative;z-index:1">
-      <div class="mod-card"><span class="ic">🔥</span><h4>锋线火力</h4>
-        <p><b>安佩姆</b> 17球6助（加纳）<br><b>莱昂纳多</b> 16球10助（巴西）<br><b>武磊</b> 9球4助 · <b>刘祝润</b> 8球5助</p><span class="tag">双子星 33 球</span></div>
-      <div class="mod-card"><span class="ic">⚙️</span><h4>中场引擎</h4>
-        <p><b>维塔尔</b> 8助 · 出场王 41 场<br><b>奥斯卡·梅伦多</b> 5助（西班牙）<br><b>让克劳德</b> 3球3助 · <b>格劳</b> 2球</p><span class="tag">外援+本土双核</span></div>
-      <div class="mod-card"><span class="ic">🛡️</span><h4>后防中坚</h4>
-        <p><b>颜骏凌</b> 40 场全勤 3,600 分钟<br><b>魏震</b> 40 场 · <b>李帅</b> 5 助攻<br><b>吾米提江</b> 35 场 · <b>蒋光太</b> 领衔</p><span class="tag">失球四线最少</span></div>
-      <div class="mod-card gold"><span class="ic">⭐</span><h4 class="gold-text">U21 新星</h4>
-        <p><b>杨希</b> 39 场 7 助攻（2005）<br><b>李新翔</b> 36 场 6 球（2005）<br><b>蒯纪闻</b> 16 场（2006）</p><span class="tag">未来可期</span></div>
+      <div class="mod-card"><span class="ic">🥈</span><h4>超级杯</h4>
+        <p>场均 xG 0.5 · 射门 7<br>低效一战，0-2 憾负。</p><span class="tag">1 场 · 赛季唯一哑火</span></div>
+      <div class="mod-card"><span class="ic">⚽</span><h4>中超 30 轮</h4>
+        <p>控球 58.8% · xG 1.6<br>射门 12.2 · 射正 4.5</p><span class="tag">联赛常态输出</span></div>
+      <div class="mod-card"><span class="ic">🌏</span><h4>亚冠精英 6 场</h4>
+        <p>控球 57.5% · xG 1.4<br>射门 13.5，客场亦敢压</p><span class="tag">洲级对抗不落下风</span></div>
+      <div class="mod-card gold"><span class="ic">🏆</span><h4 class="gold-text">足协杯 5 战</h4>
+        <p>场均 xG 3.3 · 射门 16.3<br>角球 10.5 —— 全维度翻倍</p><span class="tag">碾压模式 · 夺冠密码</span></div>
+    </div>
+    <div class="coach-kv anim-stagger-list" data-anim-target style="grid-template-columns:repeat(3,1fr);margin-top:22px">
+      <div class="ck"><p class="eyebrow">足协杯火力</p><div class="num gold-grad" style="font-size:34px">进 13 失 3</div><p class="sub">5 战全胜（含点球战 1 场），场均净胜 2.0 球</p></div>
+      <div class="ck"><p class="eyebrow">决赛之夜</p><div class="num gold-grad" style="font-size:34px">27 射 · xG 4.32</div><p class="sub">对手仅 0.67，全场单方面压制</p></div>
+      <div class="ck"><p class="eyebrow">杯赛启示</p><div class="num" style="font-size:34px">强度切换</div><p class="sub">对阵低级别对手时进攻效率骤增，深度碾压</p></div>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="9" data-total="20"></span></div>
+    <div class="notes">分赛事画像：足协杯 5 场场均 xG 3.3、射门 16.2、角球 10.5，全面高于联赛输出——杯赛切换碾压模式是夺冠的直接原因；超级杯则是全年唯一低效场次。</div>
+  </section>
+
+  <!-- 10. 数字看海港·主客场 -->
+  <section class="slide" data-deck-label="数字看海港·主客场" style="--bg-texture:radial-gradient(55% 45% at 92% 85%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Home / Away · 数字看海港 ⑤</p>
+    <h2 class="h2">主客场反差：客场的"效率之王"</h2>
+    <div class="vs anim-stagger-list" data-anim-target style="margin-top:30px">
+      <div class="side card" style="border-top:3px solid var(--accent)"><h3>主场 21 场</h3>
+        <ul><li>9 胜 7 平 5 负，胜率 43%</li><li>进 42 失 23</li><li>场均控球 61.6% · 场均 xG 1.99</li><li>阵地压制多，但平局偏多</li></ul></div>
+      <div class="mid">VS</div>
+      <div class="side card good-side"><h3>客场 21 场</h3>
+        <ul><li><b>12 胜 3 平 6 负，胜率 57%</b></li><li>进 44 失 32（进球多于主场）</li><li>场均控球 55.0% · 场均 xG 仅 1.38</li><li>让出球权打效率，反击更锋利</li></ul></div>
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up" style="margin-top:28px">
+      <span class="lbl">低控球不败</span>
+      <span class="flowtext">控球率低于 50% 的 4 场比赛：<b>2 胜 2 平 0 负</b> —— 放低身段收缩反击时，球队反而更难被击败</span>
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up" style="margin-top:14px">
+      <span class="lbl">效率差</span>
+      <span class="flowtext">客场 xG 比主场少 0.61，进球却多 2 个 <span class="sep">·</span> 客场射门转化率显著更高 —— 典型的"控球让分、效率取胜"</span>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="10" data-total="20"></span></div>
+    <div class="notes">主客场反差：客场胜率 57% 高于主场 43%，控球更少但进球更多——客场收缩反击的效率足球。控球低于五成的 4 场 2 胜 2 平保持不败。主场数据含 7.21 足协杯点球战（常规时间 1-1）。</div>
+  </section>
+
+  <!-- 11. 数字看海港·积分走势 -->
+  <section class="slide" data-deck-label="数字看海港·积分走势" style="--bg-texture:radial-gradient(60% 50% at 90% 12%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Points Curve · 数字看海港 ⑥</p>
+    <h2 class="h2">中超积分走势：一条越走越陡的曲线</h2>
+    <div style="position:relative;z-index:1;margin-top:14px;background:rgba(30,30,33,.92);border:1px solid var(--border);border-radius:var(--radius);padding:14px 24px 4px;box-shadow:var(--shadow)">
+      <svg viewBox="0 0 900 340" style="width:100%;height:330px;display:block" aria-hidden="true">
+        <defs>
+          <linearGradient id="agrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e60019" stop-opacity=".45"/>
+            <stop offset="1" stop-color="#e60019" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="lgrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#c00010"/>
+            <stop offset="1" stop-color="#ff4757"/>
+          </linearGradient>
+        </defs>
+        <rect x="628.6" y="20" width="251.4" height="280" fill="rgba(255,215,0,.07)"/>
+        <line x1="475" y1="20" x2="475" y2="300" stroke="rgba(255,255,255,.28)" stroke-dasharray="6 6"/>
+        <line x1="70" y1="300" x2="880" y2="300" stroke="rgba(255,255,255,.25)"/>
+        <g stroke="rgba(255,255,255,.08)">
+          <line x1="70" y1="250.9" x2="880" y2="250.9"/><line x1="70" y1="201.8" x2="880" y2="201.8"/>
+          <line x1="70" y1="152.7" x2="880" y2="152.7"/><line x1="70" y1="103.6" x2="880" y2="103.6"/>
+          <line x1="70" y1="54.5" x2="880" y2="54.5"/>
+        </g>
+        <g fill="rgba(255,255,255,.45)" font-size="12" font-family="var(--font-sans)">
+          <text x="56" y="304">0</text><text x="56" y="255">10</text><text x="56" y="206">20</text>
+          <text x="56" y="157">30</text><text x="56" y="108">40</text><text x="56" y="59">50</text>
+          <text x="70" y="322">第1轮</text><text x="182" y="322">5</text><text x="321" y="322">10</text>
+          <text x="461" y="322">15</text><text x="601" y="322">20</text><text x="740" y="322">25</text>
+          <text x="872" y="322">30</text>
+        </g>
+        <path d="M70.0 300.0L97.9 285.3L125.9 285.3L153.8 270.5L181.7 270.5L209.7 265.6L237.6 265.6L265.5 250.9L293.4 250.9L321.4 246.0L349.3 241.1L377.2 236.2L405.2 221.5L433.1 216.5L461.0 216.5L489.0 201.8L516.9 201.8L544.8 196.9L572.8 182.2L600.7 182.2L628.6 167.5L656.6 152.7L684.5 147.8L712.4 133.1L740.3 118.4L768.3 113.5L796.2 98.7L824.1 84.0L852.1 69.3L880.0 54.5L880.0 300L70.0 300Z" fill="url(#agrad)"/>
+        <path class="anim-path-draw" d="M70.0 300.0L97.9 285.3L125.9 285.3L153.8 270.5L181.7 270.5L209.7 265.6L237.6 265.6L265.5 250.9L293.4 250.9L321.4 246.0L349.3 241.1L377.2 236.2L405.2 221.5L433.1 216.5L461.0 216.5L489.0 201.8L516.9 201.8L544.8 196.9L572.8 182.2L600.7 182.2L628.6 167.5L656.6 152.7L684.5 147.8L712.4 133.1L740.3 118.4L768.3 113.5L796.2 98.7L824.1 84.0L852.1 69.3L880.0 54.5" fill="none" stroke="url(#lgrad)" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="880" cy="54.5" r="6" fill="#ffd700"/>
+        <text x="856" y="40" fill="#ffd700" font-size="16" font-weight="700">50分</text>
+        <text x="475" y="36" fill="rgba(255,255,255,.5)" font-size="13">半程分界 · 17分</text>
+        <text x="754" y="36" fill="rgba(255,215,0,.8)" font-size="13">最后10轮 +26分</text>
+      </svg>
+    </div>
+    <div class="coach-kv compact anim-stagger-list" data-anim-target style="grid-template-columns:repeat(4,1fr);margin-top:16px">
+      <div class="ck"><p class="eyebrow">上半程 15 轮</p><div class="num gradient-text" style="font-size:34px">17 分</div><p class="sub">伤病拖累，一度跌出上半区</p></div>
+      <div class="ck"><p class="eyebrow">下半程 15 轮</p><div class="num gradient-text" style="font-size:34px">33 分</div><p class="sub">同期位列联赛前列的冲刺产出</p></div>
+      <div class="ck"><p class="eyebrow">最长连胜</p><div class="num" style="font-size:34px">4 场</div><p class="sub">下半程两波连胜奠定反弹</p></div>
+      <div class="ck"><p class="eyebrow">最后 10 轮</p><div class="num gold-grad cup-glow" style="font-size:34px">26 分</div><p class="sub">6胜2平2负收官，状态巅峰</p></div>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="11" data-total="20"></span></div>
+    <div class="notes">积分走势：前 15 轮 17 分、后 15 轮 33 分，逐 5 轮积分段 6/5/6/7/13/13——最后 10 轮抢下 26 分是全年状态巅峰的直接体现。</div>
+  </section>
+
+  <!-- 12. 数字看海港·攻防净值 -->
+  <section class="slide" data-deck-label="数字看海港·攻防净值" style="--bg-texture:radial-gradient(55% 45% at 8% 88%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">xG Balance &amp; Big Games · 数字看海港 ⑦</p>
+    <h2 class="h2">攻防净值，与强强对话的含金量</h2>
+    <div class="coach-kv anim-stagger-list" data-anim-target>
+      <div class="ck"><p class="eyebrow">进攻 xG</p><div class="num gradient-text" style="font-size:40px"><span class="counter" data-to="67.5">0</span></div><p class="sub">40 场样本累计预期进球</p></div>
+      <div class="ck"><p class="eyebrow">防守 xGA</p><div class="num" style="font-size:40px"><span class="counter" data-to="51.5">0</span></div><p class="sub">对手累计预期进球</p></div>
+      <div class="ck"><p class="eyebrow">预期净胜 xGD</p><div class="num gradient-text" style="font-size:40px">+16.0</div><p class="sub">模型口径下的净优势</p></div>
+      <div class="ck"><p class="eyebrow">实际净胜</p><div class="num gold-grad cup-glow" style="font-size:40px">+31</div><p class="sub">远超模型：锋线超额兑现 +18.5 球</p></div>
+    </div>
+    <div class="rival-grid anim-stagger-list" data-anim-target>
+      <div class="rival-card"><div class="rh">vs 上海申花 <span class="dim2">同城德比</span></div>
+        <div class="rr">2 战 1 胜 1 负</div>
+        <p>中超客 0-1 遭遇战告负 → 第 20 轮主场 <b>2-0</b> 完胜德比，完成复仇。</p></div>
+      <div class="rival-card"><div class="rh">vs 北京国安 <span class="dim2">联赛季军</span></div>
+        <div class="rr">4 战 1 胜 2 平 1 负</div>
+        <p>超级杯 0-2 憾负、中超两回合全平；足协杯半决赛 <b>2-0</b> 淘汰对手（武磊第 300 球之夜）。</p></div>
+      <div class="rival-card"><div class="rh">vs 山东泰山 <span class="dim2">传统豪门</span></div>
+        <div class="rr">3 战 1 胜 1 平 1 负</div>
+        <p>中超主客场无胜；足协杯第 6 轮客场 <b>3-0</b> 完胜，成为 343 变阵的战术分水岭。</p></div>
+      <div class="rival-card gold"><div class="rh">vs 成都蓉城 <span class="dim2">联赛亚军</span></div>
+        <div class="rr">2 战双杀 · 4-0</div>
+        <p>中超客场 1-0、主场 3-0，对联赛亚军双杀零封——赛季含金量最高的两场胜利。</p></div>
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up">
+      <span class="lbl">解读</span>
+      <span class="flowtext">对最终前四合计 8 战 4 胜 3 平 1 负、进 9 失 5（唯一败仗是客场 0-1 冠军英博） <span class="sep">·</span> xGD +16 踢出 +31 净胜，终结效率是最大溢价来源 <span class="sep">·</span> 8 场失利中 6 场来自积分榜下半区 —— 不惧强敌，阴沟翻船</span>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="12" data-total="20"></span></div>
+    <div class="notes">攻防净值：xG 67.5 / xGA 51.5 / xGD +16，实际净胜 +31——超额来自进攻端 +18.5 终结溢价。强队对话：申花德比先负后胜、国安足协杯半决赛复仇、泰山 3-0 是战术分水岭、蓉城双杀零封含金量最高；对前四 8 战 4 胜 3 平 1 负（客负冠军英博），8 场失利中 6 场来自下半区。</div>
+  </section>
+
+  <!-- 13. 数字看海港·防守与深度 -->
+  <section class="slide" data-deck-label="数字看海港·防守与深度" style="--bg-texture:radial-gradient(55% 45% at 92% 85%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Defence &amp; Depth · 数字看海港 ⑧</p>
+    <h2 class="h2">失球的时段密码，与年轻人的时间</h2>
+    <div class="grid g2 mt-l anim-stagger-list" data-anim-target style="position:relative;z-index:1;align-items:stretch">
+      <div class="card card-accent" style="padding:24px 28px">
+        <h3 style="margin:0 0 14px;font-size:21px">失球时段分布（55 球）</h3>
+        <div style="display:flex;align-items:flex-end;gap:14px;height:170px;padding:0 6px">
+          <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="dim" style="font-size:13px">7</span><div style="width:100%;height:56px;background:rgba(230,0,25,.45);border-radius:4px 4px 0 0"></div><span class="dim" style="font-size:11px">1-15'</span></div>
+          <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="dim" style="font-size:13px">7</span><div style="width:100%;height:56px;background:rgba(230,0,25,.45);border-radius:4px 4px 0 0"></div><span class="dim" style="font-size:11px">16-30'</span></div>
+          <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="dim" style="font-size:13px">4</span><div style="width:100%;height:32px;background:rgba(230,0,25,.45);border-radius:4px 4px 0 0"></div><span class="dim" style="font-size:11px">31-45'</span></div>
+          <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="dim" style="font-size:13px">13</span><div style="width:100%;height:104px;background:var(--grad);border-radius:4px 4px 0 0"></div><span class="dim" style="font-size:11px">46-60'</span></div>
+          <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="dim" style="font-size:13px">12</span><div style="width:100%;height:96px;background:var(--grad);border-radius:4px 4px 0 0"></div><span class="dim" style="font-size:11px">61-75'</span></div>
+          <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><span class="dim" style="font-size:13px">12</span><div style="width:100%;height:96px;background:var(--grad);border-radius:4px 4px 0 0"></div><span class="dim" style="font-size:11px">76-90'</span></div>
+        </div>
+        <p class="dim" style="font-size:13px;margin:14px 0 0">下半场失球 37 个（67%）—— 与"80 分钟后进 16 球"互为镜像：末段是海港的时段，也是消耗战软肋</p>
+      </div>
+      <div class="coach-kv anim-stagger-list" data-anim-target style="grid-template-columns:repeat(2,1fr);margin-top:0;display:grid;gap:18px">
+        <div class="ck"><p class="eyebrow">零封场次</p><div class="num gradient-text" style="font-size:34px">8 场</div><p class="sub">42 战 8 次完封，失 55 球</p></div>
+        <div class="ck"><p class="eyebrow">点球得分</p><div class="num" style="font-size:34px">6 粒</div><p class="sub">武磊 3 · 莱昂纳多 / 魏震 / 维塔尔各 1</p></div>
+        <div class="ck"><p class="eyebrow">U21 出场时间</p><div class="num gold-grad cup-glow" style="font-size:34px">12.3%</div><p class="sub">5,140 / 41,795 分钟，杨希一人 3,128</p></div>
+        <div class="ck"><p class="eyebrow">轮换深度</p><div class="num" style="font-size:34px">34 人</div><p class="sub">38 人名单 34 人获得出场机会</p></div>
+      </div>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="13" data-total="20"></span></div>
+    <div class="notes">防守与深度：55 个失球中 37 个（67%）在下半场、76 分钟后占 22%，末段消耗战是防守软肋；点球进 6 粒；U21 球员吃下 12.3% 的出场时间，34 人出场体现轮换深度。</div>
+  </section>
+
+  <!-- 教练 -->
+  <!-- 14. 主教练 -->
+  <section class="slide" data-deck-label="主教练" style="--bg-texture:radial-gradient(55% 45% at 8% 90%,rgba(192,0,16,.09),transparent 70%)">
+    <div class="pitch"><div class="glow"></div><div class="jersey-num" style="font-size:300px;bottom:-46px">M</div></div>
+    <div class="row" style="align-items:stretch;gap:48px;position:relative;z-index:1">
+      <div style="flex:1;min-width:0">
+        <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Head Coach · 主教练</p>
+        <h2 class="coach-name anim-fade-up" data-anim="fade-up" style="margin:0">凯文·穆斯卡特</h2>
+        <p class="lede anim-fade-up" data-anim="fade-up" style="margin-top:8px;font-size:19px">
+          Kevin Muscat · 澳大利亚籍 · 2024 年初入主球队，连夺 2024、2025 两届中超冠军，2026 赛季再捧足协杯 —— 执教三季四冠
+        </p>
+        <div class="coach-kv anim-stagger-list" data-anim-target style="grid-template-columns:repeat(2,1fr);gap:18px;margin-top:24px">
+          <div class="ck"><p class="eyebrow">全年执教</p><div class="num gradient-text"><span class="counter" data-to="42">0</span> 场</div><p class="sub">超级杯 1 + 中超 30 + 亚冠 6 + 足协杯 5</p></div>
+          <div class="ck"><p class="eyebrow">胜场</p><div class="num gradient-text"><span class="counter" data-to="22">0</span> 胜</div><p class="sub">胜率 52.4%，另有 9 平 11 负</p></div>
+          <div class="ck"><p class="eyebrow">进攻产出</p><div class="num gradient-text"><span class="counter" data-to="86">0</span> 球</div><p class="sub">场均 2.05 球，四线火力均衡</p></div>
+          <div class="ck" style="border-color:rgba(255,215,0,.4)"><p class="eyebrow" style="color:#ffd700">赛季冠军</p><div class="num gold-grad cup-glow">1 座</div><p class="sub">中国足协杯冠军 🏆</p></div>
+        </div>
+      </div>
+      <img src="../images/muscat.jpg" alt="穆斯卡特" class="coach-photo anim-fade-right" data-anim="fade-right" style="width:450px;align-self:stretch;object-position:center 30%">
+    </div>
+    <div class="ops-strip anim-fade-up" data-anim="fade-up">
+      <span class="lbl">执教轨迹</span>
+      <span class="flowtext">赛季初在外援安排上有所欠缺 <span class="sep">→</span> 赛季中及时纠正错误，调整人员安排，并优化阵型 <span class="sep">→</span> 下半程率队反弹 33 分并以足协杯夺冠收官</span>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="14" data-total="20"></span></div>
+    <div class="notes">主教练穆斯卡特：2024 年上任以来第三年。本季 42 场 22 胜、86 球。上半程外援伤病导致积分被动，下半程调整得当强势反弹，最终以足协杯冠军为赛季正名。</div>
+  </section>
+
+  <!-- 15. 阵型解析 -->
+  <section class="slide" data-deck-label="阵型解析" style="--bg-texture:radial-gradient(55% 45% at 8% 10%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Tactics · 阵型解析</p>
+    <h2 class="h2">从摇摆到押注：343 的诞生</h2>
+    <div class="grid anim-stagger-list" data-anim-target style="grid-template-columns:380px 1fr;gap:24px;margin-top:16px;position:relative;z-index:1;align-items:stretch">
+      <div class="mod-card" style="padding:14px 18px 10px;display:flex;flex-direction:column">
+        <h4 style="margin:0 0 8px;font-size:15px">3-4-3 · 足协杯决赛阵容</h4>
+        <div style="position:relative;flex:1;min-height:330px;border-radius:8px;background:linear-gradient(180deg,#1c3a24 0%,#17402a 55%,#14351f 100%),repeating-linear-gradient(90deg,transparent 0 34px,rgba(255,255,255,.03) 34px 68px);overflow:hidden;border:1px solid rgba(255,255,255,.12)">
+          <svg style="position:absolute;inset:0;width:100%;height:100%" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="0" y1="50" x2="100" y2="50" stroke="rgba(255,255,255,.18)" stroke-width=".55" vector-effect="non-scaling-stroke"/>
+            <circle cx="50" cy="50" r="12" fill="none" stroke="rgba(255,255,255,.18)" stroke-width=".55" vector-effect="non-scaling-stroke"/>
+            <rect x="22" y="2" width="56" height="16" fill="none" stroke="rgba(255,255,255,.26)" stroke-width=".55" vector-effect="non-scaling-stroke"/>
+            <rect x="35" y="2" width="30" height="6.5" fill="none" stroke="rgba(255,255,255,.26)" stroke-width=".55" vector-effect="non-scaling-stroke"/>
+            <rect x="22" y="82" width="56" height="16" fill="none" stroke="rgba(255,255,255,.26)" stroke-width=".55" vector-effect="non-scaling-stroke"/>
+            <rect x="35" y="91.5" width="30" height="6.5" fill="none" stroke="rgba(255,255,255,.26)" stroke-width=".55" vector-effect="non-scaling-stroke"/>
+            <circle cx="50" cy="13" r=".9" fill="rgba(255,255,255,.3)"/>
+            <circle cx="50" cy="87" r=".9" fill="rgba(255,255,255,.3)"/>
+          </svg>
+          <div class="fp" style="left:50%;top:88%">颜骏凌</div>
+          <div class="fp" style="left:27%;top:72%">吾米提江</div>
+          <div class="fp" style="left:50%;top:76%">蒋光太</div>
+          <div class="fp" style="left:73%;top:72%">魏震</div>
+          <div class="fp" style="left:13%;top:50%">李帅</div>
+          <div class="fp" style="left:87%;top:50%">杨希</div>
+          <div class="fp" style="left:38%;top:56%">维塔尔</div>
+          <div class="fp" style="left:62%;top:56%">梅伦多</div>
+          <div class="fp" style="left:26%;top:26%">安佩姆</div>
+          <div class="fp" style="left:50%;top:21%">莱昂纳多</div>
+          <div class="fp" style="left:74%;top:26%">刘祝润</div>
+        </div>
+        <p class="dim" style="font-size:11.5px;margin:8px 0 0">收官 14 场中 11 场三后卫起步，足协杯三场关键战全部以 3-4-3 出战</p>
+      </div>
+      <div style="display:grid;grid-template-rows:repeat(4,1fr);gap:14px">
+        <div class="mod-card"><h4 style="margin:0 0 4px">🧱 三中卫基石</h4>
+          <p>吾米提江 · 蒋光太 · 魏震从左至右组成的三中卫是体系安全阀——343 既弥补外援伤病期的阵容短板，又给边路释放进攻宽度。</p></div>
+        <div class="mod-card"><h4 style="margin:0 0 4px">⚡ 翼卫发动机</h4>
+          <p>李帅、杨希分居两翼，攻则压上成五前锋、守则回收成五后卫——杨希以 102 次抢断成为体系中最硬的一环。</p></div>
+        <div class="mod-card"><h4 style="margin:0 0 4px">🎛️ 中场控制力</h4>
+          <p>维塔尔 + 梅伦多双前腰化组织，沪媒评价：全新 343"放大了球队中场控制力的优势"，下半年海港节奏明显由中场主导。</p></div>
+        <div class="mod-card"><h4 style="margin:0 0 4px">🔁 临场变奏</h4>
+          <p>领先时段可平滑切换 3-5-2 / 5-4-1 收防（德比战傅欢回撤后腰即经典案例），落后时直接变 3-2-4-1 赌进攻。</p></div>
+      </div>
+    </div>
+    <div class="steps anim-stagger-list" data-anim-target style="grid-template-columns:repeat(4,1fr);margin-top:16px;gap:18px">
+      <div class="step-card" style="padding:20px 22px 16px"><div class="num">1</div><h4>开局 · 3 月</h4><p>4-2-3-1 基本盘开局，超级杯后连续 4 轮维持原框架。</p></div>
+      <div class="step-card" style="padding:20px 22px 16px"><div class="num">2</div><h4>困境 · 4—6 月</h4><p>伤病潮下试五后卫（9 场 3 胜 5 平 1 负），保守但丢分泥潭。</p></div>
+      <div class="step-card" style="padding:20px 22px 16px"><div class="num">3</div><h4>反弹 · 7—8 月</h4><p>回归 4-2-3-1 稳定军心，8 月三连逆转吹响反弹号角。</p></div>
+      <div class="step-card" style="padding:20px 22px 16px"><div class="num">4</div><h4>定型 · 9—12 月</h4><p>9.1 足协杯 3-0 泰山成战术分水岭，此后押注激进 343 直至夺冠。</p></div>
+    </div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="15" data-total="20"></span></div>
+    <div class="notes">阵型解析：赛季轨迹为 4-2-3-1 开局 → 五后卫保守试验 → 回归 4-2-3-1 反弹 → 9 月起押注 343。沪媒称 9.1 足协杯 3-0 泰山是穆斯卡特战术分水岭，343 弥补外援短板、放大中场控制力，三中卫体系成为安全阀。</div>
+  </section>
+
+  <!-- 16. 核心球员 -->
+  <section class="slide" data-deck-label="核心球员" style="--bg-texture:radial-gradient(55% 45% at 92% 88%,rgba(192,0,16,.09),transparent 70%)">
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Key Players · 核心球员</p>
+    <h2 class="h2">六个位置，六份答卷</h2>
+    <div class="grid anim-stagger-list" data-anim-target style="grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px;position:relative;z-index:1">
+      <div class="player-card"><p class="role">锋线 · 前场支点</p><h4>莱昂纳多 <span class="stat">#45 · 16球 10助</span></h4>
+        <p>全季唯一"两双"：37 场 16 球 10 助攻，中超 14 球为队内联赛射手王；11.08 vs 铁人单场 2 球 2 助攻。</p>
+        <span class="src">FotMob 单场最高 9.5 分 · 懂球帝：队内中超进球最多</span></div>
+      <div class="player-card"><p class="role">中场 · 出场引擎</p><h4>维塔尔 <span class="stat">#10 · 41场 8助</span></h4>
+        <p>41 场队内出场场次第一（3,448 分钟），8 次助攻队内第二，343 体系的中场节拍器，攻防转换的第一出球点。</p>
+        <span class="src">懂球帝：队内中超助攻最多（6 次）</span></div>
+      <div class="player-card"><p class="role">中场 · 组织大脑</p><h4>奥斯卡·梅伦多 <span class="stat">#21 · 24场 5助</span></h4>
+        <p>西班牙前腰 24 场全部首发，5 次助攻；足协杯决赛 90 分钟跑动与调度俱佳，收官阶段中场控制力的来源之一。</p>
+        <span class="src">FotMob：中超场均评分 7.45，评分与助攻均列联赛攻击型中场前茅</span></div>
+      <div class="player-card"><p class="role">后防 · 翼卫奇兵</p><h4>杨希 <span class="stat">#22 · 39场 3球7助</span></h4>
+        <p>U21 右翼卫打满 39 场 3,128 分钟，进攻端 3 球 7 助攻直接参与 10 球，防守端完成 102 次抢断。</p>
+        <span class="src">连续第二赛季中超"抢断王" · CFI 评级上调至 A2 · 德转身价 120 万欧，国内球员仅次于王钰栋（沪媒：海港最划算引援）</span></div>
+      <div class="player-card"><p class="role">后防 · 三中卫基石</p><h4>魏震 <span class="stat">#13 · 40场 4球</span></h4>
+        <p>三中卫中间人，40 场 3,485 分钟几乎全勤；作为中卫贡献 4 粒进球（含 8.14 逆转三镇的扳平球），10 张黄牌拼抢凶悍。</p>
+        <span class="src">三中卫体系（吾米提江-蒋光太-魏震）足协杯决赛核心配置</span></div>
+      <div class="player-card"><p class="role">门将 · 最后一道闸</p><h4>颜骏凌 <span class="stat">#1 · 40场 3600分钟</span></h4>
+        <p>42 场中出战 40 场且全部首发打满（3,600 分钟），仅轮休 6.19、7.21 两场足协杯；佩戴队长袖标首发 23 场为队内最多 —— 攻强守弱体系里的定海神针。</p>
+        <span class="src">新民晚报：扑救、禁区内扑救列联赛前二，成功出击次数榜首</span></div>
     </div>
     <div class="ops-strip anim-fade-up" data-anim="fade-up">
       <span class="lbl">名单</span>
-      <span class="flowtext">一线队 38 人大名单 · 全年 34 人获得出场 · 6 名 U21 球员完成一线队亮相</span>
+      <span class="flowtext">一线队 38 人 · 34 人获得出场 · 6 名 U21 完成亮相 · 另有安佩姆 17 球（队内射手王）、武磊 9 球、刘祝润 8 球的重要火力</span>
     </div>
-    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="7" data-total="10"></span></div>
-    <div class="notes">核心球员按锋线、中场、后防、新星四组介绍。安佩姆与莱昂纳多合计 33 球 16 助攻是进攻双子星；U21 的杨希、李新翔已是主力轮换。</div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="16" data-total="20"></span></div>
+    <div class="notes">核心球员六人重点分析：莱昂纳多（两双+单场9.5分）、维塔尔（出场王）、梅伦多（7.45场均评分）、杨希（抢断王+CFI A2）、魏震（三中卫基石）、颜骏凌（全勤+出击榜首）。媒体佐证来自懂球帝、FotMob、新民晚报、沪媒与虎扑。</div>
   </section>
 
-  <!-- 8. 射手榜与助攻榜 -->
+  <!-- 17. 射手榜与助攻榜 -->
   <section class="slide" data-deck-label="射手榜与助攻榜" style="--bg-texture:radial-gradient(55% 45% at 8% 90%,rgba(192,0,16,.09),transparent 70%)">
-    <p class="kicker">Top Lists · 榜单</p>
+    <p class="kicker"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">Top Lists · 榜单</p>
     <h2 class="h2">进球与喂饼，各有其主</h2>
     <div class="grid g2 mt-l anim-stagger-list" data-anim-target>
       <div class="card card-accent"><h3 style="margin-bottom:6px">⚽ 射手榜（全部赛事）</h3>
@@ -261,37 +627,72 @@
       <span class="lbl">名场面</span>
       <span class="flowtext">安佩姆亚冠单场戴帽（9.15 vs 拉查武里）<span class="sep">·</span> 莱昂纳多中超 14 球荣膺队内联赛射手王 <span class="sep">·</span> 刘祝润足协杯决赛梅开二度</span>
     </div>
-    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="8" data-total="10"></span></div>
+    <div class="deck-footer"><span class="dim2">2026 赛季总结</span><span class="slide-number" data-current="17" data-total="20"></span></div>
     <div class="notes">射手榜助攻榜各取前五。安佩姆 17 球队内第一，莱昂纳多 16 球 10 助攻是唯一"两双"球员；杨希以 U21 身份贡献 7 次助攻尤为难得。</div>
   </section>
 
-  <!-- 9. 荣誉 -->
-  <section class="slide center tc" data-deck-label="赛季荣誉" style="--bg-texture:radial-gradient(70% 60% at 50% 42%,rgba(255,179,0,.14),transparent 70%),radial-gradient(80% 70% at 50% 100%,rgba(192,0,16,.22),transparent 75%)">
-    <div style="max-width:1000px">
-      <p class="kicker anim-fade-down" data-anim="fade-down" style="color:#ffd700;letter-spacing:.3em">2026 SEASON HONOUR</p>
-      <div style="font-size:110px;line-height:1;margin:18px 0 6px" class="anim-zoom-pop" data-anim="zoom-pop">🏆</div>
-      <h1 class="h1 anim-rise-in" data-anim="rise-in" style="font-size:96px"><span class="gold-grad cup-glow">中国足协杯冠军</span></h1>
-      <p class="lede anim-fade-up" data-anim="fade-up" style="margin:22px auto 0;font-size:24px;color:var(--text-2)">
-        队史第二座足协杯 · 5 战全胜进 13 失 3 · 决赛 <b class="gold-text">5-1</b> 大胜云南玉昆，创足协杯决赛历史最大分差
-      </p>
-      <div class="row anim-fade-up" data-anim="fade-up" style="justify-content:center;gap:20px;margin-top:40px;flex-wrap:wrap">
-        <div class="ck" style="min-width:210px"><p class="eyebrow">决赛日期</p><div class="num gold-grad" style="font-size:30px">2026.12.06</div><p class="sub">苏州奥体中心 · 34,578 人</p></div>
-        <div class="ck" style="min-width:210px"><p class="eyebrow">决赛进球者</p><div class="num" style="font-size:24px;line-height:1.35">李帅 · 维塔尔<br>刘祝润 ×2 · 安佩姆</div><p class="sub">五人进球四人建功</p></div>
-        <div class="ck" style="min-width:210px"><p class="eyebrow">另获</p><div class="num" style="font-size:30px">超级杯亚军</div><p class="sub">0-2 负北京国安</p></div>
+  <!-- 18. 赛季荣誉 -->
+  <section class="slide" data-deck-label="赛季荣誉" style="--bg-texture:radial-gradient(70% 60% at 75% 42%,rgba(255,179,0,.14),transparent 70%),radial-gradient(80% 70% at 50% 100%,rgba(192,0,16,.22),transparent 75%)">
+    <div style="display:flex;gap:52px;align-items:center;position:relative;z-index:1;max-width:1360px;margin:0 auto">
+      <img src="../images/cfacup-champion.jpg" alt="足协杯夺冠时刻" class="trophy-photo anim-zoom-pop" data-anim="zoom-pop">
+      <div style="flex:1;text-align:left;min-width:0">
+        <p class="kicker anim-fade-down" data-anim="fade-down" style="color:#ffd700;letter-spacing:.3em"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">2026 SEASON HONOUR</p>
+        <h1 class="h1 anim-rise-in" data-anim="rise-in" style="font-size:88px"><span class="gold-grad cup-glow">中国足协杯冠军</span></h1>
+        <p class="lede anim-fade-up" data-anim="fade-up" style="margin:18px 0 0;font-size:23px;color:var(--text-2)">
+          队史第二座足协杯 · 5 战全胜进 13 失 3 · 决赛 <b class="gold-text">5-1</b> 大胜云南玉昆，创足协杯决赛历史最大分差
+        </p>
+        <div class="row anim-fade-up" data-anim="fade-up" style="gap:16px;margin-top:34px;flex-wrap:wrap">
+          <div class="ck" style="min-width:200px"><p class="eyebrow">决赛日期</p><div class="num gold-grad" style="font-size:28px">2026.12.06</div><p class="sub">苏州奥体中心 · 34,578 人</p></div>
+          <div class="ck" style="min-width:200px"><p class="eyebrow">决赛进球者</p><div class="num" style="font-size:22px;line-height:1.35">李帅 · 维塔尔<br>刘祝润 ×2 · 安佩姆</div><p class="sub">五人进球四人建功</p></div>
+          <div class="ck" style="min-width:200px"><p class="eyebrow">首冠缘起</p><div class="num" style="font-size:28px">2024 足协杯冠军</div><p class="sub">队史首座足协杯 · 2026 年再登顶</p></div>
+        </div>
       </div>
     </div>
     <div class="notes">荣誉页：足协杯冠军是 2026 赛季的高光——12 月 6 日苏州奥体 5-1 击败云南玉昆，李帅、维塔尔、刘祝润梅开二度、安佩姆建功。这是队史第二座足协杯，也是决赛历史最大分差。</div>
   </section>
 
-  <!-- 10. 结尾 -->
-  <section class="slide center tc" data-deck-label="结尾" style="--bg-texture:radial-gradient(70% 60% at 50% 45%,rgba(192,0,16,.18),transparent 72%)">
-    <div>
-      <h1 class="h1 anim-fade-up" data-anim="fade-up" style="font-size:150px"><span class="gradient-text">ALWAYS PORT</span></h1>
-      <p class="lede anim-fade-up" data-anim="fade-up" style="margin:20px auto 0;font-size:26px">
-        一杯收官，蓄力再来。2027，亚冠淘汰赛见。
+
+  <!-- 19. 启程2027 -->
+  <section class="slide center tc" data-deck-label="启程2027" style="--bg-texture:radial-gradient(70% 60% at 50% 45%,rgba(192,0,16,.16),transparent 72%),radial-gradient(80% 70% at 50% 100%,rgba(255,179,0,.1),transparent 75%)">
+    <div style="max-width:1060px">
+      <p class="kicker anim-fade-down" data-anim="fade-down" style="letter-spacing:.28em"><img src="../images/shanghaiport-eagle.png" alt="上海海港雄鹰" class="title-eagle">OFFICIAL · 2026.12.16 官宣</p>
+      <h1 class="h1 anim-rise-in" data-anim="rise-in" style="font-size:74px;margin-top:14px"><span class="gradient-text">穆斯卡特续约 · 启程 2027</span></h1>
+      <p class="lede anim-fade-up" data-anim="fade-up" style="margin:16px auto 0;font-size:21px">
+        "2027 年，我们会继续并肩作战，希望能为这家了不起的俱乐部再带回更多荣誉。"<br>
+        <span class="dim2" style="font-size:15px">—— 穆斯卡特 · 赛季总结会视频宣言</span>
       </p>
+      <figure class="renew-figure anim-zoom-pop" data-anim="zoom-pop">
+        <img src="../images/kevin-muscat-renew2007.png" alt="穆斯卡特自宣续约">
+        <figcaption>2026.12.16 上海海港赛季总结会 · 穆斯卡特通过视频自宣续约</figcaption>
+      </figure>
+      <div class="row anim-fade-up" data-anim="fade-up" style="justify-content:center;gap:20px;margin-top:34px;flex-wrap:wrap">
+        <div class="ck" style="min-width:230px;text-align:left"><p class="eyebrow">执教履历</p><div class="num gold-grad" style="font-size:28px">执教 129 场</div><p class="sub">队史执教场次最多 · 3 年 4 冠（2 中超 + 2 足协杯）</p></div>
+        <div class="ck" style="min-width:230px;text-align:left"><p class="eyebrow">阵容底盘</p><div class="num" style="font-size:28px">核心保留</div><p class="sub">夺冠框架留任，继续挖掘年轻球员</p></div>
+        <div class="ck" style="min-width:230px;text-align:left"><p class="eyebrow">2027 三线出击</p><div class="num gradient-text" style="font-size:28px">中超 · 足协杯卫冕 · 亚冠淘汰赛</div><p class="sub">343 体系第二季，向更高处进发</p></div>
+      </div>
     </div>
-    <div class="notes">结尾：感谢观看。2026 以足协杯冠军收官，2027 年亚冠精英联赛剩余轮次与淘汰赛将继续进行，敬请期待。</div>
+    <div class="notes">启程 2027：12 月 16 日赛季总结会，穆斯卡特视频官宣续约——"2027 继续并肩作战，带回更多荣誉"。执教海港 129 场为队史最多（2024 年 46 场 + 2025 年 41 场 + 2026 年 42 场），3 年 4 冠，核心阵容保留、继续挖掘年轻球员，明年中超、足协杯卫冕、亚冠精英淘汰赛三线出击。</div>
+  </section>
+
+  <!-- 20. 2027寄语 -->
+  <section class="slide center tc" data-deck-label="2027寄语" style="--bg-texture:radial-gradient(70% 60% at 50% 40%,rgba(192,0,16,.18),transparent 72%),radial-gradient(80% 70% at 50% 100%,rgba(255,179,0,.12),transparent 75%)">
+    <div>
+      <img src="../images/shanghaiport-red-logo-4star.png" alt="上海海港四星队徽" class="anim-fade-down" data-anim="fade-down" style="width:112px;height:112px;border-radius:50%;object-fit:cover;margin:0 auto 12px;box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 2px rgba(255,255,255,.18)">
+      <p class="kicker" style="letter-spacing:.3em;margin:0">BEST WISHES · 2027</p>
+      <h1 class="h1 anim-fade-up" data-anim="fade-up" style="font-size:104px;line-height:1;margin-top:12px"><span class="gold-grad cup-glow">ALWAYS WIN</span></h1>
+      <p class="lede anim-fade-up" data-anim="fade-up" style="margin:18px auto 0;font-size:26px">2027 愿海港飞得更高</p>
+      <div class="trophy-row anim-stagger-list" data-anim-target>
+        <div class="cup-item"><img src="../images/csl-trophy.png" alt="2018 中超冠军"><span><b>2018</b>中超冠军</span></div>
+        <div class="cup-item"><img src="../images/supercup-trophy.png" alt="2019 超级杯冠军"><span><b>2019</b>超级杯冠军</span></div>
+        <div class="cup-item"><img src="../images/csl-trophy.png" alt="2023 中超冠军"><span><b>2023</b>中超冠军</span></div>
+        <div class="cup-item"><img src="../images/csl-trophy.png" alt="2024 中超冠军"><span><b>2024</b>中超冠军</span></div>
+        <div class="cup-item"><img src="../images/cfa-trophy.png" alt="2024 足协杯冠军"><span><b>2024</b>足协杯冠军</span></div>
+        <div class="cup-item"><img src="../images/csl-trophy.png" alt="2025 中超冠军"><span><b>2025</b>中超冠军</span></div>
+        <div class="cup-item"><img src="../images/cfa-trophy.png" alt="2026 足协杯冠军"><span><b>2026</b>足协杯冠军</span></div>
+      </div>
+      <p class="lede anim-fade-up" data-anim="fade-up" style="margin:20px auto 0;font-size:15px;color:var(--text-3)">2018 年升入顶级联赛以来 7 座冠军奖杯 · 中超 · 足协杯卫冕 · 亚冠精英淘汰赛 —— 三线再出发</p>
+    </div>
+    <div class="notes">寄语页：ALWAYS WIN，2027 愿海港飞得更高。底部为 2018 年以来 7 座冠军奖杯：2018 中超、2019 超级杯、2023 中超、2024 中超+足协杯、2025 中超、2026 足协杯——向下一座奖杯进发。</div>
   </section>
 
 </deck-stage>

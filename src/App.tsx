@@ -140,11 +140,12 @@ const App: React.FC = () => {
       <div className="main-content">
         <header className="app-header">
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1rem' }}>
-            <img src="images/shanghaiport-logo.png" alt="上海海港队徽" style={{ width: '60px', height: '60px', borderRadius: '50%', boxShadow: '0 4px 8px rgba(0, 0, 0, 0.3)' }} />
+            <img src="images/shanghaiport_logo.jpg" alt="上海海港队徽" style={{ width: '60px', height: '60px', borderRadius: '50%', boxShadow: '0 4px 8px rgba(0, 0, 0, 0.3)' }} />
             <div>
               <h1>上海海港足球俱乐部数据查询</h1>
               <h2>Shanghai Port FC Data Query</h2>
             </div>
+            <img src="images/shanghaiport-eagle.png" alt="上海海港雄鹰" className="header-eagle" />
           </div>
         </header>
         <main className="app-content">

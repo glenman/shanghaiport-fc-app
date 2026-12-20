@@ -155,6 +155,13 @@ a.menu-item {
   white-space: nowrap;
 }
 
+.header-eagle {
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
 .app-content {
   flex: 1;
   padding: 2rem;
@@ -220,9 +227,13 @@ a.menu-item {
   .app-header h1 {
     font-size: 1.5rem;
   }
-  
+
   .app-header h2 {
     font-size: 1rem;
+  }
+
+  .header-eagle {
+    height: 52px;
   }
 }
 
